@@ -6,7 +6,7 @@
     {
       "exercise_template_id": "c6a58fd7-2ecd-47e3-b6bb-2dabd05b74d1",
       "index": 0,
-      "notes": "",
+      "notes": null,
       "sets": [
         {
           "custom_metric": null,
@@ -55,7 +55,7 @@
     {
       "exercise_template_id": "729237D1",
       "index": 1,
-      "notes": "",
+      "notes": null,
       "sets": [
         {
           "custom_metric": null,
@@ -72,7 +72,7 @@
           "distance_meters": null,
           "duration_seconds": null,
           "index": 1,
-          "reps": 46,
+          "reps": 4,
           "rpe": null,
           "type": "warmup",
           "weight_kg": 20.41168092460379
@@ -134,7 +134,7 @@
     {
       "exercise_template_id": "878CD1D0",
       "index": 2,
-      "notes": "",
+      "notes": null,
       "sets": [
         {
           "custom_metric": null,
@@ -173,7 +173,7 @@
     {
       "exercise_template_id": "F8356514",
       "index": 3,
-      "notes": "",
+      "notes": null,
       "sets": [
         {
           "custom_metric": null,
@@ -211,8 +211,9 @@
     }
   ],
   "id": "3accc8b6-b60d-4eb4-a11a-1a8901195768",
-  "routine_id": "3f0d04c1-6c24-4d24-8566-7b81ed4fc620",
+  "media": [],
+  "routine_id": null,
   "start_time": "2026-07-21T11:05:22+00:00",
   "title": "d2: sumo acc + pullup",
-  "updated_at": "2026-07-21T11:50:45.608Z"
+  "updated_at": "2026-12-01T12:59:26.641Z"
 }
