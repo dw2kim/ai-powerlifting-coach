@@ -55,7 +55,7 @@ one job — B7's loads at @8, paused, after a heavy squat.**
 - **The Paused Sumo goes, not the sumo.** Tuesday sumo variant + Wednesday sumo is two hinges in 24 h. The comp lift
   wins; the variant skips one week and re-enters at 285 in W4 (not up — it missed a week).
 - **Sumo on Wednesday is 2 days after the squat, not 4.** It's moderate and fixed anyway, and the gate gets
-  stricter: **Tuesday's AND Wednesday's back checks** both have to say `fine` or it repeats 355.
+  stricter: **if the back is anything but fine by Wednesday morning, say so** and it repeats 355.
 - **Bench 6s gets 3 sets**: Mon bench, Tue dip, Wed bench is three pressing days running.
 - **W3 is still a working week** (`light: false`). Three days of real training + optional fun is not a deload.
 
@@ -130,10 +130,10 @@ pairs). 🔄 = rotation. ➕ = expansion.
 
 - **Squat (D1) + Sumo (D4)** — only the squat is heavy. Sumo is a fixed 345–375 band, @7, no range. Fri → Mon is
   three days. **W3:** Mon squat → Wed sumo is only two — floor-only squat that week, fixed @7 sumo, and the
-  sumo gate reads both Tuesday's and Wednesday's checks.
+  sumo repeats 355 if the back isn't fine by Wednesday.
 - **Squat (D1) + Paused Sumo (D2)** — the Mon → Tue axial pair, **your call (FB 2026-11-08)**, and I accepted it.
-  Guardrails: the variant is fixed at @7, ≤3 reps, **holds in W4** (the day after the squat peak), and a `sore`
-  Tuesday-morning check skips it that day.
+  Guardrails: the variant is fixed at @7, ≤3 reps, **holds in W4** (the day after the squat peak), and a back
+  that's sore after Monday's squat skips it that day.
 - **Paused Sumo + Pull-up (D2)** — the deadlift/pull-up pairing, same day. Managed: **pull-up first**, on an
   absolute-load cap that tops at BW+90, and the hinge is a moderate @7 variant, never a peak.
 - **Bench (D1) + Dip (D3)** — staggered peaks: **dip peaks W2, bench peaks W4**, and the dip *holds* in W3 + W4.
@@ -158,7 +158,7 @@ pairs). 🔄 = rotation. ➕ = expansion.
 | **W4** PEAK | **⛰️ 440×3 → @8, lid 465** | **⛰️ 280×2 → @8, lid 295** | 225×6 ×3 @7 | **375**×3 @7 🔒 | BW+90×3 | BW+100×5 *(hold)* |
 | **W5** DELOAD | 335×3 @6 | 225×4 @6 | 185×6 ×3 @6 | 295×3 @6 | BW+45×5 | BW+65×5 @6 |
 
-🔒 = gated on Saturday's sumo check (`fine` → next step; `tight` or **nothing logged** → repeat). ⛰️ = peak week.
+🔒 = gated on the log: last week's sumo top set **≤@7** and no `tight`/`sore` reported → next step; otherwise repeat. ⛰️ = peak week.
 W1 is a working week (`light: false`), so primaries keep the 1:15 timer.
 
 **Backoffs** (`primary-backoff-volume`, keyed off the **floor**, never off what the range reached):
@@ -188,10 +188,10 @@ The band is the rule (`sumo-skill-lift` + the 2026-11-08 amendment): open at ~85
 from 405 too. I'm not adjusting the plan to the ceiling you pulled past, because that teaches that the ceiling
 moves when you do.
 
-But I'm also not going to lecture. B6 and B7 both say the same thing: **the gate is the instrument, and it
-didn't run** (2/9). So the change is mechanical, not moral: **from W2, no Saturday word = repeat the load.** That
-was already the rule in B7 and it wasn't enforced. In B8 the Saturday review reports it, and the next week's
-note says which load you earned.
+B6 and B7 both say the same thing: **the gate is the instrument, and the daily word didn't run** (2/9). So
+from 12-04 the gate lives where it runs without you (`back-check-by-exception`): **last week's sumo top set
+logged at or under @7, and no `tight` or `sore` reported → next step. Otherwise repeat.** Silence = fine. The
+RPE is now the gate — so rate the sumo top set honestly, because a soft @7 is how a 375 becomes a 415.
 
 ---
 
@@ -336,7 +336,8 @@ sync scales each exercise by one factor, so the deload keeps its depth. Verified
 
 - [x] **December shot** — Fri 12-18, the last one. W3-D1 squat is floor-only.
 - [x] **Holiday** — W3 is Mon/Tue/Wed + optional F1/F2 at the tiny gym; W4 is a normal week.
-- [ ] **🔴 Back check, the morning after every squat and sumo day.** One word. From W2, no word = repeat the load.
+- [x] **Back checks** — by exception from 12-04 (`back-check-by-exception`): report only `tight`, `sore` or a hard-stop
+      symptom. Silence = fine; the sumo gate reads the logged RPE.
 - [ ] **🔴 Elbows** — still both sides, still unexamined. The December visit is the last one in the series; one
       sentence about them costs nothing.
 - [ ] **🟡 At finalization:** write the B7 review (`reviewing-block`), reconcile it against this draft, promote,

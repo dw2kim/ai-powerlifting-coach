@@ -1070,3 +1070,11 @@ and he found the cobra-grip straps fix for the elbows himself. **Sumo pulled 405
 against the 405 hard ceiling (W4).** The squat crept +10/week over a fixed band. **2/9 back checks.** That's the
 fourth axial ceiling run hot in four blocks. B8's answer is mechanical, not another lecture: sumo is anchored on
 405, not 415, and from W2 no word means repeat the load.
+
+### 2026-12-04 (later) — two standing changes from the athlete
+- **Back checks by exception** (`back-check-by-exception`). He stopped the daily word; silence = fine. The
+  sumo gate now reads the **logged RPE** (top set ≤@7 + nothing reported). That makes his RPE honesty the
+  load-bearing input — watch for soft @7s on sumo. Daily checks come back on any `sore` or hard-stop symptom.
+- **Draft before the weekend** (`draft-before-the-weekend`). The end-of-W4 draft moved from Sun 12:39 to
+  **Fri 19:47 (if D4 is logged) / Sat 19:47 at the latest**, Toronto. He reviews on weekends, not weekdays.
+  The Sunday slot gave him half a day. Saturday's run skips if Friday's draft PR is still open.

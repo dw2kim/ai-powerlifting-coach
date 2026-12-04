@@ -94,7 +94,7 @@ def state(block: dict, today: date_cls) -> dict:
         "draft_status": status,
         "draft_block_id": draft_id,
         "review_present": (REVIEWS / f"{block_id}.md").exists(),
-        # Quiet until the penultimate week; the draft is due on the W4 Sunday.
+        # Quiet until the penultimate week; the draft is due W4 Fri 8 pm (Sat 8 pm at the latest).
         "active": week_no >= weeks - 1,
     }
 
@@ -148,6 +148,6 @@ def render(st: dict) -> str:
         lines.append("<i>The next block was due to start the Monday after the block ended. "
                      "Say the word and I'll review and design it now.</i>")
     elif st["draft_status"] != "current":
-        lines.append("<i>Draft is due this Sunday (end of the penultimate week), so it can be "
-                     "reviewed during the deload.</i>")
+        lines.append("<i>Draft is due Friday 8 pm once the week's last session is logged, "
+                     "Saturday 8 pm at the latest, so you can review it over the weekend.</i>")
     return "\n".join(lines)

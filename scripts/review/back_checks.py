@@ -5,6 +5,12 @@ the morning after every squat or sumo session, record how the back feels — **f
 tight / sore**. It is the only honest signal while the area is being anesthetized, and
 it gates axial progression ("no check, no progression").
 
+**By exception from 2026-12-04 (`back-check-by-exception`).** The athlete stopped sending the daily
+word: the back is ~90%, the last shot is 2026-12-18 and the clinic cleared normal heavy lifting.
+From that date **silence reads as `fine`**: an unlogged session is "silent", not missing, and no
+longer blocks anything. He reports only `tight`, `sore` or a hard-stop symptom, and those rows
+still gate and still trip the escalation.
+
 It had zero entries across all of B4 and B5 W1 — because there was nowhere to write it.
 This module is that place: `brain/back-checks.md` holds the rows, and everything here
 reads them.
@@ -37,6 +43,9 @@ from ..hevy.block_report import REPO_ROOT, load_window
 CHECKS_MD = REPO_ROOT / "brain" / "back-checks.md"
 INJECTIONS_MD = REPO_ROOT / "brain" / "injections.md"
 BLOCK_JSON = REPO_ROOT / "brain" / "current-block.json"
+
+# `back-check-by-exception` [FB 2026-12-04]: from this session date on, no report = fine.
+BY_EXCEPTION_FROM = "2026-12-04"
 
 # The three words the standing order uses. Nothing else is a valid status.
 STATUSES = ("fine", "tight", "sore")
@@ -313,12 +322,15 @@ def compliance(start: str, end: str, checks: list[Check] | None = None) -> dict:
     for s in axial_sessions(start, end):
         c = by_date.get(s["date"])
         flare = _in_flare(date_cls.fromisoformat(s["date"]) + timedelta(days=1), injections) if c else None
+        silent = c is None and s["date"] >= BY_EXCEPTION_FROM
         rows.append({
             "session_date": s["date"],
             "lift": s["lift"],
-            "status": c.status if c else None,
+            "status": c.status if c else ("fine" if silent else None),
             "note": c.note if c else "",
-            "logged": c is not None,
+            # A silent session under `back-check-by-exception` counts as reported fine.
+            "logged": c is not None or silent,
+            "silent": silent,
             "post_injection": bool(flare),
         })
     # A day that trained both lifts needs one check, not two.
@@ -463,7 +475,9 @@ def render(summary_blob: dict) -> str:
         "",
     ]
     for r in comp["sessions"]:
-        if r["logged"]:
+        if r.get("silent"):
+            lines.append(f"- 🟢 **{r['session_date']}** ({r['lift']}) — nothing reported (by exception = fine)")
+        elif r["logged"]:
             mark = {"fine": "🟢", "tight": "🟡", "sore": "🔴"}[r["status"]]
             flare = " *(inside the 72 h post-injection window)*" if r["post_injection"] else ""
             note = f" — {r['note']}" if r["note"] else ""

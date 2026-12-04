@@ -73,7 +73,7 @@
           "name": "Low-bar Squat",
           "tier": "primary",
           "display_load": "405 -> 425",
-          "notes": "W1 - SQUAT IS THE BLOCK, and it goes FIRST on D1. Floor 405x3, work up to @7, LID 425. Take the heaviest triple at or under @7 and stop. Above the floor is not creep; above the lid IS - and it costs next week's range. Backoffs 4x4 @ 335, keyed off the floor, not off what you reached. Climb in 10s. Depth every rep - you flagged depth at 445 in B1. Hard stops: leg symptoms, night/rest pain, pain not settling in 24 h, or two `sore` checks -> axial work stops. One word Tuesday morning: fine / tight / sore.",
+          "notes": "W1 - SQUAT IS THE BLOCK, and it goes FIRST on D1. Floor 405x3, work up to @7, LID 425. Take the heaviest triple at or under @7 and stop. Above the floor is not creep; above the lid IS - and it costs next week's range. Backoffs 4x4 @ 335, keyed off the floor, not off what you reached. Climb in 10s. Depth every rep - you flagged depth at 445 in B1. Hard stops: leg symptoms, night/rest pain, pain not settling in 24 h, or two `sore` checks -> axial work stops. Back: tell me only if it's tight or sore (back-check-by-exception).",
           "sets": [
             {
               "type": "warmup",
@@ -327,7 +327,7 @@
           "display_load": "275",
           "hold": true,
           "hold_reason": "Stale anchor (last trained Apr 2026, pre-treatment) + fixed-load axial variant at @7 (axial-variant-weekly). Deliberately under the log; the sync must not rebase it.",
-          "notes": "W1 - AXIAL VARIANT (axial-variant-weekly; your pick for the heavy-squat block). 275x3 x3, FIXED, @7 cap, never a peak. Pause 2 s just ABOVE THE KNEE - the hitch position - then finish tall. Second on D2, after the pull-up. Stale anchor (115 sessions, but last trained Apr 2026 at 405-435 and before the back went under treatment): it opens well under that and the log re-establishes it (secondary-first-exposure). Straps optional. If Tuesday morning's back check (after Monday's squat) reads `sore`, skip it today.",
+          "notes": "W1 - AXIAL VARIANT (axial-variant-weekly; your pick for the heavy-squat block). 275x3 x3, FIXED, @7 cap, never a peak. Pause 2 s just ABOVE THE KNEE - the hitch position - then finish tall. Second on D2, after the pull-up. Stale anchor (115 sessions, but last trained Apr 2026 at 405-435 and before the back went under treatment): it opens well under that and the log re-establishes it (secondary-first-exposure). Straps optional. If the back is sore after Monday's squat, skip it today and tell me.",
           "sets": [
             {
               "type": "normal",
@@ -696,7 +696,7 @@
           "display_load": "345",
           "hold": true,
           "hold_reason": "MODERATE sumo this block (alternating-axial-emphasis + sumo-skill-lift): fixed band 345-375, gated +10/week, under sumo-back-cap's 405 ceiling. Deliberately below the log (B7 reached 415). The sync must not rebase it.",
-          "notes": "W1 - MODERATE SUMO (alternating-axial-emphasis: B8 is the squat's block). 345x3, FIXED, @7 cap - no range, no lid, no 'feels light'. Backoffs 3x3 @ 315. Opens at ~85% of B7's 405 ceiling, climbs +10/week, each step gated on Saturday's back check: `fine` -> next step; `tight` or no check -> repeat this load. Why fixed, and why it's written this firmly: B7's sumo went 405 against a 395 lid in W3 and 415 against the 405 HARD ceiling in W4, with no back checks logged after W1. 405 stays the ceiling through B8 (sumo-back-cap); B9 re-opens it as a ladder FROM 405, not from 415. Sumo goes FIRST on D4. Tall lockout, no hitch. Any rounding or bar-speed loss -> rack it.",
+          "notes": "W1 - MODERATE SUMO (alternating-axial-emphasis: B8 is the squat's block). 345x3, FIXED, @7 cap - no range, no lid, no 'feels light'. Backoffs 3x3 @ 315. Opens at ~85% of B7's 405 ceiling, climbs +10/week, each step gated on the LOG: last week's sumo top set at or under @7 and no `tight`/`sore` reported -> next step; otherwise repeat this load (back-check-by-exception: silence = fine, so the RPE is the gate). Why fixed, and why it's written this firmly: B7's sumo went 405 against a 395 lid in W3 and 415 against the 405 HARD ceiling in W4, with no back checks logged after W1. 405 stays the ceiling through B8 (sumo-back-cap); B9 re-opens it as a ladder FROM 405, not from 415. Sumo goes FIRST on D4. Tall lockout, no hitch. Any rounding or bar-speed loss -> rack it.",
           "sets": [
             {
               "type": "warmup",
@@ -882,7 +882,7 @@
           "name": "Low-bar Squat",
           "tier": "primary",
           "display_load": "415 -> 435",
-          "notes": "W2 - SQUAT IS THE BLOCK, and it goes FIRST on D1. Floor 415x3, work up to @7.5, LID 435. Take the heaviest triple at or under @7.5 and stop. Above the floor is not creep; above the lid IS - and it costs next week's range. Backoffs 4x4 @ 345, keyed off the floor, not off what you reached. Climb in 10s. Depth every rep - you flagged depth at 445 in B1. Hard stops: leg symptoms, night/rest pain, pain not settling in 24 h, or two `sore` checks -> axial work stops. One word Tuesday morning: fine / tight / sore.",
+          "notes": "W2 - SQUAT IS THE BLOCK, and it goes FIRST on D1. Floor 415x3, work up to @7.5, LID 435. Take the heaviest triple at or under @7.5 and stop. Above the floor is not creep; above the lid IS - and it costs next week's range. Backoffs 4x4 @ 345, keyed off the floor, not off what you reached. Climb in 10s. Depth every rep - you flagged depth at 445 in B1. Hard stops: leg symptoms, night/rest pain, pain not settling in 24 h, or two `sore` checks -> axial work stops. Back: tell me only if it's tight or sore (back-check-by-exception).",
           "sets": [
             {
               "type": "warmup",
@@ -1136,7 +1136,7 @@
           "display_load": "285",
           "hold": true,
           "hold_reason": "Stale anchor (last trained Apr 2026, pre-treatment) + fixed-load axial variant at @7 (axial-variant-weekly). Deliberately under the log; the sync must not rebase it.",
-          "notes": "W2 - AXIAL VARIANT (axial-variant-weekly; your pick for the heavy-squat block). 285x3 x3, FIXED, @7 cap, never a peak. Pause 2 s just ABOVE THE KNEE - the hitch position - then finish tall. Second on D2, after the pull-up. Stale anchor (115 sessions, but last trained Apr 2026 at 405-435 and before the back went under treatment): it opens well under that and the log re-establishes it (secondary-first-exposure). Straps optional. If Tuesday morning's back check (after Monday's squat) reads `sore`, skip it today.",
+          "notes": "W2 - AXIAL VARIANT (axial-variant-weekly; your pick for the heavy-squat block). 285x3 x3, FIXED, @7 cap, never a peak. Pause 2 s just ABOVE THE KNEE - the hitch position - then finish tall. Second on D2, after the pull-up. Stale anchor (115 sessions, but last trained Apr 2026 at 405-435 and before the back went under treatment): it opens well under that and the log re-establishes it (secondary-first-exposure). Straps optional. If the back is sore after Monday's squat, skip it today and tell me.",
           "sets": [
             {
               "type": "normal",
@@ -1504,7 +1504,7 @@
           "display_load": "355",
           "hold": true,
           "hold_reason": "MODERATE sumo this block (alternating-axial-emphasis + sumo-skill-lift): fixed band 345-375, gated +10/week, under sumo-back-cap's 405 ceiling. Deliberately below the log (B7 reached 415). The sync must not rebase it.",
-          "notes": "W2 - MODERATE SUMO (alternating-axial-emphasis: B8 is the squat's block). 355x3, FIXED, @7 cap - no range, no lid, no 'feels light'. Backoffs 3x3 @ 325. Opens at ~85% of B7's 405 ceiling, climbs +10/week, each step gated on Saturday's back check: `fine` -> next step; `tight` or no check -> repeat this load. Why fixed, and why it's written this firmly: B7's sumo went 405 against a 395 lid in W3 and 415 against the 405 HARD ceiling in W4, with no back checks logged after W1. 405 stays the ceiling through B8 (sumo-back-cap); B9 re-opens it as a ladder FROM 405, not from 415. Sumo goes FIRST on D4. Tall lockout, no hitch. Any rounding or bar-speed loss -> rack it. CLINIC: the December shot is LATER TODAY (Fri 12-18, the last one). Pull at 6 am BEFORE it, as always - and the rest of the day is the clinic's.",
+          "notes": "W2 - MODERATE SUMO (alternating-axial-emphasis: B8 is the squat's block). 355x3, FIXED, @7 cap - no range, no lid, no 'feels light'. Backoffs 3x3 @ 325. Opens at ~85% of B7's 405 ceiling, climbs +10/week, each step gated on the LOG: last week's sumo top set at or under @7 and no `tight`/`sore` reported -> next step; otherwise repeat this load (back-check-by-exception: silence = fine, so the RPE is the gate). Why fixed, and why it's written this firmly: B7's sumo went 405 against a 395 lid in W3 and 415 against the 405 HARD ceiling in W4, with no back checks logged after W1. 405 stays the ceiling through B8 (sumo-back-cap); B9 re-opens it as a ladder FROM 405, not from 415. Sumo goes FIRST on D4. Tall lockout, no hitch. Any rounding or bar-speed loss -> rack it. CLINIC: the December shot is LATER TODAY (Fri 12-18, the last one). Pull at 6 am BEFORE it, as always - and the rest of the day is the clinic's.",
           "sets": [
             {
               "type": "warmup",
@@ -1690,7 +1690,7 @@
           "name": "Low-bar Squat",
           "tier": "primary",
           "display_load": "430 (floor only)",
-          "notes": "W3 - SQUAT, FLOOR ONLY THIS WEEK. 430x3 @<=8 and stop - no work-up, no lid. POST-SHOT WINDOW: the December shot is Fri 12-18 (the LAST one of the series). This squat is ~66 h after it - inside the 72 h window, so FLOOR ONLY: 430x3 and stop, no range, no lid (masked-pain-load-cap). The anaesthetic/steroid can mask what the back would normally tell you. Backoffs 4x4 @ 355. Depth every rep. Hard stops as always: leg symptoms, night/rest pain, pain not settling in 24 h, or two `sore` checks -> axial work stops. One word tomorrow morning: fine / tight / sore. HOLIDAY WEEK: 3-day powerlifting week, Mon/Tue/Wed (you're away Dec 24-26). D3 is dropped, not moved: its dip comes to Tuesday, its 3ct pause bench and lat/quad work skip a week.",
+          "notes": "W3 - SQUAT, FLOOR ONLY THIS WEEK. 430x3 @<=8 and stop - no work-up, no lid. POST-SHOT WINDOW: the December shot is Fri 12-18 (the LAST one of the series). This squat is ~66 h after it - inside the 72 h window, so FLOOR ONLY: 430x3 and stop, no range, no lid (masked-pain-load-cap). The anaesthetic/steroid can mask what the back would normally tell you. Backoffs 4x4 @ 355. Depth every rep. Hard stops as always: leg symptoms, night/rest pain, pain not settling in 24 h, or two `sore` checks -> axial work stops. Back: tell me only if it's tight or sore (back-check-by-exception). HOLIDAY WEEK: 3-day powerlifting week, Mon/Tue/Wed (you're away Dec 24-26). D3 is dropped, not moved: its dip comes to Tuesday, its 3ct pause bench and lat/quad work skip a week.",
           "sets": [
             {
               "type": "warmup",
@@ -2143,7 +2143,7 @@
           "display_load": "365",
           "hold": true,
           "hold_reason": "MODERATE sumo this block (alternating-axial-emphasis + sumo-skill-lift): fixed band 345-375, gated +10/week, under sumo-back-cap's 405 ceiling. Deliberately below the log (B7 reached 415). The sync must not rebase it.",
-          "notes": "W3 - MODERATE SUMO (alternating-axial-emphasis: B8 is the squat's block). 365x3, FIXED, @7 cap - no range, no lid, no 'feels light'. Backoffs 3x3 @ 335. Opens at ~85% of B7's 405 ceiling, climbs +10/week, each step gated on Saturday's back check: `fine` -> next step; `tight` or no check -> repeat this load. Why fixed, and why it's written this firmly: B7's sumo went 405 against a 395 lid in W3 and 415 against the 405 HARD ceiling in W4, with no back checks logged after W1. 405 stays the ceiling through B8 (sumo-back-cap); B9 re-opens it as a ladder FROM 405, not from 415. Sumo goes FIRST on D4. Tall lockout, no hitch. Any rounding or bar-speed loss -> rack it. WEDNESDAY Dec 23 this week (holiday: 3-day week Mon/Tue/Wed). Two days after Monday's squat instead of four - so the gate is Tuesday's AND Wednesday's back check: anything but `fine` -> repeat 355 instead of 365.",
+          "notes": "W3 - MODERATE SUMO (alternating-axial-emphasis: B8 is the squat's block). 365x3, FIXED, @7 cap - no range, no lid, no 'feels light'. Backoffs 3x3 @ 335. Opens at ~85% of B7's 405 ceiling, climbs +10/week, each step gated on the LOG: last week's sumo top set at or under @7 and no `tight`/`sore` reported -> next step; otherwise repeat this load (back-check-by-exception: silence = fine, so the RPE is the gate). Why fixed, and why it's written this firmly: B7's sumo went 405 against a 395 lid in W3 and 415 against the 405 HARD ceiling in W4, with no back checks logged after W1. 405 stays the ceiling through B8 (sumo-back-cap); B9 re-opens it as a ladder FROM 405, not from 415. Sumo goes FIRST on D4. Tall lockout, no hitch. Any rounding or bar-speed loss -> rack it. WEDNESDAY Dec 23 this week (holiday: 3-day week Mon/Tue/Wed). Two days after Monday's squat instead of four. If the back is anything but fine by Wednesday morning, say so and pull 355 instead of 365.",
           "sets": [
             {
               "type": "warmup",
@@ -2688,7 +2688,7 @@
           "name": "Low-bar Squat",
           "tier": "primary",
           "display_load": "440 -> 465",
-          "notes": "W4 - SQUAT IS THE BLOCK, and it goes FIRST on D1. Floor 440x3, work up to @8, LID 465. Take the heaviest triple at or under @8 and stop. Above the floor is not creep; above the lid IS - and it costs next week's range. Backoffs 3x4 @ 365, keyed off the floor, not off what you reached. Climb in 10s. Depth every rep - you flagged depth at 445 in B1. Hard stops: leg symptoms, night/rest pain, pain not settling in 24 h, or two `sore` checks -> axial work stops. One word Tuesday morning: fine / tight / sore. PEAK - and also the bench peak, same session: this is a meet-order day (squat, then bench). The norm you're walking back to is 455-485; a 455-465 triple here is the target, not a PR attempt.",
+          "notes": "W4 - SQUAT IS THE BLOCK, and it goes FIRST on D1. Floor 440x3, work up to @8, LID 465. Take the heaviest triple at or under @8 and stop. Above the floor is not creep; above the lid IS - and it costs next week's range. Backoffs 3x4 @ 365, keyed off the floor, not off what you reached. Climb in 10s. Depth every rep - you flagged depth at 445 in B1. Hard stops: leg symptoms, night/rest pain, pain not settling in 24 h, or two `sore` checks -> axial work stops. Back: tell me only if it's tight or sore (back-check-by-exception). PEAK - and also the bench peak, same session: this is a meet-order day (squat, then bench). The norm you're walking back to is 455-485; a 455-465 triple here is the target, not a PR attempt.",
           "sets": [
             {
               "type": "warmup",
@@ -2940,7 +2940,7 @@
           "display_load": "285",
           "hold": true,
           "hold_reason": "Stale anchor (last trained Apr 2026, pre-treatment) + fixed-load axial variant at @7 (axial-variant-weekly). Deliberately under the log; the sync must not rebase it.",
-          "notes": "W4 - AXIAL VARIANT (axial-variant-weekly; your pick for the heavy-squat block). 285x3 x3, FIXED, @7 cap, never a peak. Pause 2 s just ABOVE THE KNEE - the hitch position - then finish tall. Second on D2, after the pull-up. Stale anchor (115 sessions, but last trained Apr 2026 at 405-435 and before the back went under treatment): it opens well under that and the log re-establishes it (secondary-first-exposure). Straps optional. If Tuesday morning's back check (after Monday's squat) reads `sore`, skip it today. HOLDS in W4 (285, not up): the squat peaks the day before, and W3 skipped it for the holiday, so this is a re-entry.",
+          "notes": "W4 - AXIAL VARIANT (axial-variant-weekly; your pick for the heavy-squat block). 285x3 x3, FIXED, @7 cap, never a peak. Pause 2 s just ABOVE THE KNEE - the hitch position - then finish tall. Second on D2, after the pull-up. Stale anchor (115 sessions, but last trained Apr 2026 at 405-435 and before the back went under treatment): it opens well under that and the log re-establishes it (secondary-first-exposure). Straps optional. If the back is sore after Monday's squat, skip it today and tell me. HOLDS in W4 (285, not up): the squat peaks the day before, and W3 skipped it for the holiday, so this is a re-entry.",
           "sets": [
             {
               "type": "normal",
@@ -3308,7 +3308,7 @@
           "display_load": "375",
           "hold": true,
           "hold_reason": "MODERATE sumo this block (alternating-axial-emphasis + sumo-skill-lift): fixed band 345-375, gated +10/week, under sumo-back-cap's 405 ceiling. Deliberately below the log (B7 reached 415). The sync must not rebase it.",
-          "notes": "W4 - MODERATE SUMO (alternating-axial-emphasis: B8 is the squat's block). 375x3, FIXED, @7 cap - no range, no lid, no 'feels light'. Backoffs 2x3 @ 345. Opens at ~85% of B7's 405 ceiling, climbs +10/week, each step gated on Saturday's back check: `fine` -> next step; `tight` or no check -> repeat this load. Why fixed, and why it's written this firmly: B7's sumo went 405 against a 395 lid in W3 and 415 against the 405 HARD ceiling in W4, with no back checks logged after W1. 405 stays the ceiling through B8 (sumo-back-cap); B9 re-opens it as a ladder FROM 405, not from 415. Sumo goes FIRST on D4. Tall lockout, no hitch. Any rounding or bar-speed loss -> rack it.",
+          "notes": "W4 - MODERATE SUMO (alternating-axial-emphasis: B8 is the squat's block). 375x3, FIXED, @7 cap - no range, no lid, no 'feels light'. Backoffs 2x3 @ 345. Opens at ~85% of B7's 405 ceiling, climbs +10/week, each step gated on the LOG: last week's sumo top set at or under @7 and no `tight`/`sore` reported -> next step; otherwise repeat this load (back-check-by-exception: silence = fine, so the RPE is the gate). Why fixed, and why it's written this firmly: B7's sumo went 405 against a 395 lid in W3 and 415 against the 405 HARD ceiling in W4, with no back checks logged after W1. 405 stays the ceiling through B8 (sumo-back-cap); B9 re-opens it as a ladder FROM 405, not from 415. Sumo goes FIRST on D4. Tall lockout, no hitch. Any rounding or bar-speed loss -> rack it.",
           "sets": [
             {
               "type": "warmup",

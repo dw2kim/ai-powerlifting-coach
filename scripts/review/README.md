@@ -132,12 +132,12 @@ and 12-06 (catch-up), so the guard was never the problem. Now wired:
 
 | Half | Where | What |
 |---|---|---|
-| Draft | **Scheduled Claude Code cloud session**, weekly, `CRON_TZ=America/Toronto 39 12 * * 0`, fresh session per firing | Runs `draft_next_block.prompt.md`: guard (`--no-sync`, the repo archive is fresh from `sync-hevy-log`) → draft-mode design → commit, push, draft PR. Stops at the guard on non-W4 Sundays. |
+| Draft | **Scheduled Claude Code cloud session**, `CRON_TZ=America/Toronto 47 19 * * 5,6` (Fri + Sat), fresh session per firing | Runs `draft_next_block.prompt.md`: guard (`--no-sync`; `sync-hevy-log` runs Fri + Sat at 17:30 EST / 18:30 EDT so D4 is in the repo) → draft-mode design → commit, push, draft PR. W4 Fri drafts once W4's last session is logged; W4 Sat drafts regardless (`draft-before-the-weekend`, FB 2026-12-04). Every other firing stops at the guard. |
 | Delivery | **GitHub Actions** `draft-next-block.yml`, on any push touching `brain/next-block-draft.json` | `draft_next_block notify --no-commit`: Sheet + Telegram. Has the secrets the session lacks. |
 
 The scheduled task lives on the account, not in the repo. **If the prompt file changes, update
 the task's prompt too.** `handover.py` stays as the safety net: if the Sunday session ever
-fails, Saturday's review still goes red.
+fails, Saturday's review still goes red once the block has ended.
 
 ## History — status (2026-11-01): this had never actually run
 
@@ -169,13 +169,14 @@ theme, wave, accessories, log-grounded loads). So a **Claude Code routine** runs
 
 ## Pipeline
 
-The routine, fired weekly **Sunday 12:39 America/Toronto**, runs (step 3 is split as above:
+The routine, fired **Friday and Saturday 19:47 America/Toronto**, runs (step 3 is split as above:
 the session commits and pushes, Actions runs `notify`):
 
-1. `python -m scripts.review.draft_next_block check` — **guard**: is today the Sunday of the
-   block's penultimate week (W4 for a 5-week block)? Reuses `weekly_metrics.geometry`. Exit
-   `0` = proceed (and sync the Hevy log), exit `3` = skip. The routine stops on `3`, so most
-   Sundays are a clean no-op.
+1. `python -m scripts.review.draft_next_block check` — **guard** (`draft-before-the-weekend`):
+   the penultimate week's (W4's) **Friday once its last session is logged** (a routine title
+   `W4-D4 …`, or any gym session on/after D4's date; make-ups don't count), its **Saturday
+   regardless**, and any later Fri/Sat while the draft is missing or stale. Never over a current
+   draft. Exit `0` = proceed (and sync the Hevy log), exit `3` = skip. Most firings are a no-op.
 2. `designing-training-block` **in draft mode** (see the skill's "Draft mode" section): writes
    `brain/next-block-draft.{md,json}` with a PROVISIONAL banner; skips the review gate, the
    archive/overwrite, and the Hevy push. Obeys all binding rules — including
