@@ -146,9 +146,10 @@ produces no design-relevant data, so W1–W4 actuals are the inputs and drafting
 
 Draft mode differs from a normal design run:
 
-- **Skip Step 0 (review gate).** The block isn't complete at W4 (W5 deload remains), so there
-  is no end-of-block review yet. Draft anyway, off W1–W4 actuals. The *real*
-  `reviewing-block` retrospective still runs after W5, at finalization.
+- **Step 0 runs first, in provisional mode** (`review-with-draft`, FB 2026-12-04). Run
+  `reviewing-block` in its **provisional mode** on W1–W4 and write `reviews/<block-id>.md`,
+  **then** design from it — its section 3 (what to improve) and section 4 (action items) are the
+  design brief. W5 gets a short addendum at finalization.
 - **Skip Steps 7–8 (archive + overwrite).** Do **not** touch `brain/current-block.{md,json}`
   and do **not** archive. The current block is still being trained.
 - **Write to the draft files instead:** `brain/next-block-draft.md` + `brain/next-block-draft.json`
@@ -166,7 +167,9 @@ the Sheet URL. The draft files are committed to a branch, not master.
 
 ### Finalization (after W5, athlete-driven)
 
-1. Run `reviewing-block` for the now-complete block (the real, Hevy-grounded retrospective).
+1. Finish the block review: append the `## W5 addendum` to the provisional review and drop its
+   banner (`reviewing-block` → *Provisional mode*). If no review exists (the routine didn't run),
+   write the full one now.
 2. Reconcile the reviewed lessons against the W4 draft (and any edits the athlete made in the
    Sheet during W5).
 3. Promote the draft into `brain/current-block.{md,json}`, archive the prior block (Steps 7–8),

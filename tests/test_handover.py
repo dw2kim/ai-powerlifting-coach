@@ -102,6 +102,30 @@ class StateTests(unittest.TestCase):
         self.assertIn("✅", handover.render(st))
 
 
+class ProvisionalReviewTests(unittest.TestCase):
+    """`review-with-draft`: the end-of-W4 run writes a W1–W4 review with a PROVISIONAL banner."""
+
+    def _state(self, first_line):
+        import tempfile
+        from pathlib import Path
+        d = Path(tempfile.mkdtemp())
+        (d / "2026-Q4-B06.md").write_text(first_line + "\n\n# Review\n")
+        with mock.patch.object(handover, "draft_status", lambda _: ("current", "2026-Q4-B07")), \
+             mock.patch.object(handover, "REVIEWS", d):
+            return handover.state(_block(), date.fromisoformat("2026-10-24"))
+
+    def test_a_provisional_review_reads_as_written_for_w1_w4(self):
+        st = self._state("> ⚠️ PROVISIONAL REVIEW — W1–W4 only, written end of W4 with the next-block draft.")
+        self.assertTrue(st["review_present"])
+        self.assertTrue(st["review_provisional"])
+        self.assertIn("W1–W4", handover.render(st))
+
+    def test_a_finished_review_is_not_provisional(self):
+        st = self._state("# 2026-Q4-B06 review")
+        self.assertFalse(st["review_provisional"])
+        self.assertIn("✅ Block review written", handover.render(st))
+
+
 class DraftGuardCatchUpTests(unittest.TestCase):
     """The guard: W4 Fri once D4 is logged, W4 Sat regardless (`draft-before-the-weekend`), catch-up
     after that while the draft is missing or stale, and never over a current draft.

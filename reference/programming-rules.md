@@ -452,6 +452,10 @@
 - **draft-before-the-weekend** — The next-block draft lands **Friday 8 pm of the penultimate week** (W4)
   when that week's last session is logged, **Saturday 8 pm at the latest** — never Sunday. He reviews over
   the weekend, not on weekdays. [FB 2026-12-04]
+- **review-with-draft** — The same end-of-W4 run **reviews the running block first (W1–W4, provisional),
+  then drafts the next block from that review**. Both land together for the weekend. W5 (deload) gets a short
+  addendum at finalization; the review is never rewritten. A draft written without its review is incomplete.
+  [FB 2026-12-04]
 - **review-status-emoji** — Every review (session, weekly, block) reports the Big-5 progress
   with a **status emoji** per lift so it's glanceable: 🟢 great (e1RM up / cap held / ahead of
   plan) · 🟡 okay (flat / on plan) · 🔴 needs attention (down, or RPE-cap breach). Show **how

@@ -1078,3 +1078,17 @@ review because I'm probably going to review it over the weekends and not on week
 - The scheduled cloud task moved from Sun 12:39 to **Fri + Sat 19:47 Toronto**.
 → rules: `draft-before-the-weekend` (new)
 
+### 2026-12-04 · general · block review on the same schedule as the draft · 2026-Q4-B08 →
+**Feedback:** "Shouldn't the current block review also be generated on schedule? I think we should do that at the
+same time as, exactly the same as, when we are drafting the next block, right? Is it not scheduled?"
+**Verified:** not scheduled. Draft mode explicitly skipped the review gate and left the retrospective to a manual
+step after W5. B6's review was written late; B7's is still unwritten as of today.
+**Coach's position:** agreed, and ordered: the review runs **first** in the same session, the draft is designed
+from it. W5 is a deload, so W1–W4 is the review that matters; W5 is a short addendum at finalization.
+**Actions taken:**
+- `reviewing-block`: new *Provisional mode* (W1–W4, PROVISIONAL REVIEW banner, no Sheet credentials needed).
+- `designing-training-block` draft mode: Step 0 now runs the provisional review instead of skipping it.
+- Routine prompt + scheduled task: review → draft → one PR with both.
+- `handover.py` reports a provisional review as written-for-W1–W4; `notify` links it in the Telegram heads-up.
+→ rules: `review-with-draft` (new)
+

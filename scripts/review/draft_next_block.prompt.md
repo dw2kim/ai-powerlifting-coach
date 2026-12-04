@@ -27,16 +27,22 @@ reviews the draft over the weekend, so it has to land tonight if it's due. Do th
    ```
    If any title ends with `(end-of-W4)`, **stop**: the draft exists and is awaiting his review.
 
-2. **Draft the next block.** Invoke the `designing-training-block` skill in **draft mode**
-   (see its "Draft mode" section). Work off the W1–W4 actuals in the repo's Hevy archive. Obey
-   `reference/programming-rules.md` in full. Write `brain/next-block-draft.md` +
-   `brain/next-block-draft.json` with the PROVISIONAL banner. Do **not** touch
-   `current-block.*`, do **not** archive, do **not** push to Hevy.
+2. **Review the running block (W1–W4).** Invoke the `reviewing-block` skill in **provisional
+   mode** (see its "Provisional mode" section). Write `reviews/<current block id>.md` with the
+   PROVISIONAL REVIEW banner, update `reviews/README.md` and `data/maxes.md`. Plan comes from
+   `brain/current-block.json`, notes from the Hevy archive; there are no Sheet credentials here.
 
-3. **Deliver.** Commit the two draft files on your session branch and push it, then open a
+3. **Draft the next block, from that review.** Invoke the `designing-training-block` skill in
+   **draft mode** (see its "Draft mode" section). The review's "what to improve" and "action
+   items" are the brief. Obey `reference/programming-rules.md` in full. Write
+   `brain/next-block-draft.md` + `brain/next-block-draft.json` with the PROVISIONAL banner. Do
+   **not** touch `current-block.*`, do **not** archive, do **not** push to Hevy.
+
+4. **Deliver.** Commit the review, the index, `data/maxes.md` and the two draft files on your
+   session branch and push it, then open a
    **draft** pull request titled `Draft: <next block id> (end-of-W4)`. The push trips the
    `draft-next-block` GitHub Action, which renders the Sheet and sends the Telegram heads-up.
    It has the credentials and this session doesn't. Do **not** run `draft_next_block notify`
    here, because it will fail for lack of credentials.
 
-Keep it provisional. The athlete reviews it during W5 and finalizes after the block review.
+Keep both provisional. The athlete reads them over the weekend, and finalizes after W5.

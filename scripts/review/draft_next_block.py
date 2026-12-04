@@ -191,6 +191,16 @@ def _glance(block: dict) -> str:
     return "\n".join(lines)
 
 
+def _review_line() -> str:
+    """Point at the running block's W1–W4 review, written in the same run (`review-with-draft`)."""
+    try:
+        bid = json.loads(CURRENT_BLOCK.read_text()).get("block_id")
+    except (OSError, json.JSONDecodeError):
+        return ""
+    path = handover.REVIEWS / f"{bid}.md"
+    return f"📝 {bid} review (W1–W4): reviews/{bid}.md\n\n" if bid and path.exists() else ""
+
+
 def sync_log(skip: bool) -> bool:
     if skip:
         print("Skipping Hevy sync.")
@@ -259,6 +269,7 @@ def cmd_notify(args) -> int:
         f"Drafted end of W4 from W1–W4 actuals. <i>Provisional</i> — review during the W5 "
         f"deload, finalize after the block review.\n\n"
         f"{_glance(block)}\n\n"
+        f"{_review_line()}"
         f"Sheet: {url}"
     )
     if args.dry_run:
