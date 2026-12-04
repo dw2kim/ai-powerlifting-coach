@@ -25,7 +25,7 @@
 | 2026-09-11 | **given** | lower back | anesthetic | W5 D4 (deload). **Confirmed by the athlete 2026-09-23**: *"I did get the same pain trigger point injections a few times. It was pretty similar, just on the lower back."* Same visit produced a 3-week oral course — baclofen 10 mg BID + pregabalin 25 mg BID — see `active-issues.md` → *Visit 2026-09-11*. |
 
 | 2026-10-30 | given | lower back | anesthetic | Reported 2026-11-08 (nine days late). **2–3 sites**, down from the series high of ~10–15. Doctor: *"looked good"*, *"maybe I can come back after 1-3 additional session."* ❓ time of day vs the 6 am B6 W5 sumo unconfirmed — the 10-30 sumo check reads as post-injection until it is. |
-| 2026-11-27 | expected | lower back | anesthetic | Fri — **B7 W4 D4, the 405 sumo day.** Pull at 6 am before the shot. W5 deload follows, so the flare window costs nothing. |
+| 2026-11-27 | given | lower back | anesthetic | Confirmed by the athlete 2026-12-04. Fri, **B7 W4 D4** — sumo 415×3 @7.5 logged at **6:31 am ET, before the shot**. Athlete the same day: back *"almost healed (90%)"*. |
 
 | 2026-12-18 | expected | lower back | anesthetic | **Confirmed 2026-12-04 by the athlete: Fri 12-18, and it is the LAST shot of the series.** Fri = **B8 W2 D4** — sumo at 6 am, before it. Mon 12-21 (B8 W3 D1) is ~66 h post — inside the window, so the squat runs the floor only (430). |
 

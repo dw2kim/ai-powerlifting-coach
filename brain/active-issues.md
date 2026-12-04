@@ -277,6 +277,16 @@ stops. The thing that ends is the masking; the thing that starts is the honest r
 are the first clean data since July, so they matter more, not less. **Ask on 12-18:** the elbows (both sides),
 and say the numbers — B7 sumo 415×3 on the 11-27 morning, B8 squat aiming at 455–465.
 
+**Same day — symptom report + the 11-27 shot confirmed.** Athlete, 2026-12-04: *"yes, I got the Nov 27 shot.
+… my back is now almost healed (90%), so I think we can regain the strength."* The log puts the 11-27 sumo
+(415×3 @7.5) at **6:31 am ET — before the shot**, so that pull was not under the anesthetic.
+- **Clinical fact:** the shot was given 11-27. **Athlete's read:** ~90% healed (up from the ~80% site-count drop
+  on 11-08) → time to regain strength. Self-report, while still inside the series; not a clinician's statement.
+- **Coach's read:** agreed on direction, and **B8 is already that plan**: squat 405 → a 455–465 triple in W4.
+  **Training delta: none.** The 90% doesn't move the sumo 405 ceiling (`sumo-back-cap`, B9 reopens it) and doesn't
+  touch the hard stops. The risk at 90% isn't the back, it's the pattern: four written axial ceilings exceeded in
+  four blocks, each time on feeling good. The lids are where "regain" turns into "re-injure".
+
 **Open questions for the next visit — Fri 2026-12-18 (the last one)** *(was 11-27)* *(raised 2026-09-22, trimmed 2026-09-23, updated 2026-11-08)*:
 - [x] ~~**Is there a next appointment, and does the injection series continue past 2026-09-11?**~~
   **Answered 2026-11-08:** visit 10-30, next **11-27**, probably one more in December, then the series ends.
