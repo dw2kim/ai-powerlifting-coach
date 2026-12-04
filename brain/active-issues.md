@@ -156,7 +156,7 @@ informed, and it has an end condition. **Normal = the pre-injury norm, 455–485
 
 | Gate | Status | Lifts when |
 |---|---|---|
-| `masked-pain-load-cap` (axial, post-injection windows) | **still binds** inside each 72 h window | **The last shot** (11-27, then ~December). After it, no window, no cap. |
+| `masked-pain-load-cap` (axial, post-injection windows) | **still binds** inside each 72 h window | **The last shot — Fri 2026-12-18** (confirmed 2026-12-04). Its window closes ~Mon 12-21 morning; after it, no window, no cap. |
 | `sumo-back-cap` 405 ceiling | **binds through B7 and B8** | **Re-opened in B9** as a gated ladder to the norm — see the rule's 2026-11-08 amendment. |
 | Squat | already a normal primary (return closed 10-18) | B8 climbs to the 455–485 norm. |
 
@@ -268,12 +268,24 @@ The pain-masking effect is real but modest, not the blackout I implied.
 **Hard stops unchanged:** new or worsening leg symptoms, night or rest pain, pain not settling
 within 24 h, or two consecutive `sore` axial checks → axial work stops, back to the clinic.
 
-**Open questions for the next visit — Fri 2026-11-27** *(raised 2026-09-22, trimmed 2026-09-23, updated 2026-11-08)*:
+### 2026-12-04 — the series has an end date
+
+**Clinical fact** (athlete, 2026-12-04): *"Dec 18. It'll be the last one. No more shots afterward."*
+**Coach's read:** the series ending lifts the **window** cap (`masked-pain-load-cap`) after Mon 12-21 — it does
+**not** lift `sumo-back-cap` (405, durable through B8, re-opened in B9 as a ladder) and does not change the hard
+stops. The thing that ends is the masking; the thing that starts is the honest read — the back checks from W3 on
+are the first clean data since July, so they matter more, not less. **Ask on 12-18:** the elbows (both sides),
+and say the numbers — B7 sumo 415×3 on the 11-27 morning, B8 squat aiming at 455–465.
+
+**Open questions for the next visit — Fri 2026-12-18 (the last one)** *(was 11-27)* *(raised 2026-09-22, trimmed 2026-09-23, updated 2026-11-08)*:
 - [x] ~~**Is there a next appointment, and does the injection series continue past 2026-09-11?**~~
   **Answered 2026-11-08:** visit 10-30, next **11-27**, probably one more in December, then the series ends.
 - [x] ~~**NEW 2026-11-08 — what does "come back after 1–3 sessions" mean?**~~ **Answered same day:** back to
   normal heavy lifting, and the doctor has heard the loads.
-- [ ] **When is the December visit?** It lands inside B8 (heavy squat) — its 72 h window needs planning.
+- [x] ~~**When is the December visit?**~~ **Answered 2026-12-04:** **Fri 2026-12-18, and it's the last shot** —
+  athlete: *"Dec 18. It'll be the last one. No more shots afterward."* Training consequence (B8 draft): W2-D4 sumo
+  at 6 am before it; W3-D1 squat (Mon 12-21, ~66 h post) is **floor only, 430**. From Tue 12-22 on, every back
+  check is chemically honest for the first time since 2026-07-03.
 - [x] ~~**Tell him you are squatting and deadlifting again, and at what weight.**~~ **✅ Done by 2026-10-30** (athlete, 2026-11-08: *"He heard it"*). Original text: **Sixth block owed as of
   2026-11-01** — the numbers to say out loud are **squat 435×3** and **sumo 315×3**, and B7 takes sumo to
   345–405. He prescribed a muscle relaxant to someone doing this.
