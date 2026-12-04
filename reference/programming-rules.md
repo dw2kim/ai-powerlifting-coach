@@ -81,7 +81,8 @@
     "fine"** (`brain/back-checks.md`).
   - **"tight" → hold the rung**, repeat the same load next session. A hold is not a failure; it's
     the ladder working.
-  - **"sore" twice in a row → stop axial work** and back to the clinic (unchanged escalation).
+  - **"sore" → `sore-step-down`** (1: skip the top set · 2 in a row: back-off loads · 3 in a row: stop
+    heavy axial, call the clinic). Replaced "twice = stop" on 2026-12-05.
   Set the destination from the Hevy log, but treat the **ramp rate** as the exposure. While
   injections continue, every rung remains an absolute load under `masked-pain-load-cap`, never an
   RPE target. [FB 2026-08-29]
@@ -442,16 +443,30 @@
   Silence reads as **`fine`**. He reports only when the back is **`tight`**, **`sore`**, or shows a hard-stop
   symptom (leg symptoms, night/rest pain, pain not settling in 24 h). Every rule below that says "gated on the
   back check" now reads: **no report = fine, AND the lift's logged top set is at or under its RPE cap** —
-  the log carries the gate, not a daily word. A reported `tight` still holds that lift's next step; two
-  `sore` in a row still stops axial work and sends him to the clinic. Reviews don't ask for checks or list
+  the log carries the gate, not a daily word. A reported `tight` still holds that lift's next step; a reported
+  `sore` steps load down per `sore-step-down`. Reviews don't ask for checks or list
   "missing" ones (`back_checks.compliance` counts silent sessions as fine from that date).
   **Why:** back ~90% (athlete), last injection 2026-12-18, clinic cleared normal heavy lifting
   (2026-11-08), and the daily word ran 2-of-9 in B7 anyway — a gate he doesn't feed holds only on paper.
   **Reverts to daily checks** on any `sore`, any hard-stop symptom, or a clinician restriction.
   [FB 2026-12-04]
+- **sore-step-down** — Consecutive `sore` reports on axial sessions step the load down; they don't stop it
+  at once. **1 sore** → that lift's next session skips its top set, back-off sets only. **2 in a row** → squat
+  AND sumo at back-off loads only, until a session comes back without a sore report. **3 in a row** → heavy
+  squat and deadlift **stop**, and he calls the clinic. Anything between two sores that isn't sore breaks the
+  run (a `fine`, a `tight`, or a silent session, which reads fine). **Symptom hard stops are separate and
+  immediate**: new or worsening leg symptoms, night or rest pain, pain not settling in 24 h.
+  **Why:** "two sore = stop" was written 2026-08-07 as a condition of training against the doctor's advice,
+  mid-injection-series. The athlete didn't set it, and the context is gone (cleared, ~90%, last shot 12-18).
+  He proposed four; three is the compromise — four sore sessions is ~1.5 weeks of heavy loading on a back
+  reporting its worst word. [FB 2026-12-05]
 - **draft-before-the-weekend** — The next-block draft lands **Friday 8 pm of the penultimate week** (W4)
   when that week's last session is logged, **Saturday 8 pm at the latest** — never Sunday. He reviews over
   the weekend, not on weekdays. [FB 2026-12-04]
+- **review-with-draft** — The same end-of-W4 run **reviews the running block first (W1–W4, provisional),
+  then drafts the next block from that review**. Both land together for the weekend. W5 (deload) gets a short
+  addendum at finalization; the review is never rewritten. A draft written without its review is incomplete.
+  [FB 2026-12-04]
 - **review-status-emoji** — Every review (session, weekly, block) reports the Big-5 progress
   with a **status emoji** per lift so it's glanceable: 🟢 great (e1RM up / cap held / ahead of
   plan) · 🟡 okay (flat / on plan) · 🔴 needs attention (down, or RPE-cap breach). Show **how
@@ -524,7 +539,7 @@
   concern. **Never grind sumo** — any back rounding or bar-speed drop = rack it. Progress toward
   the ceiling only when RPE holds ≤7 **and** the next-morning back check is clean (logged in
   `brain/back-checks.md`; `python -m scripts.review.back_checks` reports compliance and trips
-  the two-'sore'-in-a-row escalation). This is a
+  the `sore-step-down` escalation). This is a
   **durable** rule, distinct from the temporary injection-series axial cap in `active-issues.md`
   (that one lifts on doctor clearance; this stays until a long pain-free stretch). Revisit the band
   upward only on sustained clean pulling. [FB 2026-07-22]

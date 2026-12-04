@@ -64,3 +64,25 @@ athlete's planning surface (planned loads, RPE targets, athlete notes) — usefu
 
 Soft but honest (per the active project instructions). It's a review to learn from, not a scolding — but if a cap was
 blown or a deload was skipped, say so plainly. Always include the WHY.
+
+## Provisional mode (end of W4, run by the draft routine)
+
+The end-of-W4 routine (`scripts/review/draft_next_block.prompt.md`, Fri/Sat 19:47 Toronto,
+`review-with-draft`) runs this skill **first**, then designs the next block from what it found.
+W5 is a deload: it produces no design-relevant data, so W1–W4 is the whole review that matters.
+
+- **Window:** W1 Monday → today (W4's last session). Same procedure, steps 1–7.
+- **Banner** as the first line of `reviews/<block-id>.md`, exactly:
+  `> ⚠️ PROVISIONAL REVIEW — W1–W4 only, written end of W4 with the next-block draft. W5 addendum at finalization.`
+  `scripts/review/handover.py` reads that phrase to report the review as written-but-provisional.
+- **No Google credentials in the cloud session.** Plan from `brain/current-block.json`; the
+  athlete's subjective notes from the Hevy exercise notes in `data/logs/sessions/`. Skip the
+  Sheet. `reconcile_loads` runs offline.
+- **Maxes (step 5):** write them. A deload week never sets a max.
+- **Index (step 6):** add the row with "(W1–W4; W5 pending)" in the window column.
+- Commit it in the same PR as the draft — it's the reason the draft says what it says.
+
+**At finalization (after W5):** append a short `## W5 addendum` (deload executed as written or
+crept, anything W5 changed), **delete the banner**, fix the index window. That's the whole job —
+don't rewrite the W1–W4 review.
+

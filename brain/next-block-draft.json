@@ -73,7 +73,7 @@
           "name": "Low-bar Squat",
           "tier": "primary",
           "display_load": "405 -> 425",
-          "notes": "W1 - SQUAT IS THE BLOCK, and it goes FIRST on D1. Floor 405x3, work up to @7, LID 425. Take the heaviest triple at or under @7 and stop. Above the floor is not creep; above the lid IS - and it costs next week's range. Backoffs 4x4 @ 335, keyed off the floor, not off what you reached. Climb in 10s. Depth every rep - you flagged depth at 445 in B1. Hard stops: leg symptoms, night/rest pain, pain not settling in 24 h, or two `sore` checks -> axial work stops. Back: tell me only if it's tight or sore (back-check-by-exception).",
+          "notes": "W1 - SQUAT IS THE BLOCK, and it goes FIRST on D1. Floor 405x3, work up to @7, LID 425. Take the heaviest triple at or under @7 and stop. Above the floor is not creep; above the lid IS - and it costs next week's range. Backoffs 4x4 @ 335, keyed off the floor, not off what you reached. Climb in 10s. Depth every rep - you flagged depth at 445 in B1. Hard stops: leg symptoms, night/rest pain, pain not settling in 24 h -> axial work stops. Sore steps down: 1 = skip the top set, 2 in a row = back-off loads, 3 in a row = stop. Back: tell me only if it's tight or sore (back-check-by-exception).",
           "sets": [
             {
               "type": "warmup",
@@ -882,7 +882,7 @@
           "name": "Low-bar Squat",
           "tier": "primary",
           "display_load": "415 -> 435",
-          "notes": "W2 - SQUAT IS THE BLOCK, and it goes FIRST on D1. Floor 415x3, work up to @7.5, LID 435. Take the heaviest triple at or under @7.5 and stop. Above the floor is not creep; above the lid IS - and it costs next week's range. Backoffs 4x4 @ 345, keyed off the floor, not off what you reached. Climb in 10s. Depth every rep - you flagged depth at 445 in B1. Hard stops: leg symptoms, night/rest pain, pain not settling in 24 h, or two `sore` checks -> axial work stops. Back: tell me only if it's tight or sore (back-check-by-exception).",
+          "notes": "W2 - SQUAT IS THE BLOCK, and it goes FIRST on D1. Floor 415x3, work up to @7.5, LID 435. Take the heaviest triple at or under @7.5 and stop. Above the floor is not creep; above the lid IS - and it costs next week's range. Backoffs 4x4 @ 345, keyed off the floor, not off what you reached. Climb in 10s. Depth every rep - you flagged depth at 445 in B1. Hard stops: leg symptoms, night/rest pain, pain not settling in 24 h -> axial work stops. Sore steps down: 1 = skip the top set, 2 in a row = back-off loads, 3 in a row = stop. Back: tell me only if it's tight or sore (back-check-by-exception).",
           "sets": [
             {
               "type": "warmup",
@@ -1690,7 +1690,7 @@
           "name": "Low-bar Squat",
           "tier": "primary",
           "display_load": "430 (floor only)",
-          "notes": "W3 - SQUAT, FLOOR ONLY THIS WEEK. 430x3 @<=8 and stop - no work-up, no lid. POST-SHOT WINDOW: the December shot is Fri 12-18 (the LAST one of the series). This squat is ~66 h after it - inside the 72 h window, so FLOOR ONLY: 430x3 and stop, no range, no lid (masked-pain-load-cap). The anaesthetic/steroid can mask what the back would normally tell you. Backoffs 4x4 @ 355. Depth every rep. Hard stops as always: leg symptoms, night/rest pain, pain not settling in 24 h, or two `sore` checks -> axial work stops. Back: tell me only if it's tight or sore (back-check-by-exception). HOLIDAY WEEK: 3-day powerlifting week, Mon/Tue/Wed (you're away Dec 24-26). D3 is dropped, not moved: its dip comes to Tuesday, its 3ct pause bench and lat/quad work skip a week.",
+          "notes": "W3 - SQUAT, FLOOR ONLY THIS WEEK. 430x3 @<=8 and stop - no work-up, no lid. POST-SHOT WINDOW: the December shot is Fri 12-18 (the LAST one of the series). This squat is ~66 h after it - inside the 72 h window, so FLOOR ONLY: 430x3 and stop, no range, no lid (masked-pain-load-cap). The anaesthetic/steroid can mask what the back would normally tell you. Backoffs 4x4 @ 355. Depth every rep. Hard stops as always: leg symptoms, night/rest pain, pain not settling in 24 h -> axial work stops. Sore steps down (1: skip top set, 2: back-offs, 3: stop). Back: tell me only if it's tight or sore (back-check-by-exception). HOLIDAY WEEK: 3-day powerlifting week, Mon/Tue/Wed (you're away Dec 24-26). D3 is dropped, not moved: its dip comes to Tuesday, its 3ct pause bench and lat/quad work skip a week.",
           "sets": [
             {
               "type": "warmup",
@@ -2688,7 +2688,7 @@
           "name": "Low-bar Squat",
           "tier": "primary",
           "display_load": "440 -> 465",
-          "notes": "W4 - SQUAT IS THE BLOCK, and it goes FIRST on D1. Floor 440x3, work up to @8, LID 465. Take the heaviest triple at or under @8 and stop. Above the floor is not creep; above the lid IS - and it costs next week's range. Backoffs 3x4 @ 365, keyed off the floor, not off what you reached. Climb in 10s. Depth every rep - you flagged depth at 445 in B1. Hard stops: leg symptoms, night/rest pain, pain not settling in 24 h, or two `sore` checks -> axial work stops. Back: tell me only if it's tight or sore (back-check-by-exception). PEAK - and also the bench peak, same session: this is a meet-order day (squat, then bench). The norm you're walking back to is 455-485; a 455-465 triple here is the target, not a PR attempt.",
+          "notes": "W4 - SQUAT IS THE BLOCK, and it goes FIRST on D1. Floor 440x3, work up to @8, LID 465. Take the heaviest triple at or under @8 and stop. Above the floor is not creep; above the lid IS - and it costs next week's range. Backoffs 3x4 @ 365, keyed off the floor, not off what you reached. Climb in 10s. Depth every rep - you flagged depth at 445 in B1. Hard stops: leg symptoms, night/rest pain, pain not settling in 24 h -> axial work stops. Sore steps down: 1 = skip the top set, 2 in a row = back-off loads, 3 in a row = stop. Back: tell me only if it's tight or sore (back-check-by-exception). PEAK - and also the bench peak, same session: this is a meet-order day (squat, then bench). The norm you're walking back to is 455-485; a 455-465 triple here is the target, not a PR attempt.",
           "sets": [
             {
               "type": "warmup",

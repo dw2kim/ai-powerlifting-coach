@@ -17,7 +17,8 @@ reads them.
 
 What it computes:
   - **compliance** — every axial session in a window, joined to its check (or flagged missing)
-  - **escalation** — two "sore" checks in a row stops axial work outright (active-issues.md)
+  - **escalation** — `sore-step-down` (FB 2026-12-05): consecutive `sore` reports step axial load
+    down — 1: skip the top set · 2: back-off loads only · 3: stop heavy axial, call the clinic
   - **injection comparison** — off-week checks vs injection-week checks. Anesthetic wears
     off in hours and the local flare closes by ~72 h, so an injection-free week is a
     chemically honest read. This is the athlete's own open question — he suspects the
@@ -353,16 +354,28 @@ def compliance(start: str, end: str, checks: list[Check] | None = None) -> dict:
     }
 
 
+# `sore-step-down` [FB 2026-12-05]: consecutive `sore` reports on axial sessions -> what happens.
+SORE_STEPS = {
+    1: ("skip-top", "Next session of that lift: no top set, back-off sets only."),
+    2: ("backoff", "Squat AND sumo at back-off loads only, until a session without a sore report."),
+    3: ("stop", "Heavy squat and deadlift stop. Call the clinic."),
+}
+STOP_AT = 3
+
+
 def escalation(checks: list[Check] | None = None,
                sessions: list[dict] | None = None,
                today: str | None = None) -> dict:
-    """Two 'sore' checks on consecutive axial days stops axial work outright — not
-    'reduce', stop (brain/active-issues.md, athlete-override conditions 2026-08-07).
+    """`sore-step-down` [FB 2026-12-05]: the current run of `sore` reports steps axial load down.
+    1 sore -> skip the top set; 2 in a row -> back-off loads only; **3 in a row -> heavy axial
+    stops** and he calls the clinic. Replaces the 2026-08-07 "two sore = stop", which was written
+    as a condition of training against the doctor's advice mid-injection-series; that's over.
+    Hard-stop *symptoms* (leg symptoms, night/rest pain, pain not settling in 24 h) are separate
+    and still stop at once; they aren't counted here.
 
-    'In a row' means consecutive **axial sessions**, not consecutive rows in the file.
-    An unlogged session between two sore checks breaks the run: those were not two sore
-    days in a row, they were two sore days with an unknown one in between, and halting
-    the block on that would burn the alarm's credibility the first time it fired.
+    'In a row' means consecutive **axial sessions**, not consecutive rows in the file. Anything
+    between two sore reports that isn't sore breaks the run: a `fine`/`tight`, a silent session
+    (silence = fine since `back-check-by-exception`), or an unlogged one before that.
     """
     checks = load_checks() if checks is None else checks
     if sessions is None:
@@ -374,32 +387,35 @@ def escalation(checks: list[Check] | None = None,
     # synced log (added by hand with an explicit --lift) so it still counts.
     by_date = {c.session_date: c for c in checks}
     timeline = sorted({s["date"] for s in sessions} | set(by_date))
-    statuses = [by_date[d].status if d in by_date else None for d in timeline]
+    # Silence = fine from BY_EXCEPTION_FROM (`back-check-by-exception`); before it, unknown.
+    statuses = [by_date[d].status if d in by_date else ("fine" if d >= BY_EXCEPTION_FROM else None)
+                for d in timeline]
 
-    runs, streak = [], []
-    for i, st in enumerate(statuses):
-        if st == "sore":
-            streak.append(i)
-        else:
-            if len(streak) >= 2:
-                runs.append(streak)
-            streak = []          # a non-sore check OR an unlogged session breaks it
-    if len(streak) >= 2:
-        runs.append(streak)
+    # The run that counts is the one reaching the most recent REPORTED session, with
+    # nothing but sore in it. A later silent session (= fine) ends it.
+    reported = [i for i, st in enumerate(statuses) if st is not None]
+    last = reported[-1] if reported else None
+    streak: list[int] = []
+    if last is not None and all(st is None for st in statuses[last + 1:]):
+        i = last
+        while i >= 0 and statuses[i] == "sore":
+            streak.insert(0, i)
+            i -= 1
+    n = min(len(streak), STOP_AT)
+    step, action = SORE_STEPS.get(n, ("none", ""))
 
-    # Tripped only while the run is still the latest word: it must reach the most
-    # recent *checked* session, with no clean check since.
-    checked = [i for i, st in enumerate(statuses) if st is not None]
-    last_checked = checked[-1] if checked else None
-    current = next((r for r in runs if last_checked is not None and r[-1] == last_checked), None)
-    latest = runs[-1] if runs else None
+    # History: did any run ever reach the stop?
+    ever, run = False, 0
+    for st in statuses:
+        run = run + 1 if st == "sore" else 0
+        ever = ever or run >= STOP_AT
     return {
-        "tripped": current is not None,
-        "ever_tripped": bool(runs),
-        "dates": [timeline[i] for i in (current or latest or [])],
-        "unchecked_since": [
-            timeline[i] for i in range(last_checked + 1, len(timeline))
-        ] if last_checked is not None else [],
+        "streak": len(streak),
+        "step": step,
+        "action": action,
+        "tripped": len(streak) >= STOP_AT,
+        "ever_tripped": ever,
+        "dates": [timeline[i] for i in streak],
     }
 
 
@@ -486,9 +502,10 @@ def render(summary_blob: dict) -> str:
             lines.append(f"- ⬜ **{r['session_date']}** ({r['lift']}) — **no check logged**")
     if comp["missing"]:
         lines += ["", f"⚠️ **{len(comp['missing'])} missing.** No check, no progression."]
-    if esc["tripped"]:
-        lines += ["", f"🚨 **ESCALATION — two 'sore' checks in a row** ({', '.join(esc['dates'])}). "
-                      "Axial work stops, not reduces. Back to the clinic."]
+    if esc["streak"]:
+        mark = "🚨" if esc["tripped"] else "🟡"
+        lines += ["", f"{mark} **{esc['streak']} 'sore' in a row** ({', '.join(esc['dates'])}) — "
+                      f"{esc['action']}"]
     lines.append("")
     if not inj.get("available"):
         lines.append(f"_Injection comparison unavailable: {inj.get('reason')}._")

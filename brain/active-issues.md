@@ -161,7 +161,8 @@ informed, and it has an end condition. **Normal = the pre-injury norm, 455–485
 | Squat | already a normal primary (return closed 10-18) | B8 climbs to the 455–485 norm. |
 
 **Hard stops are unchanged and outlive the clearance**: new or worsening leg symptoms, night or rest pain,
-pain not settling in 24 h, or two `sore` axial checks running → axial work stops, back to the clinic.
+pain not settling in 24 h → axial work stops, back to the clinic. *(Soreness: `sore-step-down` from 2026-12-05 —
+1 sore skips the top set, 2 in a row back-off loads, 3 in a row stops. Was "two sore = stop".)*
 
 **Correction.** On 2026-11-01 this file and `current-block.md` said *"no appointment on file"* and *"six
 blocks owed"* — **there had been a visit two days earlier.** Same failure as every other fact that lived
@@ -266,7 +267,7 @@ The pain-masking effect is real but modest, not the blackout I implied.
 - **Expiry: course finished AND one clean unmedicated check.** Not on how it feels.
 
 **Hard stops unchanged:** new or worsening leg symptoms, night or rest pain, pain not settling
-within 24 h, or two consecutive `sore` axial checks → axial work stops, back to the clinic.
+within 24 h → axial work stops, back to the clinic. Soreness steps down per `sore-step-down` (3 in a row = stop).
 
 ### 2026-12-04 — the series has an end date
 

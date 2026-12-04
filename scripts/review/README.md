@@ -132,7 +132,7 @@ and 12-06 (catch-up), so the guard was never the problem. Now wired:
 
 | Half | Where | What |
 |---|---|---|
-| Draft | **Scheduled Claude Code cloud session**, `CRON_TZ=America/Toronto 47 19 * * 5,6` (Fri + Sat), fresh session per firing | Runs `draft_next_block.prompt.md`: guard (`--no-sync`; `sync-hevy-log` runs Fri + Sat at 17:30 EST / 18:30 EDT so D4 is in the repo) → draft-mode design → commit, push, draft PR. W4 Fri drafts once W4's last session is logged; W4 Sat drafts regardless (`draft-before-the-weekend`, FB 2026-12-04). Every other firing stops at the guard. |
+| Draft | **Scheduled Claude Code cloud session**, `CRON_TZ=America/Toronto 47 19 * * 5,6` (Fri + Sat), fresh session per firing | Runs `draft_next_block.prompt.md`: guard (`--no-sync`; `sync-hevy-log` runs Fri + Sat at 17:30 EST / 18:30 EDT so D4 is in the repo) → **W1–W4 block review (`reviewing-block`, provisional)** → draft-mode design from it → commit, push, one draft PR with both (`review-with-draft`). W4 Fri drafts once W4's last session is logged; W4 Sat drafts regardless (`draft-before-the-weekend`, FB 2026-12-04). Every other firing stops at the guard. |
 | Delivery | **GitHub Actions** `draft-next-block.yml`, on any push touching `brain/next-block-draft.json` | `draft_next_block notify --no-commit`: Sheet + Telegram. Has the secrets the session lacks. |
 
 The scheduled task lives on the account, not in the repo. **If the prompt file changes, update

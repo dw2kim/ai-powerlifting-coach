@@ -74,6 +74,18 @@ def draft_status(block_id: str) -> tuple[str, str | None]:
     return "current", did
 
 
+# First line of a review written at the end of W4, before the deload (`review-with-draft`).
+PROVISIONAL_REVIEW = "PROVISIONAL REVIEW"
+
+
+def _review_provisional(block_id: str) -> bool:
+    path = REVIEWS / f"{block_id}.md"
+    try:
+        return path.exists() and PROVISIONAL_REVIEW in path.read_text().splitlines()[0]
+    except (OSError, IndexError):
+        return False
+
+
 def state(block: dict, today: date_cls) -> dict:
     """Handover readiness for the running block as of `today`."""
     block_id = block.get("block_id")
@@ -94,6 +106,7 @@ def state(block: dict, today: date_cls) -> dict:
         "draft_status": status,
         "draft_block_id": draft_id,
         "review_present": (REVIEWS / f"{block_id}.md").exists(),
+        "review_provisional": _review_provisional(block_id),
         # Quiet until the penultimate week; the draft is due W4 Fri 8 pm (Sat 8 pm at the latest).
         "active": week_no >= weeks - 1,
     }
@@ -128,7 +141,10 @@ def render(st: dict) -> str:
         lines.append(f"<b>📋 Block handover — {st['block_id']} ends {st['end_date']} "
                      f"({st['days_to_end']} days).</b>")
 
-    if st["review_present"]:
+    if st["review_present"] and st.get("review_provisional"):
+        lines.append(f"🟡 Block review written for W1–W4 (<code>reviews/{st['block_id']}.md</code>) — "
+                     "the W5 addendum is added at finalization.")
+    elif st["review_present"]:
         lines.append(f"✅ Block review written (<code>reviews/{st['block_id']}.md</code>).")
     elif st["ended"]:
         lines.append("🔴 <b>No block review.</b> It is the gate on designing the next block — "
