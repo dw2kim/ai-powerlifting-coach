@@ -1078,3 +1078,7 @@ fourth axial ceiling run hot in four blocks. B8's answer is mechanical, not anot
 - **Draft before the weekend** (`draft-before-the-weekend`). The end-of-W4 draft moved from Sun 12:39 to
   **Fri 19:47 (if D4 is logged) / Sat 19:47 at the latest**, Toronto. He reviews on weekends, not weekdays.
   The Sunday slot gave him half a day. Saturday's run skips if Friday's draft PR is still open.
+- **2026-12-05 — "two sore = stop" retired for `sore-step-down`** (1 sore: skip the top set · 2: back-offs · 3: stop
+  + clinic). He didn't remember setting it, and he hadn't: I wrote it 2026-08-07 as a condition of training against
+  the doctor's advice. **Lesson: a condition attached to an override outlives its context unless it carries its
+  reason and an expiry.** He proposed 4; settled on 3.

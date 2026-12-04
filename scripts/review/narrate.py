@@ -38,11 +38,12 @@ You are writing the athlete's WEEKLY check-in, delivered to Telegram. It must:
   for next week.
 - Back checks are BY EXCEPTION since 2026-12-04 (`back-check-by-exception`): the athlete no
   longer sends a daily word, and silence reads as fine. Do NOT ask for checks and do NOT
-  list "missing" ones. Mention `back_checks` only if a session in `compliance.sessions` was
-  reported `tight` or `sore` (name it, one line: tight holds that lift's next step), or if
-  `escalation.tripped` — that leads the entire message: two "sore" checks in a row means
-  axial work STOPS (not reduces) and he goes back to the clinic. Otherwise say nothing about
-  the back at all.
+  list "missing" ones. Mention the back only if a session in `compliance.sessions` was
+  reported `tight` or `sore`, or `escalation.streak` > 0. `sore-step-down`: state
+  `escalation.action` verbatim — 1 sore: that lift skips its top set next session; 2 in a
+  row: squat and sumo at back-off loads only; 3 in a row (`escalation.tripped`): heavy
+  squat and deadlift STOP, call the clinic — that leads the entire message. Otherwise say
+  nothing about the back at all.
 - If `load_drift` is present, add ONE short line on the plan-vs-log load sync: name the
   accessories whose Sheet numbers were corrected (`changes`) and say the Sheet now matches
   what he actually lifts. If `load_drift.items` flags drift on a PRIMARY or SECONDARY
@@ -147,13 +148,14 @@ def render_fallback(stats: dict) -> str:
     if bc:
         comp, esc = bc["compliance"], bc["escalation"]
         flagged = [r for r in comp["sessions"] if r.get("status") in ("tight", "sore")]
-        if esc["tripped"] or flagged or comp["missing"]:
+        if esc["streak"] or flagged or comp["missing"]:
             lines += ["", f"<b>Back</b>: {len(flagged)} flagged of {comp['expected']} axial sessions."]
         for r in flagged:
             lines.append(f"🟡 {r['session_date']} ({r['lift']}) reported <b>{r['status']}</b> — that lift holds.")
-        if esc["tripped"]:
-            lines.append(f"🚨 <b>Two 'sore' in a row</b> ({', '.join(esc['dates'])}) — "
-                         "axial work STOPS. Back to the clinic.")
+        if esc["streak"]:
+            mark = "🚨" if esc["tripped"] else "🟡"
+            lines.append(f"{mark} <b>{esc['streak']} 'sore' in a row</b> "
+                         f"({', '.join(esc['dates'])}) — {esc['action']}")
         elif comp["missing"]:
             lines.append(f"⬜ Owed: {', '.join(comp['missing'])}. "
                          "<b>No check, no progression.</b>")

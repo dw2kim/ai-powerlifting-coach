@@ -1092,3 +1092,20 @@ from it. W5 is a deload, so W1–W4 is the review that matters; W5 is a short ad
 - `handover.py` reports a provisional review as written-for-W1–W4; `notify` links it in the Telegram heads-up.
 → rules: `review-with-draft` (new)
 
+### 2026-12-05 · general · "two sore = stop" replaced by a step-down · 2026-Q4-B08 →
+**Feedback:** "I don't recall I set the rule like this. Also, two sore in a row shouldn't stop the squats and
+deadlift. I believe that's not good. Maybe we have to wait for four or more in a row, then might have to suggest
+stopping it." Then, on the coach's 3-vs-4 proposal: "go with 3, rewrite the rule."
+**Verified:** he's right that he didn't set it. It was written by the coach on **2026-08-07** (`brain/memory.md`)
+as a hard escalation trigger attached to his decision to keep training against the doctor's "stop heavy
+lifting", mid-injection-series, and copied forward since. That context is over.
+**Coach's position:** four is too long (~1.5 weeks of heavy axial on a back reporting its worst word); stopping
+at two is too blunt now. Step down instead, stop at three. Symptom hard stops stay immediate.
+**Actions taken:**
+- `scripts/review/back_checks.py` `escalation()`: returns the current sore `streak`, `step`
+  (skip-top / backoff / stop) and the `action`; `tripped` only at 3. A silent session after 2026-12-04 reads
+  fine and ends a run (bug caught while checking: it didn't, at first). `render` + `narrate.py` state the step.
+- Rules (`axial-return-ladder`, `back-check-by-exception`, `sumo-back-cap`), `active-issues.md` and the B8 draft
+  notes rewritten. No tests added, at the athlete's call.
+→ rules: `sore-step-down` (new)
+
