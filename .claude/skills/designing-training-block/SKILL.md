@@ -136,8 +136,9 @@ Before push_block can run:
 
 ## Draft mode (automated end-of-W4 next-block draft)
 
-The scheduled routine (`scripts/review/draft_next_block.py`, fired weekly Sun 13:00
-America/Toronto and gated to the **W4 Sunday** of the running block) invokes this skill in
+The scheduled routine (a cloud Claude Code session running
+`scripts/review/draft_next_block.prompt.md`, fired weekly Sun 12:39 America/Toronto and gated
+by `draft_next_block check` to the **W4 Sunday** of the running block) invokes this skill in
 **draft mode**. The intent: hand the athlete a reviewable *draft* of the next block during
 the W5 deload, so it can be finalized before the new block starts. W5 is a deload — it
 produces no design-relevant data, so W1–W4 actuals are the inputs and drafting now is correct.

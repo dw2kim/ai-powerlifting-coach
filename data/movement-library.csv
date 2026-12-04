@@ -19,7 +19,7 @@ Squat,Zercher Squat,,,Not for me,,,Noise.
 Squat,Overhead Squat,,,Not for me,,,Noise.
 Squat,Barbell Step-up,,,Not for me,,,Noise.
 Hinge,Sumo Deadlift,Sumo Deadlift,Sumo Deadlift,Primary,,,Comp deadlift. Light technique work only under the medical override.
-Hinge,Paused Sumo Deadlift,Paused Sumo Deadlift,,Secondary,yes,,"The pool's ""Paused Deadlift"". Loaded hinge — out until B6 clearance."
+Hinge,Paused Sumo Deadlift,Paused Sumo Deadlift,,Secondary,,,"The pool's ""Paused Deadlift"". Unblocked 2026-12-04 for B8 as the axial variant (axial-variant-weekly, FB 2026-11-08): fixed load, @7, pause above the knee. Other loaded hinges stay blocked."
 Hinge,Paused RDL,Paused RDL,,Secondary,yes,,Cut in B5. Loaded hinge.
 Hinge,Romanian Deadlift (Barbell),Romanian Deadlift (Barbell),,Secondary,yes,,Loaded hinge — out until B6 clearance.
 Hinge,Conventional Deadlift,Deadlift (Barbell),,Secondary,yes,,Retired in favour of sumo.

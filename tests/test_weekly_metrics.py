@@ -50,6 +50,26 @@ class ExpectedDaysFromPlan(unittest.TestCase):
         self.assertEqual(r["missing"], [])
 
 
+class RoutineTitleNamesTheDay(unittest.TestCase):
+    """B8 W3 trains D4 on a Wednesday and adds optional travel days F1/F2."""
+
+    def test_a_wednesday_d4_counts_as_d4(self):
+        wed = {"start_time": "2026-09-16T11:00:00Z", "title": "W6-D4 Sumo", "exercises": []}
+        r = readiness([session("2026-09-14"), session("2026-09-15"), wed], ["D1", "D2", "D4"])
+        self.assertEqual(r["missing"], [])
+        self.assertEqual(r["logged_dates"]["D4"], "2026-09-16")
+
+    def test_an_optional_travel_day_is_neither_a_day_nor_missing(self):
+        thu = {"start_time": "2026-09-17T11:00:00Z", "title": "W6-F1 Travel Fun A", "exercises": []}
+        r = readiness([session("2026-09-14"), thu], ["D1", "D2"])
+        self.assertEqual(r["logged"], ["D1"])  # the Thursday travel session is not D3
+        self.assertEqual(r["missing"], ["D2"])
+
+    def test_an_untitled_session_still_maps_by_weekday(self):
+        r = readiness([session("2026-09-17")], ["D3"])
+        self.assertEqual(r["missing"], [])
+
+
 if __name__ == "__main__":
     unittest.main()
 

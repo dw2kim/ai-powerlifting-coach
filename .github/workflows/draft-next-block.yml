@@ -1,0 +1,53 @@
+name: Deliver next-block draft (Sheet + Telegram)
+
+# The end-of-W4 next-block draft is written by a scheduled Claude Code cloud session
+# (Sunday 12:39 America/Toronto, see scripts/review/README.md). That session has no Google or
+# Telegram credentials, so it only writes brain/next-block-draft.{md,json}, commits, and pushes
+# its branch. This job picks the push up and does the delivery half that needs secrets:
+# render the draft to the Sheet and send the Telegram heads-up with the URL.
+#
+# The session branches from master, so this file must be on master for the push trigger to
+# exist on its branch.
+on:
+  push:
+    paths:
+      - brain/next-block-draft.json
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Print the Sheet grid + Telegram text instead of sending"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: draft-next-block
+  cancel-in-progress: false
+
+jobs:
+  deliver:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install
+        run: pip install -e .
+
+      - name: Render Sheet + Telegram
+        env:
+          GOOGLE_SA_JSON: ${{ secrets.GOOGLE_SA_JSON }}
+          SHEETS_SPREADSHEET_ID: ${{ secrets.SHEETS_SPREADSHEET_ID }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          ARGS="--no-commit"
+          [ "${{ inputs.dry_run }}" = "true" ] && ARGS="$ARGS --dry-run"
+          echo "Running: python -m scripts.review.draft_next_block notify $ARGS"
+          python -m scripts.review.draft_next_block notify $ARGS

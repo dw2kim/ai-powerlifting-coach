@@ -17,6 +17,7 @@ class StationTests(unittest.TestCase):
     def test_cable_is_one_station_even_though_hevy_calls_it_machine(self):
         self.assertEqual(superset_station({"equipment": "machine", "title": "Lat Pulldown (Cable)"}), "cable")
         self.assertEqual(superset_station({"equipment": "machine", "title": "Face Pull"}), "cable")
+        self.assertEqual(superset_station({"equipment": "machine", "title": "Triceps Rope Pushdown"}), "cable")
 
     def test_each_machine_is_its_own_station(self):
         a = superset_station({"equipment": "machine", "title": "Chest Fly (Machine)"})

@@ -59,6 +59,20 @@ class RotationCheckTests(unittest.TestCase):
         self.assertEqual(len(rep.rotations), 4)
         self.assertIn("no rotation on D3, D4", "; ".join(rep.failures()))
 
+    def test_an_optional_travel_day_has_no_rotation_floor(self):
+        new = _block("B2", {
+            "D1": ["Cable Fly Crossovers", "Tricep Pushdown"],
+            "D2": ["Lateral Raise (Cable)", "Seated Leg Curl"],
+            "D3": ["Rear Delt Reverse Fly (Dumbbell)", "Leg Extension (Machine)"],
+            "D4": ["Chest Supported Incline Row", "Hammer Curl (Dumbbell)"],
+        })
+        new["days"] = DAYS + [{"label": "F1", "optional": True}]
+        new["prescriptions"].append({"week": 1, "day": "F1", "optional": True,
+                                     "exercises": [{"name": "Goblet Squat", "tier": "accessory"}]})
+        rep = compare(new, PRIOR, self.r)
+        self.assertEqual(rep.failures(), [])
+        self.assertNotIn("Goblet Squat", [l.name for l in rep.additions])
+
     def test_addition_and_drop_are_not_a_rotation(self):
         # Curl (biceps) out, hip adduction (adductors) in: different muscles, so no pair.
         new = _block("B2", {

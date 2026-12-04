@@ -104,13 +104,19 @@ def evaluate_guard(today: date_cls, force: bool) -> tuple[bool, dict]:
 
 
 def _top_set(block: dict, week: int, name: str) -> dict | None:
-    """First (top) set of a lift in a given week, for the Telegram glance."""
+    """First WORKING set of a lift in a given week, for the Telegram glance.
+
+    Skips warm-ups. Since `primary-warmup-ramp` (2026-10-02) every primary opens with a 135x8
+    ramp, so `sets[0]` read "135x8" for every lift. Same bug `weekly_metrics._planned_top` had."""
     for presc in block.get("prescriptions", []):
         if presc.get("week") != week:
             continue
         for ex in presc.get("exercises", []):
-            if ex.get("name") == name and ex.get("sets"):
-                return ex["sets"][0]
+            if ex.get("name") != name:
+                continue
+            working = [s for s in ex.get("sets", []) if s.get("type") != "warmup"]
+            if working:
+                return working[0]
     return None
 
 

@@ -262,7 +262,9 @@ def existing_folders(client, title: str) -> list[str]:
 
 # Hevy files every cable movement under equipment "machine". These are the cable ones whose
 # template title doesn't say "(Cable)".
-_CABLE_TITLES = {"face pull", "pallof press", "triceps pushdown", "rope straight arm pulldown"}
+# Cable-stack movements whose Hevy title doesn't say "cable". Hevy files all of them as "machine".
+_CABLE_TITLES = {"face pull", "pallof press", "triceps pushdown", "triceps rope pushdown",
+                 "rope straight arm pulldown"}
 
 
 def superset_station(template: dict) -> str:

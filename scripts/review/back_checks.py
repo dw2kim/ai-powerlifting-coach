@@ -190,10 +190,11 @@ def _lift_from_plan(session_date: str) -> str:
     if days_in < 0 or week > block.get("weeks", 0):
         return ""
     wd = ("Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun")[d.weekday()]
-    labels = [day["label"] for day in block.get("days", []) if day.get("weekday") == wd]
+    split_wd = {day["label"]: day.get("weekday") for day in block.get("days", [])}
     found = set()
     for presc in block.get("prescriptions", []):
-        if presc.get("week") != week or presc.get("day") not in labels:
+        # A prescription's own `weekday` wins: a week can move a day (B8 W3 pulls sumo on Wed).
+        if presc.get("week") != week or (presc.get("weekday") or split_wd.get(presc.get("day"))) != wd:
             continue
         for ex in presc.get("exercises", []):
             lift = AXIAL_PLAN_NAMES.get(ex.get("name", "").strip().lower())

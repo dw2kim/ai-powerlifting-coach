@@ -20,6 +20,7 @@ from __future__ import annotations
 import argparse
 import glob
 import json
+import re
 from datetime import date as date_cls, timedelta
 from pathlib import Path
 
@@ -308,13 +309,31 @@ def geometry(block: dict, today: date_cls) -> dict:
     }
 
 
+# A workout started from a block routine keeps its title, "W3-D4 Sumo ...". That names the day
+# outright, which the weekday can't when a week moves a day (B8 W3 trains D4 on a Wednesday).
+_ROUTINE_DAY = re.compile(r"^W\d+-([A-Z]\d+)\b")
+
+
+def _label_from_title(title: str | None) -> str | None:
+    """The day label a routine-started workout names, or None when the title names none."""
+    m = _ROUTINE_DAY.match(title or "")
+    return m.group(1) if m else None
+
+
 def readiness(week_sessions: list[dict], expected_days: list[str]) -> dict:
-    """Which expected training days have a logged session, and how any blank top-set RPE was read."""
+    """Which expected training days have a logged session, and how any blank top-set RPE was read.
+
+    The routine title wins over the weekday. A title naming a day outside the split (an
+    optional travel session, F1/F2) maps to nothing: it is neither a training day nor missing."""
     taken: set = set()
     by_label: dict[str, str] = {}
     for w in week_sessions:
         wd = date_cls.fromisoformat((w.get("start_time") or "")[:10]).weekday()
-        label = _label_for_weekday(wd, taken)
+        titled = _label_from_title(w.get("title"))
+        if titled is not None:
+            label = titled if titled in DAY_WEEKDAY else None
+        else:
+            label = _label_for_weekday(wd, taken)
         if label:
             taken.add(label)
             by_label[label] = (w.get("start_time") or "")[:10]

@@ -38,3 +38,29 @@ class LoadInjectionsTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class LiftFromPlanTests(unittest.TestCase):
+    """The axial lift a date's plan names, honouring a week that moves a day (B8 W3: sumo on Wed)."""
+
+    def _plan(self, block):
+        import json
+        from unittest import mock
+        from scripts.review import back_checks
+        tmp = Path(tempfile.mkdtemp()) / "block.json"
+        tmp.write_text(json.dumps(block))
+        return mock.patch.object(back_checks, "BLOCK_JSON", tmp), back_checks
+
+    def test_a_prescription_weekday_moves_the_lift(self):
+        block = {"start_date": "2026-12-07", "weeks": 5,
+                 "days": [{"label": "D1", "weekday": "Mon"}, {"label": "D4", "weekday": "Fri"}],
+                 "prescriptions": [
+                     {"week": 3, "day": "D1", "exercises": [{"name": "Low-bar Squat"}]},
+                     {"week": 3, "day": "D4", "weekday": "Wed", "exercises": [{"name": "Sumo Deadlift"}]},
+                     {"week": 4, "day": "D4", "exercises": [{"name": "Sumo Deadlift"}]}]}
+        patch, bc = self._plan(block)
+        with patch:
+            self.assertEqual(bc._lift_from_plan("2026-12-21"), "squat")   # W3 Mon
+            self.assertEqual(bc._lift_from_plan("2026-12-23"), "sumo")    # W3 Wed (moved)
+            self.assertEqual(bc._lift_from_plan("2026-12-25"), "")        # W3 Fri: nothing now
+            self.assertEqual(bc._lift_from_plan("2027-01-01"), "sumo")    # W4 Fri: the split's

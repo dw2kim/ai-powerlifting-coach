@@ -123,7 +123,23 @@ deload and finalized before the new block starts. W5 is a deload — it produces
 design-relevant data, so W1–W4 actuals are the inputs and drafting at end-of-W4 is correct.
 The draft is **provisional**: never auto-applied to `current-block.*`, never pushed to Hevy.
 
-## ⚠️ Status (2026-11-01): this has never actually run
+## ✅ Status (2026-12-04): wired, first firing Sun 2026-12-06
+
+The 2026-11-01 note below found the root cause and fixed the guard, but **never built the
+scheduler**. So B8's draft didn't happen on 2026-11-29 either, for the same reason B7's didn't:
+nothing ran the routine. Replayed on 2026-12-04, the guard returns *proceed* on 11-29 (on-target)
+and 12-06 (catch-up), so the guard was never the problem. Now wired:
+
+| Half | Where | What |
+|---|---|---|
+| Draft | **Scheduled Claude Code cloud session**, weekly, `CRON_TZ=America/Toronto 39 12 * * 0`, fresh session per firing | Runs `draft_next_block.prompt.md`: guard (`--no-sync`, the repo archive is fresh from `sync-hevy-log`) → draft-mode design → commit, push, draft PR. Stops at the guard on non-W4 Sundays. |
+| Delivery | **GitHub Actions** `draft-next-block.yml`, on any push touching `brain/next-block-draft.json` | `draft_next_block notify --no-commit`: Sheet + Telegram. Has the secrets the session lacks. |
+
+The scheduled task lives on the account, not in the repo. **If the prompt file changes, update
+the task's prompt too.** `handover.py` stays as the safety net: if the Sunday session ever
+fails, Saturday's review still goes red.
+
+## History — status (2026-11-01): this had never actually run
 
 Stated plainly because the docs below describe an intent, not a working system. On 2026-11-01 the
 athlete asked why nothing had drafted B7 — which was due to start the next morning. Two defects:
@@ -153,7 +169,8 @@ theme, wave, accessories, log-grounded loads). So a **Claude Code routine** runs
 
 ## Pipeline
 
-The routine, fired weekly **Sunday 13:00 America/Toronto**, runs:
+The routine, fired weekly **Sunday 12:39 America/Toronto**, runs (step 3 is split as above:
+the session commits and pushes, Actions runs `notify`):
 
 1. `python -m scripts.review.draft_next_block check` — **guard**: is today the Sunday of the
    block's penultimate week (W4 for a 5-week block)? Reuses `weekly_metrics.geometry`. Exit
@@ -206,15 +223,14 @@ The Sheet is created by a Google **service account** (so the routine needs no in
 
 `gspread` + `google-auth` are declared in `pyproject.toml` — `pip install -e .` picks them up.
 
-> **Where this runs:** the draft job was *intended* for the **local Claude app scheduler** (a
-> `next-block-draft` task), not GitHub Actions — step 2 runs the `designing-training-block`
-> *skill*, which needs Claude. **See the status note at the top: that task does not exist and the
-> job has never run.** If it is ever set up there, `GOOGLE_SA_JSON` as a **local file path** is
-> correct and the key file stays on the Mac. Until then the end-of-block gate is `handover.py`
-> inside the Saturday review, and the review + design are run by hand in a session.
+> **Where this runs (since 2026-12-04):** split across two places, because the half that needs
+> Claude and the half that needs credentials live in different environments. The **draft** runs
+> in a **scheduled Claude Code cloud session** (Sunday 12:39 Toronto). It has the repo but no
+> Google, Telegram or Hevy keys. The **delivery** runs in **GitHub Actions**
+> (`.github/workflows/draft-next-block.yml`), which has all three. The original intent, the local
+> Claude app scheduler, was never set up. That's history now.
 >
-> If you ever run any of this in **GitHub Actions** instead, a local path is meaningless on
-> the runner. Store the **JSON content** (not a path) as a GitHub secret and pass it through:
+> In **GitHub Actions** a local path is meaningless on the runner. Store the **JSON content** (not a path) as a GitHub secret and pass it through:
 > `env: GOOGLE_SA_JSON: ${{ secrets.GOOGLE_SA_JSON }}`. `export_block.py` detects a value
 > starting with `{` and loads it as inline credentials — same var, both environments. Never
 > commit the key file or a populated `.env`.
