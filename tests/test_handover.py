@@ -103,39 +103,73 @@ class StateTests(unittest.TestCase):
 
 
 class DraftGuardCatchUpTests(unittest.TestCase):
-    """The guard bug: `week_no == target` could only ever be true on one single Sunday."""
+    """The guard: W4 Fri once D4 is logged, W4 Sat regardless (`draft-before-the-weekend`), catch-up
+    after that while the draft is missing or stale, and never over a current draft.
 
-    def _guard(self, today, draft="stale", block=None):
+    B6 calendar: W4 Fri 2026-10-23, Sat 10-24, Sun 10-25; W5 Fri 10-30, Sat 10-31."""
+
+    def _guard(self, today, draft="stale", block=None, sessions=()):
         blk = block or _block()
         with mock.patch.object(draft_next_block, "CURRENT_BLOCK", mock.MagicMock(
                 read_text=lambda: json.dumps(blk))), \
+             mock.patch.object(draft_next_block, "load_window", lambda s, e: [
+                 w for w in sessions if s <= w["start_time"][:10] <= e]), \
              mock.patch.object(handover, "draft_status", lambda _: (draft, "2026-Q3-B04")):
             return draft_next_block.evaluate_guard(date.fromisoformat(today), force=False)
 
-    def test_fires_on_the_target_sunday(self):
-        proceed, geo = self._guard("2026-10-25")    # B6 W4 Sunday
+    @staticmethod
+    def _s(day, title="W4-D4 Sumo"):
+        return {"start_time": f"{day}T11:30:00+00:00", "title": title}
+
+    def test_friday_fires_once_d4_is_logged(self):
+        proceed, geo = self._guard("2026-10-23", sessions=[self._s("2026-10-23")])
         self.assertTrue(proceed)
-        self.assertIn("on-target", geo["reason"])
+        self.assertIn("on time", geo["reason"])
 
-    def test_silent_on_an_earlier_sunday(self):
-        self.assertFalse(self._guard("2026-10-18")[0])
+    def test_friday_waits_when_d4_slipped(self):
+        proceed, geo = self._guard("2026-10-23", sessions=[self._s("2026-10-22", "W4-D3 Dip")])
+        self.assertFalse(proceed)
+        self.assertIn("waiting", geo["reason"])
 
-    def test_silent_on_a_weekday(self):
-        self.assertFalse(self._guard("2026-10-26")[0])
+    def test_a_weekend_makeup_is_not_d4(self):
+        self.assertFalse(self._guard("2026-10-23", sessions=[self._s("2026-10-23", "Make-up W4")])[0])
 
-    def test_catches_up_on_later_sundays_while_the_draft_is_stale(self):
-        """This is the regression. Every one of these used to return False forever."""
-        for d in ("2026-11-01", "2026-11-08", "2026-11-15"):
+    def test_saturday_is_the_deadline_logged_or_not(self):
+        proceed, geo = self._guard("2026-10-24")
+        self.assertTrue(proceed)
+        self.assertIn("deadline", geo["reason"])
+
+    def test_saturday_is_a_no_op_after_a_friday_draft(self):
+        proceed, geo = self._guard("2026-10-24", draft="current")
+        self.assertFalse(proceed)
+        self.assertIn("already drafted", geo["reason"])
+
+    def test_silent_in_earlier_weeks_and_on_weekdays(self):
+        self.assertFalse(self._guard("2026-10-17")[0])   # W3 Saturday
+        self.assertFalse(self._guard("2026-10-22")[0])   # W4 Thursday
+        self.assertFalse(self._guard("2026-10-26")[0])   # W5 Monday
+
+    def test_catches_up_after_the_target_week_while_the_draft_is_stale(self):
+        """The regression: a missed firing used to mean silence forever."""
+        for d in ("2026-10-30", "2026-10-31", "2026-11-07"):
             proceed, geo = self._guard(d)
             self.assertTrue(proceed, f"{d} should catch up")
             self.assertIn("catch-up", geo["reason"])
 
     def test_catch_up_stops_once_a_current_draft_exists(self):
-        """Otherwise a Sunday in the deload would redraft over a draft under review."""
-        self.assertFalse(self._guard("2026-11-08", draft="current")[0])
+        self.assertFalse(self._guard("2026-10-31", draft="current")[0])
 
     def test_catch_up_also_covers_a_missing_draft(self):
-        self.assertTrue(self._guard("2026-11-08", draft="missing")[0])
+        self.assertTrue(self._guard("2026-10-31", draft="missing")[0])
+
+    def test_a_moved_last_session_is_found(self):
+        """B8 W3 style: D4 moved to Wednesday via the prescription's own weekday."""
+        blk = _block(weeks=5)
+        blk["prescriptions"] += [{"week": 4, "day": "D1", "exercises": []},
+                                 {"week": 4, "day": "D4", "weekday": "Wed", "exercises": []},
+                                 {"week": 4, "day": "F1", "optional": True, "exercises": []}]
+        label, due = draft_next_block.last_session(blk, 4)
+        self.assertEqual((label, due), ("D4", date(2026, 10, 21)))
 
 
 if __name__ == "__main__":

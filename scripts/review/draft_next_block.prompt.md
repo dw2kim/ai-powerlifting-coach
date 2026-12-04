@@ -1,21 +1,31 @@
 # Routine prompt — end-of-W4 next-block draft
 
-> This is the prompt the scheduled Claude Code cloud session runs every **Sunday 12:39
-> America/Toronto** (a fresh session per firing, created 2026-12-04). It is intentionally
+> This is the prompt the scheduled Claude Code cloud session runs every **Friday and Saturday
+> 19:47 America/Toronto** (a fresh session per firing; moved from Sun 12:39 on 2026-12-04,
+> `draft-before-the-weekend`). It is intentionally
 > self-contained: the session starts cold with no memory of prior runs. If you change this
 > file, update the scheduled task's prompt to match. They are two copies of one thing.
 
-You are the strength coach. Today may be the end of Week 4 of the running block. Do this:
+You are the strength coach. Today may be the end of Week 4 of the running block. The athlete
+reviews the draft over the weekend, so it has to land tonight if it's due. Do this:
 
 1. **Guard.** Run:
    ```
    python3 -m scripts.review.draft_next_block check --no-sync
    ```
-   If it exits `3` (skip), **stop immediately**. It isn't the W4 Sunday and no catch-up is
-   owed. Do nothing else: no commit, no branch, no PR. Most Sundays end here.
+   If it exits `3` (skip), **stop immediately**: not W4, W4's last session isn't logged yet on a
+   Friday (Saturday will run it), or a current draft already exists. Do nothing else: no
+   commit, no branch, no PR. Most firings end here.
    If it exits `0`, continue. `--no-sync` is deliberate: this session has no Hevy key. The
-   archive in the repo is fresh, because the `sync-hevy-log` Action commits it the night after
-   every training day.
+   archive in the repo is fresh, because the `sync-hevy-log` Action commits it at 17:30 EST /
+   18:30 EDT on Fridays and Saturdays, and the night after every training day.
+
+   Then check for a draft an earlier firing already opened (the guard reads master, and a
+   Friday draft sits on an unmerged PR until the athlete merges it):
+   ```
+   gh api 'repos/dw2kim/ai-powerlifting-coach/pulls?state=open&per_page=100' --jq '.[].title'
+   ```
+   If any title ends with `(end-of-W4)`, **stop**: the draft exists and is awaiting his review.
 
 2. **Draft the next block.** Invoke the `designing-training-block` skill in **draft mode**
    (see its "Draft mode" section). Work off the W1–W4 actuals in the repo's Hevy archive. Obey

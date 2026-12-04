@@ -1,7 +1,7 @@
 name: Deliver next-block draft (Sheet + Telegram)
 
 # The end-of-W4 next-block draft is written by a scheduled Claude Code cloud session
-# (Sunday 12:39 America/Toronto, see scripts/review/README.md). That session has no Google or
+# (Fri + Sat 19:47 America/Toronto, see scripts/review/README.md). That session has no Google or
 # Telegram credentials, so it only writes brain/next-block-draft.{md,json}, commits, and pushes
 # its branch. This job picks the push up and does the delivery half that needs secrets:
 # render the draft to the Sheet and send the Telegram heads-up with the URL.

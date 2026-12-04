@@ -16,6 +16,9 @@ name: Sync Hevy log (training days)
 on:
   schedule:
     - cron: "30 4 * * 2,3,5,6"   # the nights after Mon, Tue, Thu, Fri
+    # Fri + Sat late afternoon (17:30 EST / 18:30 EDT): the end-of-W4 draft runs ~8 pm Toronto
+    # those days and needs D4 in the repo. The nightly run lands after midnight, too late.
+    - cron: "30 22 * * 5,6"
   workflow_dispatch:
 
 permissions:

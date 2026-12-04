@@ -5,7 +5,8 @@ the `designing-training-block` skill in draft mode (it writes
 `brain/next-block-draft.{md,json}`). This module owns the two deterministic halves the
 routine leans on:
 
-  check   — Is today the W4 Sunday of the running block? (the one before the W5 deload).
+  check   — Is the draft due? W4 Friday once W4's last session is logged; W4 Saturday regardless
+            (`draft-before-the-weekend`: he reviews over the weekend, so it lands by Sat 8 pm).
             Optionally syncs the Hevy log so the draft is built on fresh actuals.
             Exit 0 = proceed, 3 = skip. The routine branches on the exit code.
 
@@ -28,15 +29,15 @@ import argparse
 import json
 import subprocess
 import sys
-from datetime import date as date_cls, datetime
+from datetime import date as date_cls, datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from ..hevy.block_report import REPO_ROOT
+from ..hevy.block_report import REPO_ROOT, load_window
 from ..notifications import telegram
 from ..sheets.export_block import KG_TO_LBS, export
 from . import handover
-from .weekly_metrics import geometry
+from .weekly_metrics import DAY_WEEKDAY, MAKEUP_TITLE_PREFIX, geometry
 
 TZ = ZoneInfo("America/Toronto")
 DRAFT_JSON = REPO_ROOT / "brain" / "next-block-draft.json"
@@ -44,7 +45,8 @@ DRAFT_MD = REPO_ROOT / "brain" / "next-block-draft.md"
 CURRENT_BLOCK = REPO_ROOT / "brain" / "current-block.json"
 DRAFT_BRANCH = "draft/next-block"
 
-SUNDAY = 6  # date.weekday(): Mon=0 … Sun=6
+FRIDAY, SATURDAY = 4, 5  # date.weekday(): Mon=0 … Sun=6
+_WEEKDAYS = ("Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun")
 SKIP_EXIT = 3
 
 # Primaries to surface in the Telegram glance, with the JSON prescription name.
@@ -63,42 +65,91 @@ def _target_week(block: dict) -> int:
     return max(1, block.get("weeks", 5) - 1)
 
 
+def last_session(block: dict, week: int) -> tuple[str, date_cls]:
+    """(label, date) of a week's last prescribed session. Optional days (travel F1/F2) don't
+    count, and a prescription's own `weekday` wins over the split's (B8 W3 trains D4 on Wed)."""
+    start = date_cls.fromisoformat(block["start_date"])
+    monday = start + timedelta(days=(week - 1) * 7)
+    best: tuple[str, int] | None = None
+    for p in block.get("prescriptions", []):
+        if p.get("week") != week or p.get("optional") or p.get("day") not in DAY_WEEKDAY:
+            continue
+        wd = p.get("weekday")
+        offset = _WEEKDAYS.index(wd) if wd in _WEEKDAYS else DAY_WEEKDAY[p["day"]]
+        if best is None or offset > best[1]:
+            best = (p["day"], offset)
+    label, offset = best or ("D4", DAY_WEEKDAY["D4"])
+    return label, monday + timedelta(days=offset)
+
+
+def last_session_logged(block: dict, week: int, today: date_cls) -> bool:
+    """Is the week's last session in the repo's Hevy archive? A workout started from that
+    routine (title "W4-D4 …") counts on any day; otherwise any gym session on or after its
+    scheduled date. Weekend make-ups don't count."""
+    label, due = last_session(block, week)
+    monday = due - timedelta(days=due.weekday())
+    for w in load_window(monday.isoformat(), today.isoformat()):
+        title = w.get("title") or ""
+        if title.startswith(MAKEUP_TITLE_PREFIX):
+            continue
+        if title.startswith(f"W{week}-{label}") or (w.get("start_time") or "")[:10] >= due.isoformat():
+            return True
+    return False
+
+
 def evaluate_guard(today: date_cls, force: bool) -> tuple[bool, dict]:
-    """(proceed, geometry). Proceed on the Sunday of the block's penultimate week — the W4
-    Sunday for a 5-week block — **or on any Sunday after it while the draft is still
-    missing or stale**, or when forced.
+    """(proceed, geometry). `draft-before-the-weekend` [FB 2026-12-04]: the athlete reviews the
+    draft over the weekend, so it lands before it. The job fires Fri and Sat ~8 pm Toronto:
 
-    The catch-up clause is not belt-and-braces; it fixes a real bug. The original guard
-    required `geo["week_no"] == target`, and `weekly_metrics.geometry` **clamps** week_no to
-    the block length. So from the W5 Sunday onward week_no can never equal the target again,
-    and a single missed firing became permanent silence: B7's start Monday arrived with no
-    draft, no warning, and the athlete asking where his block was.
+      - **W4 Friday** (the penultimate week's): proceed once that week's last session is logged.
+        If D4 slipped, wait.
+      - **W4 Saturday**: proceed regardless. That is the deadline. (Sunday too, if it's run.)
+      - **Later Fri/Sat/Sun** while the draft is missing or stale: catch up.
+      - **Never over a current draft** (Saturday after a Friday draft is a clean no-op).
 
-    Catch-up is deliberately conditioned on the draft, not on the date. Once a current draft
-    exists this returns False again, so a Sunday during the deload is a clean no-op and the
-    job cannot churn out a second draft over the top of one already under review.
+    Why catch-up exists at all: the original guard required `geo["week_no"] == target`, and
+    `weekly_metrics.geometry` **clamps** week_no to the block length, so one missed firing became
+    permanent silence (B7's start Monday arrived with no draft). Catch-up is conditioned on the
+    draft, not on the date, so it can't churn out a second draft over one under review.
     """
     block = json.loads(CURRENT_BLOCK.read_text())
     geo = geometry(block, today)
     target = _target_week(block)
-    is_sunday = today.weekday() == SUNDAY
+    weekday = today.weekday()
     # Unclamped, so it keeps counting past the end of the block (geometry() does not).
     start = date_cls.fromisoformat(block["start_date"])
     true_week = (today - start).days // 7 + 1
     draft_state, draft_id = handover.draft_status(block.get("block_id"))
-    on_target = is_sunday and true_week == target
-    catching_up = is_sunday and true_week > target and draft_state != "current"
-    proceed = force or on_target or catching_up
+    drafted = draft_state == "current"
+    in_target = true_week == target
+    label, due = last_session(block, target)
+    logged = in_target and weekday == FRIDAY and last_session_logged(block, target, today)
+    on_time = not drafted and in_target and (logged or weekday >= SATURDAY)
+    catching_up = not drafted and true_week > target and weekday >= FRIDAY
+    waiting = not drafted and in_target and weekday == FRIDAY and not logged
+    proceed = force or on_time or catching_up
+    if on_time:
+        reason = ("on time: W%d Friday, %s logged" % (target, label) if weekday == FRIDAY
+                  else "deadline: W%d %s" % (target, _WEEKDAYS[weekday]))
+    elif catching_up:
+        reason = "catch-up: past W%d and the draft is %s" % (target, draft_state)
+    elif waiting:
+        reason = ("waiting: W%d-%s (%s) isn't logged yet; Saturday is the deadline"
+                  % (target, label, due.isoformat()))
+    elif force:
+        reason = "forced"
+    elif drafted and true_week >= target:
+        reason = "already drafted (%s)" % draft_id
+    else:
+        reason = "not due"
     geo.update({
         "target_week": target,
-        "is_sunday": is_sunday,
+        "weekday": _WEEKDAYS[weekday],
         "true_week_no": true_week,
+        "last_session": f"W{target}-{label} {due.isoformat()}",
         "draft_status": draft_state,
         "draft_block_id": draft_id,
-        "reason": ("forced" if force and not (on_target or catching_up)
-                   else "on-target W%d Sunday" % target if on_target
-                   else "catch-up: past W%d and the draft is %s" % (target, draft_state)
-                   if catching_up else "not due"),
+        "reason": reason,
     })
     return proceed, geo
 
@@ -225,7 +276,7 @@ def main() -> None:
     ap = argparse.ArgumentParser()
     sub = ap.add_subparsers(dest="cmd", required=True)
 
-    c = sub.add_parser("check", help="Guard: is today the W4 Sunday? (exit 3 = skip)")
+    c = sub.add_parser("check", help="Guard: is the draft due? W4 Fri (D4 logged) / W4 Sat (exit 3 = skip)")
     c.add_argument("--force", action="store_true")
     c.add_argument("--date")
     c.add_argument("--no-sync", action="store_true", help="Don't sync even when proceeding.")
