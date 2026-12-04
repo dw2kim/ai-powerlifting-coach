@@ -438,6 +438,20 @@
 
 ## Review conventions
 
+- **back-check-by-exception** — **From 2026-12-04 the daily next-morning back check is not asked for.**
+  Silence reads as **`fine`**. He reports only when the back is **`tight`**, **`sore`**, or shows a hard-stop
+  symptom (leg symptoms, night/rest pain, pain not settling in 24 h). Every rule below that says "gated on the
+  back check" now reads: **no report = fine, AND the lift's logged top set is at or under its RPE cap** —
+  the log carries the gate, not a daily word. A reported `tight` still holds that lift's next step; two
+  `sore` in a row still stops axial work and sends him to the clinic. Reviews don't ask for checks or list
+  "missing" ones (`back_checks.compliance` counts silent sessions as fine from that date).
+  **Why:** back ~90% (athlete), last injection 2026-12-18, clinic cleared normal heavy lifting
+  (2026-11-08), and the daily word ran 2-of-9 in B7 anyway — a gate he doesn't feed holds only on paper.
+  **Reverts to daily checks** on any `sore`, any hard-stop symptom, or a clinician restriction.
+  [FB 2026-12-04]
+- **draft-before-the-weekend** — The next-block draft lands **Friday 8 pm of the penultimate week** (W4)
+  when that week's last session is logged, **Saturday 8 pm at the latest** — never Sunday. He reviews over
+  the weekend, not on weekdays. [FB 2026-12-04]
 - **review-status-emoji** — Every review (session, weekly, block) reports the Big-5 progress
   with a **status emoji** per lift so it's glanceable: 🟢 great (e1RM up / cap held / ahead of
   plan) · 🟡 okay (flat / on plan) · 🔴 needs attention (down, or RPE-cap breach). Show **how

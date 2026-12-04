@@ -64,3 +64,22 @@ class LiftFromPlanTests(unittest.TestCase):
             self.assertEqual(bc._lift_from_plan("2026-12-23"), "sumo")    # W3 Wed (moved)
             self.assertEqual(bc._lift_from_plan("2026-12-25"), "")        # W3 Fri: nothing now
             self.assertEqual(bc._lift_from_plan("2027-01-01"), "sumo")    # W4 Fri: the split's
+
+
+class ByExceptionTests(unittest.TestCase):
+    """`back-check-by-exception` (FB 2026-12-04): from that date, silence reads as fine."""
+
+    def test_silent_sessions_after_the_cutoff_are_not_missing(self):
+        from unittest import mock
+        from scripts.review import back_checks as bc
+        sessions = [{"date": "2026-11-27", "lift": "sumo"}, {"date": "2026-12-07", "lift": "squat"},
+                    {"date": "2026-12-11", "lift": "sumo"}]
+        checks = [bc.Check("2026-12-11", "sumo", "tight", "")]
+        with mock.patch.object(bc, "axial_sessions", return_value=sessions), \
+                mock.patch.object(bc, "load_injections", return_value=[]):
+            comp = bc.compliance("2026-11-23", "2026-12-12", checks)
+        self.assertEqual(comp["missing"], ["2026-11-27"])          # before the cutoff: still owed
+        by = {r["session_date"]: r for r in comp["sessions"]}
+        self.assertTrue(by["2026-12-07"]["silent"])
+        self.assertEqual(by["2026-12-07"]["status"], "fine")
+        self.assertEqual(by["2026-12-11"]["status"], "tight")    # a report still counts

@@ -1046,3 +1046,35 @@ yet only because the labels changed every block and he deletes trained routines.
 - `designing-training-block` and `amending-live-block` skills updated.
 → rules: `hevy-folder-per-week` (new)
 
+### 2026-12-04 · general · back checks by exception · 2026-Q4-B08 →
+**Feedback:** "you don't have to ask about the back condition anymore unless you feel like it for the next
+couple of weeks or months, but I think it's unnecessary." Same day: the 11-27 shot was given, the back is
+*"almost healed (90%)"*, the 12-18 shot is the last one.
+**Verified:** `brain/back-checks.md` — the last row is 2026-11-06. B7 logged **2 checks in 9 axial sessions**,
+so the "no word = repeat the load" gate was mostly holding on paper.
+**Coach's position:** agreed, with one condition: the gate moves to the log, where it runs without him. A
+lift's next step needs **no report of `tight`/`sore` AND a logged top set at or under its RPE cap**. Silence
+reads as fine; a reported `tight` holds; two `sore` still stops axial work. Daily checks come back on any
+`sore`, hard-stop symptom or clinician restriction.
+**Actions taken:**
+- `scripts/review/back_checks.py`: `BY_EXCEPTION_FROM = "2026-12-04"`; from that date an unreported axial
+  session is `silent` = fine, not missing. Test added.
+- `scripts/review/narrate.py`: the weekly review no longer asks for checks or lists missing ones; it mentions
+  the back only for a reported `tight`/`sore` or a tripped escalation.
+- B8 draft: the "one word Tuesday morning" lines and the "no check -> repeat" sumo gate rewritten.
+→ rules: `back-check-by-exception` (new)
+
+### 2026-12-04 · general · next-block draft before the weekend · 2026-Q4-B08 →
+**Feedback:** "Could we do it maybe at 8 pm Friday if week 4 ends on Friday as scheduled? … If the last training
+of week 4 hasn't happened for Friday, maybe wait until Saturday, and Saturday at 8 pm … generated at the most. I
+don't think I'm going to go to training Sunday … If you generate Sunday at 12:39, then I don't have much time to
+review because I'm probably going to review it over the weekends and not on weekdays."
+**Actions taken:**
+- `draft_next_block check`: the guard proceeds on the W4 **Friday** only once that week's last prescribed
+  session is in the log, and on the W4 **Saturday** regardless (the deadline). Never redrafts over a current
+  draft. Catch-up on any later firing while the draft is missing or stale.
+- `sync-hevy-log.yml`: an extra Fri + Sat late-afternoon sync, so the Friday session is in the repo before the
+  8 pm draft (the nightly sync lands after midnight).
+- The scheduled cloud task moved from Sun 12:39 to **Fri + Sat 19:47 Toronto**.
+→ rules: `draft-before-the-weekend` (new)
+
