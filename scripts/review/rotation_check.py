@@ -80,6 +80,8 @@ def accessories(block: dict, week: int | None, resolver: Resolver) -> list[Lift]
     for p in sorted(block["prescriptions"], key=lambda p: p["week"]):
         if week is not None and p["week"] != week:
             continue
+        if p.get("optional"):  # a travel session isn't part of the block's accessory slate
+            continue
         for ex in p["exercises"]:
             if ex.get("tier") != "accessory":
                 continue
@@ -116,7 +118,8 @@ def compare(block: dict, prior: dict, resolver: Resolver, week: int = 1,
     old_ids = {l.template_id for l in old}
     new_ids = {l.template_id for l in new}
     rep = Report(block["block_id"], prior["block_id"], week, prior_week,
-                 days=[d["label"] for d in block["days"]])
+                 # An optional day (a travel session he may skip) carries no rotation floor.
+                 days=[d["label"] for d in block["days"] if not d.get("optional")])
     rep.carried = [l for l in new if l.template_id in old_ids]
     incoming = [l for l in new if l.template_id not in old_ids]
     dropped = [l for l in old if l.template_id not in new_ids]

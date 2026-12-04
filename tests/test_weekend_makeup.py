@@ -161,6 +161,39 @@ class Days(unittest.TestCase):
         self.assertEqual(statuses["D4"], "logged")
 
 
+class MovedAndOptionalDays(unittest.TestCase):
+    """B8 W3 (holiday): D4 on Wednesday via a prescription `weekday`, plus optional travel days."""
+
+    def _block(self):
+        b = json.loads(json.dumps(BLOCK))
+        for p in b["prescriptions"]:
+            if p["day"] == "D4":
+                p["weekday"] = "Wed"
+        b["prescriptions"].append({"week": 1, "day": "F1", "optional": True,
+                                   "exercises": [_ex("Leg Extension", 3)]})
+        return b
+
+    def test_optional_day_owes_nothing_and_does_not_crash(self):
+        b = self._block()
+        geo = wmx.geometry(b, FRIDAY)
+        statuses = wm.day_statuses(b, geo, FRIDAY, [FULL_D1, FULL_D3])
+        self.assertNotIn("F1", statuses)
+
+    def test_a_day_moved_to_wednesday_is_skipped_by_friday(self):
+        b = self._block()
+        geo = wmx.geometry(b, FRIDAY)
+        # D4 moved to Wed 10-14 and not logged: by Friday it's skipped, not pending.
+        statuses = wm.day_statuses(b, geo, FRIDAY, [FULL_D1, FULL_D3])
+        self.assertEqual(statuses["D4"], "skipped")
+
+    def test_a_moved_day_logged_from_its_routine_counts(self):
+        b = self._block()
+        geo = wmx.geometry(b, FRIDAY)
+        d4_wed = session("2026-10-14", ("Concentration Curl", 3), ("CS Row", 2), title="W1-D4 x")
+        statuses = wm.day_statuses(b, geo, FRIDAY, [FULL_D1, d4_wed, FULL_D3])
+        self.assertEqual(statuses["D4"], "logged")
+
+
 class Eligibility(unittest.TestCase):
     def test_nothing_owed_is_left_out(self):
         """Big-5, an `as_written` swap and an exercise with no swap all go in, as written,

@@ -165,9 +165,22 @@ def _working(sets: list[dict]) -> list[dict]:
     return [s for s in sets if s.get("type") != "warmup"]
 
 
+_WEEKDAYS = ("Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun")
+
+
 def _week_prescriptions(block: dict, week_no: int) -> list[dict]:
-    week = [p for p in block.get("prescriptions", []) if p.get("week") == week_no]
-    return sorted(week, key=lambda p: DAY_WEEKDAY.get(p.get("day"), 9))
+    """The week's owed sessions. An `optional` prescription (a travel session he may skip)
+    owes nothing, and neither does a day outside the D1-D4 split."""
+    week = [p for p in block.get("prescriptions", []) if p.get("week") == week_no
+            and p.get("day") in DAY_WEEKDAY and not p.get("optional")]
+    return sorted(week, key=lambda p: _presc_weekday(p))
+
+
+def _presc_weekday(presc: dict) -> int:
+    """Mon=0 weekday a prescription is trained on: its own `weekday` when a week moves the
+    day (B8 W3 runs D4 on Wednesday), else the split's."""
+    wd = presc.get("weekday")
+    return _WEEKDAYS.index(wd) if wd in _WEEKDAYS else DAY_WEEKDAY[presc["day"]]
 
 
 def day_statuses(block: dict, geo: dict, today: date_cls,
@@ -178,7 +191,9 @@ def day_statuses(block: dict, geo: dict, today: date_cls,
     workout titled from that day's routine, which also catches a day trained on the wrong
     weekday. Unlogged and already past = skipped; unlogged today or later = pending."""
     week_no = geo["week_no"]
-    days = [p["day"] for p in _week_prescriptions(block, week_no)]
+    week = _week_prescriptions(block, week_no)
+    days = [p["day"] for p in week]
+    weekday = {p["day"]: _presc_weekday(p) for p in week}
     logged = set(readiness(week_sessions, days)["logged"])
     for w in week_sessions:
         for d in days:
@@ -189,7 +204,7 @@ def day_statuses(block: dict, geo: dict, today: date_cls,
     for d in days:
         if d in logged:
             out[d] = "logged"
-        elif week_mon + timedelta(days=DAY_WEEKDAY[d]) < today:
+        elif week_mon + timedelta(days=weekday[d]) < today:
             out[d] = "skipped"
         else:
             out[d] = "pending"
