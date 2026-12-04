@@ -1043,3 +1043,30 @@ He asked what the next 3–4 blocks should focus on. Answer, now agreed and in t
   "don't rotate what's working" plus medical limits as cover. "A few" now means ≥3 per block. **B8 owes it.**
   Good overlap with the superset rule: rotating onto matching implements (cable fly beside a cable pushdown,
   cable lateral raise beside the straight-arm pulldown) is how pairs come back legitimately.
+
+## 2026-12-04 — B8 drafted five days late, for the same reason as B7; the scheduler now exists
+
+He asked when blocks get designed, then asked me to find out why the end-of-W4 draft never fires. **Same root
+cause as 11-01, one layer down.** The 11-01 fix repaired the guard and added the Saturday nag, then stopped: it
+never built the scheduler, and the README kept pointing at a "local Claude app scheduler" task that has never
+existed. The guard itself was fine. Replayed, it returns *proceed* on 11-29, and the 11-28 Saturday review did
+nag. **A fix that ends with "the safety net will catch it" is a fix that left the main path broken.** Now: a
+scheduled cloud session (Sun 12:39 Toronto, fresh per firing) drafts, commits and opens a PR, and a GitHub Action
+does the Sheet and Telegram delivery, because that half needs credentials the session doesn't have.
+
+**Three silent bugs found on the way, all the same shape (a tool reading one row and assuming it's the right
+one):**
+- The draft's Telegram glance read `sets[0]`. That has been a warm-up since 10-02, so every lift would have said
+  "135×8". The weekly review had this exact bug fixed on 11-01, and the second copy of it was never looked at.
+- The superset check filed **Triceps Rope Pushdown** as a standalone machine, because only titles containing
+  "cable" count as cable.
+- B7 pinned all of W5 `hold`, and holds are **name**-scoped, so it froze every accessory for the whole block. The
+  sync preserves deload depth on its own (one scale factor per exercise), so **never pin a whole deload week.**
+  This corrects my 2026-09-05 note #3, which said a deload week needs the pin wholesale.
+
+**B7 W1–W4, read off the log for the draft (the review will make it official):** bench moved for the first time in
+four blocks (two comp exposures, 285×2 / 275×3), but @9 twice. Dip set a new best (BW+110×3 @6). Pull-up was exact,
+and he found the cobra-grip straps fix for the elbows himself. **Sumo pulled 405 against a 395 lid (W3) and 415
+against the 405 hard ceiling (W4).** The squat crept +10/week over a fixed band. **2/9 back checks.** That's the
+fourth axial ceiling run hot in four blocks. B8's answer is mechanical, not another lecture: sumo is anchored on
+405, not 415, and from W2 no word means repeat the load.
