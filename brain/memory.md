@@ -1082,3 +1082,7 @@ fourth axial ceiling run hot in four blocks. B8's answer is mechanical, not anot
   + clinic). He didn't remember setting it, and he hadn't: I wrote it 2026-08-07 as a condition of training against
   the doctor's advice. **Lesson: a condition attached to an override outlives its context unless it carries its
   reason and an expiry.** He proposed 4; settled on 3.
+- **2026-12-04 — B7 reviewed** (`reviews/2026-Q4-B07.md`). Bench moved (293 → 302.5) off the second weekly comp
+  exposure: the first input to move it in four blocks, so keep it. **Fourth block running of axial ceilings exceeded
+  "because nothing broke"** (sumo 415 over a 405 hard ceiling). And the **deload crept 4 of 7**: watch deloads as
+  closely as peaks.
