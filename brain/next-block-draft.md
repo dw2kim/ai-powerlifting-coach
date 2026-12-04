@@ -4,7 +4,7 @@
 # Block 8 — 2026-Q4-B08 (DRAFT) · The squat comes home
 
 **Block ID**: 2026-Q4-B08
-**Dates**: **Mon 2026-12-07 → Fri 2027-01-08** (5 weeks, 4 days/week). ⚠️ Two holiday weeks, see below.
+**Dates**: **Mon 2026-12-07 → Fri 2027-01-08** (5 weeks, 4 days/week). ⚠️ **W3 is a 3-day holiday week** (Mon–Wed) + two optional travel sessions.
 **Source**: B7 W1–W4 Hevy actuals (16/16 sessions), the 2026-11-08 B7→B11 axial roadmap, `feedback/log.md`
 through 2026-11-21. The B7 review isn't written yet (W5 ends today) — it runs at finalization.
 **Axial emphasis (`alternating-axial-emphasis`)**: **current = SQUAT heavy, sumo moderate. Prior (B7) = sumo
@@ -18,15 +18,78 @@ one job — B7's loads at @8, paused, after a heavy squat.**
 
 ---
 
-## ❓ Three answers I need before this goes to Hevy
+## ✅ Your three answers — and what each one changed
 
-1. **The December shot — what date?** On file: *"~12-18, not booked."* If it's **Fri 12-18**, sumo runs at 6 am
-   before it (as always) and Mon 12-21's squat is ~64 h post — **inside the 72 h window, so W3-D1 runs the floor
-   only (430), no range.** If it's a **Thursday**, Friday's sumo drops to 315 flat.
-2. **Holidays.** Dec 25 and Jan 1 are both Fridays — **W3 D4 and W4 D4.** Draft default: **D3 → Wed, D4 → Thu**
-   in both weeks (Dec 23/24, Dec 30/31). Is the gym open those mornings, and are you working? The Saturday
-   alternative (Dec 26 / Jan 2) puts sumo 48 h before the W4 squat peak — I'd rather not.
-3. **Bench order on D1** — see "Bench" below. I've put the squat first. Say so if you want the bench first.
+1. **Shot: Fri 12-18, the last of the series.** Sumo runs at 6 am before it (W2-D4, as always). Mon 12-21's
+   squat is ~66 h after it — **inside the 72 h window, so W3-D1 is the floor only: 430×3 and stop.** The dip peak
+   moves up to **Thu 12-17** (W2), the day before the shot — see W3 for why.
+2. **Away Dec 24–26, tiny gym only (DBs to 50, cables, bench, mat).** W3 is now a **3-day powerlifting week, Mon /
+   Tue / Wed**, plus **two optional "fun" sessions** at the tiny gym (Thu 12-24, Sat 12-26). **W4 is a normal week**
+   — Mon 12-28, Tue 12-29, Thu 12-31, Fri Jan 1 — since you said only Dec 24–26 is off.
+3. **Squat first stays.** Your instinct isn't wrong, it's just solving the wrong problem. The back doesn't need 15
+   minutes of *something* before the squat — it needs **the squat ramp** (135×8 → 225 → 315 → 405), which already
+   is the most specific back warm-up there is. Bench first doesn't warm the back; it holds it in **an arched,
+   loaded lumbar extension for 20 minutes** and then hands you a heavy squat with a pre-tired upper back (and
+   your upper back is the shelf for a low-bar bar). Small effect, but it points the wrong way in a squat block.
+   **What I'd do with your thought instead:** a 3–5 minute back prep before the first squat set — bird dog ×5/side,
+   side plank 20 s/side, then the bar. Cheaper than a bench session and actually aimed at the back.
+
+---
+
+## W3 — the holiday week (Dec 21–26)
+
+| Day | Session | What's in it | What's out, and why |
+|---|---|---|---|
+| **Mon 12-21** D1 | Squat + Comp Bench | **Squat 430×3, floor only** (post-shot) · 4×4 @355 · Bench 270×2 → @8, lid 285 · Rope Pushdown ⚯ Cable Fly · Iso-Lateral Row · Side Plank | Nothing — but **no squat range**: the shot can mask the back's warning signals for ~72 h |
+| **Tue 12-22** D2 | **Pull-up + Dip** + upper back | Pull-up BW+85×3 · **Dip BW+100×5 @7.5** (hold) · Straight-Arm PD ⚯ Cable Lateral Raise · Lying Leg Curl · Face Pull ⚯ Rear Delt Fly (Cable) · Pallof | **Paused Sumo** (sumo is tomorrow), **Hip Abduction**, **Landmine** |
+| **Wed 12-23** D4 | Sumo + Comp Bench (6s) | Sumo 365×3 + 3×3 @335 🔒 · **Bench 225×6 ×3** (3 sets, not 4) · Hip Thrust · Seated Cable Row · Calf · Bird Dog | — |
+| ~~D3~~ | **dropped** | — | 3ct Pause Bench, Lat Pulldown, Leg Extension, Dead Bug skip one week |
+| Thu 12-24 **F1** | *optional* — Travel Fun A | Legs & core, light. See below | — |
+| Sat 12-26 **F2** | *optional* — Travel Fun B | Upper pump. See below | — |
+
+**Why it's built this way:**
+- **The dip goes to Tuesday, not dropped.** It's a primary. Tuesday has the pull-up (vertical pull) — the dip
+  (vertical push) doesn't compete with it. It **holds** at BW+100, because Monday's heavy bench is 24 h old.
+- **So the dip peak moved to W2** (Thu 12-17). Peaking on the Tuesday after a heavy bench would be peaking tired.
+  The bench and dip peaks are still two weeks apart (W2 vs W4) — the stagger CLAUDE.md asks for survives.
+- **The Paused Sumo goes, not the sumo.** Tuesday sumo variant + Wednesday sumo is two hinges in 24 h. The comp lift
+  wins; the variant skips one week and re-enters at 285 in W4 (not up — it missed a week).
+- **Sumo on Wednesday is 2 days after the squat, not 4.** It's moderate and fixed anyway, and the gate gets
+  stricter: **Tuesday's AND Wednesday's back checks** both have to say `fine` or it repeats 355.
+- **Bench 6s gets 3 sets**: Mon bench, Tue dip, Wed bench is three pressing days running.
+- **W3 is still a working week** (`light: false`). Three days of real training + optional fun is not a deload.
+
+### The fun sessions — tiny gym (DBs ≤50, cables, bench, mat)
+
+Both are **optional**. Skip them and nothing is owed — the Friday make-up job ignores them. **Light-to-medium,
+2–3 reps in the tank on every set, nothing to failure.** Hard limits, same as everywhere: **no curls** (elbows),
+**no overhead pressing** (shoulder), **no loaded hinge** — no RDLs, no DB deadlifts, no swings (back) — **no sit-ups
+or crunches**.
+
+**F1 — Thu 12-24 · Legs & Core (light)** — 4 days before the W4 squat peak, so this is grooving, not training.
+
+| Exercise | Load × reps | Note |
+|---|---|---|
+| Goblet Squat | 50 × 10 ×3 @6 | 3 s down, 1 s pause in the hole. 50 is the rack's max and under your 70 median — the tempo makes it work |
+| Bulgarian Split Squat | 25/hand × 8/leg ×3 @7 | Back foot on the bench, torso tall (a forward lean turns it into a hinge) |
+| Single-Leg Hip Thrust (DB) | 25 × 12/leg ×3 @7 | Upper back on the bench, ribs down — glutes finish the rep, not a lumbar arch |
+| Farmers Walk | 50/hand × ~30 m ×3 | Tall, shoulders packed. Room too short → stand and hold 40 s |
+| Side Plank | 30–45 s/side ×3 | On the mat |
+| Dead Bug | 10/side ×3 | Low back flat |
+
+**F2 — Sat 12-26 · Upper Pump** — legs stay fresh for Monday's squat + bench peak; pressing stays @7 because the
+bench peaks in 48 h.
+
+| Exercise | Load × reps | Note |
+|---|---|---|
+| DB Bench Press | 50s × 12 ×3 @7 | Stop the descent at chest height — no deep DB stretch on the torn anterior shoulder |
+| DB Row | 50 × 12/arm ×3 @7 | Knee + hand on the bench, back flat. Chest-supported if the bench inclines |
+| Cable Lateral Raise ⚯ Face Pull | 15 × 12 / 43 × 15, ×3 | Same cable. Face pull @7 cap as always. Strange stack → pick by feel |
+| Rope Pushdown ⚯ Cable Fly | 55 × 12 / 20 × 12/side, ×3 | **@7 today, not @8** — Monday's lockout needs those triceps |
+| Push-Up | 1 set, stop 2 short | Finisher, not a test |
+| Pallof Press | 20 × 12 ×3 | On the cable |
+
+If you only do one, do **F2** — it's the one with the shoulder-health work (face pulls, laterals) in it.
 
 ---
 
@@ -51,7 +114,7 @@ Not a dramatic block — a good one with the same hole in it as B6. The design a
 
 ## Split
 
-> **D1 Mon · D2 Tue · D3 Thu · D4 Fri.** 6–7 am. *(W3 + W4: D3 Wed, D4 Thu — holiday default.)*
+> **D1 Mon · D2 Tue · D3 Thu · D4 Fri.** 6–7 am. *(W3 only: D1 Mon · D2 Tue · **D4 Wed** · no D3 — see "W3 — the holiday week" above.)*
 
 | Day | Primary / secondary | Accessories | Core |
 |---|---|---|---|
@@ -66,17 +129,19 @@ pairs). 🔄 = rotation. ➕ = expansion.
 ### Managing overlap (explicit, per CLAUDE.md)
 
 - **Squat (D1) + Sumo (D4)** — only the squat is heavy. Sumo is a fixed 345–375 band, @7, no range. Fri → Mon is
-  three days; in the holiday weeks Thu → Mon is four.
+  three days. **W3:** Mon squat → Wed sumo is only two — floor-only squat that week, fixed @7 sumo, and the
+  sumo gate reads both Tuesday's and Wednesday's checks.
 - **Squat (D1) + Paused Sumo (D2)** — the Mon → Tue axial pair, **your call (FB 2026-11-08)**, and I accepted it.
   Guardrails: the variant is fixed at @7, ≤3 reps, **holds in W4** (the day after the squat peak), and a `sore`
   Tuesday-morning check skips it that day.
 - **Paused Sumo + Pull-up (D2)** — the deadlift/pull-up pairing, same day. Managed: **pull-up first**, on an
   absolute-load cap that tops at BW+90, and the hinge is a moderate @7 variant, never a peak.
-- **Bench (D1) + Dip (D3)** — staggered peaks: **dip peaks W3, bench peaks W4**, and the dip *holds* in W4.
+- **Bench (D1) + Dip (D3)** — staggered peaks: **dip peaks W2, bench peaks W4**, and the dip *holds* in W3 + W4.
+  **W3:** the dip rides Tuesday, 24 h after the bench, so it holds at BW+100.
 - **Bench 6s (D4) + Dip (D3)** — the back-to-back pressing that has run since B6. Still managed the same way:
   Friday's bench is never a push (fixed 6s, @7 ceiling).
-- **Dip + shoulder** — landmine is the only overhead-ish slot (@7). **In the holiday weeks D2 → D3 becomes
-  back-to-back, so the landmine press is cut on W3/W4 D2** (it's the D2 first cut anyway).
+- **Dip + shoulder** — landmine is the only overhead-ish slot (@7). **W3 D2 carries the dip, so the landmine is
+  out that day**; W4 is a normal week and it's back.
 - **D1 → D2**: Iso-Lateral Row held at the 125 median (you ran 135 @8–9) so Tuesday's pull-up isn't pre-tired. ✅
 - **D3 → D4**: Friday's sumo is moderate now, so the B7 pins on Lat Pulldown and Leg Extension **come off** —
   they go back to your log. Still no hinge, adductor or squat pattern on D3. ✅
@@ -88,8 +153,8 @@ pairs). 🔄 = rotation. ➕ = expansion.
 | Week | Squat *(HEAVY)* | Comp Bench D1 | Comp Bench D4 *(6s)* | Sumo *(moderate, fixed)* | Pull-up *(absolute)* | Dip |
 |---|---|---|---|---|---|---|
 | **W1** BUILD | 405×3 → **@7**, lid 425 | 255×3 → @7.5, lid 265 | 215×6 ×4 @7 | **345**×3 @7 | BW+65×4 | BW+90×5 @7 |
-| **W2** ESTABLISH | 415×3 → **@7.5**, lid 435 | 265×3 → @8, lid 275 | 220×6 ×4 @7 | **355**×3 @7 🔒 | BW+75×3 | BW+100×5 @7.5 |
-| **W3** PUSH | 430×3 → **@8**, lid 450 *(floor only if post-shot)* | 270×2 → @8, lid 285 | 225×6 ×4 @7 | **365**×3 @7 🔒 | BW+85×3 | **⛰️ BW+115×3 → @8, lid BW+125** |
+| **W2** ESTABLISH | 415×3 → **@7.5**, lid 435 | 265×3 → @8, lid 275 | 220×6 ×4 @7 | **355**×3 @7 🔒 *(6 am, before the shot)* | BW+75×3 | **⛰️ BW+115×3 → @8, lid BW+125** *(Thu)* |
+| **W3** PUSH *(3-day)* | **430×3, floor only** *(post-shot)* | 270×2 → @8, lid 285 | 225×6 **×3** @7 *(Wed)* | **365**×3 @7 🔒 *(Wed)* | BW+85×3 | BW+100×5 @7.5 *(Tue, hold)* |
 | **W4** PEAK | **⛰️ 440×3 → @8, lid 465** | **⛰️ 280×2 → @8, lid 295** | 225×6 ×3 @7 | **375**×3 @7 🔒 | BW+90×3 | BW+100×5 *(hold)* |
 | **W5** DELOAD | 335×3 @6 | 225×4 @6 | 185×6 ×3 @6 | 295×3 @6 | BW+45×5 | BW+65×5 @6 |
 
@@ -101,7 +166,7 @@ W1 is a working week (`light: false`), so primaries keep the 1:15 timer.
 - **Comp Bench D1** 4·4·4·3·3 ×4: 215 · 225 · 225 · 230 · 195.
 - **Sumo** 3·3·3·2·3 ×3: 315 · 325 · 335 · 345 · 265.
 - **Pull-up** 3 ×5: BW+45 · 50 · 50 · 55 · 35 *(you ran 45–55 in B7; written to match)*.
-- **Dip** 3 ×5: BW+75 · 80 · 90 · 80 · 50.
+- **Dip** 3 ×5: BW+75 · 90 · 80 · 80 · 50.
 
 ### The squat — why floor-and-lid, and why these numbers
 
@@ -147,7 +212,8 @@ bench first on D1, say so: you'd lose some squat freshness, and in a squat-heavy
 **Spoto → 3ct Pause Bench (`secondary-rotation`, 1 of 0–2).** Spoto progressed but slowed (W2 @8.5 under an @7.5
 cap), and you wrote the reason down yourself: *rushing the pause*, and *"took 1 minute in between the 2 reps…
 since got some fear."* A three-count pause makes the bottom position boring. Stale anchor (97 sessions, last
-Feb 2026, 225–245), so it opens at 215: **215 · 225 · 225 · 235 · 185 ×3 ×3 @7.5** (holds W3 — dip peak day).
+Feb 2026, 225–245), so it opens at 215: **215 · 215 · — · 225 · 185 ×3 ×3 @7.5** (holds W2 — dip peak day; off in
+W3 with D3).
 
 ---
 
@@ -156,7 +222,8 @@ Feb 2026, 225–245), so it opens at 215: **215 · 225 · 225 · 235 · 185 ×3 
 - **Pull-up — absolute load, BW+65 → 90.** `cap-is-a-target` stays suspended for this lift. Over B7's 85 and
   under B6's 95, and the **elbows decide** — still unexamined, still both sides. **Use the cobra-grip straps** —
   your W2 note found it, and that's evidence. Wide pronated, not neutral. Pain *during* a set ends it for the day.
-- **Dip — peak W3 at BW+115 → 125.** You did BW+110×3 **@6**, so the reserve is real. Holds at BW+100 in W4 so it
+- **Dip — peak W2 (Thu 12-17) at BW+115 → 125.** You did BW+110×3 **@6**, so the reserve is real. Moved up from
+  W3 because the holiday week puts the dip on Tuesday, a day after heavy bench. Holds at BW+100 in W3 and W4, so it
   never peaks with the bench. Depth before load, always.
 
 ---
@@ -165,7 +232,7 @@ Feb 2026, 225–245), so it opens at 215: **215 · 225 · 225 · 235 · 185 ×3 
 
 Your pick (2026-11-08), barbell only, **pause 2 s just above the knee** — the hitch position. **Unblocked in the
 movement library today** for exactly this; the other loaded hinges stay blocked.
-**275 · 285 · 295 · 295 · 245, ×3 ×3, fixed, @7.** Why that low: 115 sessions of history, but the last one was
+**275 · 285 · — · 285 · 245, ×3 ×3, fixed, @7** (off in W3 — sumo is the next day; re-enters at 285). Why that low: 115 sessions of history, but the last one was
 **April 2026, at 405–435, before the back went under treatment** — that's history, not a starting point
 (`secondary-first-exposure`). The log will tell us where it really is. Straps optional.
 
@@ -185,7 +252,7 @@ Loads from the Hevy log (`loads-from-logs`, last 120 days). 3 working sets, **st
 | D2 | Lateral Raise (Cable) | 15 flat (10) ×12/arm | Lateral delts | Lateral Raise (DB) 30 |
 | D2 | **Lying Leg Curl 🔄** 🔒 | 90 · 90 · 95 · 95 (75) ×12 | Hamstrings, new hip angle. 2023 anchor (110) → opens under it | Seated Leg Curl 115 |
 | D2 | **Hip Abduction ➕** | 110 · 110 · 115 · 115 (95) ×15 | **Glute medius** — nothing else trains it. Lateral hip stability under a heavy squat | — |
-| D2 | Landmine Press 🔒 | 45 flat (35) ×10/arm, **@7** | Front delts on the least-compressive path. **You hit 50 @8 — over the cap.** First cut D2; **out W3/W4** (holiday back-to-back) | Neutral-grip DB Press 45, @7. **Never barbell OHP** |
+| D2 | Landmine Press 🔒 | 45 flat (35) ×10/arm, **@7** | Front delts on the least-compressive path. **You hit 50 @8 — over the cap.** First cut D2; **out W3** (the dip is on D2 that day) | Neutral-grip DB Press 45, @7. **Never barbell OHP** |
 | D3 | Lat Pulldown | 165 · 165 · 170 · 170 (145) ×12 | Lats. **Unpinned** (sumo moderate). Wide pronated; straps fine | Wide-grip pulldown |
 | D3 | Leg Extension | 145 · 145 · 150 · 150 (125) ×12 | Thursday's lower dose, zero cost to Friday. **@8 stop — you hit @9** | Leg Press 270, ROM-capped |
 | D3 | Face Pull 🔒 | 43 flat (35) ×15, **@7** | External rotation + scapular control. **Ran 48 to @9.5 under this cap** | Band pull-apart ×20 |
@@ -221,7 +288,8 @@ ban. Ask if you want traps trained and I'll find a seated/cable option.
 
 *"Don't adjust the number of accessories per day."* Accessory counts are **unchanged on every day** (D1 3 · D2 5 ·
 D3 4 · D4 3). But **D2 gains a barbell secondary** (Paused Sumo, 3 sets) — your own request, and it makes D2 the
-longest day (~25 working sets). First cut on D2 is the Landmine Press, and it's already out in W3/W4.
+longest day (~25 working sets). First cut on D2 is the Landmine Press. **W3 is the exception, on purpose**: D3 is
+dropped and its dip, face pull and rear-delt fly move to D2.
 
 ### Muscle coverage audit (`muscle-coverage-audit`)
 
@@ -245,7 +313,7 @@ longest day (~25 working sets). First cut on D2 is the Landmine Press, and it's 
 | D3 | Leg Extension | **Dip** · 3ct Pause Bench | Pulldown · Face Pull · Rear Delt Fly | Dead Bug |
 | D4 | **Sumo** · Hip Thrust · Calf | **Bench (6s)** | Seated Cable Row | Bird Dog |
 
-*(W3/W4 D2 loses the Landmine but keeps the Lateral Raise as its push — still whole-body.)*
+*(W3 D2: Leg Curl · Dip + Lateral Raise · Pull-up + SAPD + Face Pull + Rear Delt Fly · Pallof — still whole-body.)*
 
 ---
 
@@ -253,7 +321,9 @@ longest day (~25 working sets). First cut on D2 is the Landmine Press, and it's 
 
 Pinned: **every sumo set** (moderate band, 50 lb under the log on purpose), **every pull-up set** (absolute cap),
 **Paused Sumo** and **3ct Pause Bench** (stale anchors), **Iso-Lateral Row** (protects Tuesday), **Landmine,
-Face Pull, Rear Delt Fly** (shoulder @7 caps), **Lying Leg Curl** (stale anchor).
+Face Pull, Rear Delt Fly** (shoulder @7 caps), **Lying Leg Curl** (stale anchor). **The travel-day dumbbell lifts** (F1/F2) too:
+the 50 lb rack sets those loads, not the log. The cable lifts on F2 are the block's own names, so they are **not**
+pinned (a pin there would freeze them for all five weeks).
 
 **Not pinned this time: W5.** B7 pinned all of W5, and holds are matched by exercise *name*, so that froze
 **every accessory for the whole block** — the sync could never correct anything. It doesn't need the pin: the
@@ -264,8 +334,8 @@ sync scales each exercise by one factor, so the deload keeps its depth. Verified
 
 ## Open items carried into B8
 
-- [ ] **🔴 December shot date** — decides W3-D1 (and possibly W2-D4).
-- [ ] **🔴 Holiday mornings** — confirm D3 Wed / D4 Thu in W3 and W4.
+- [x] **December shot** — Fri 12-18, the last one. W3-D1 squat is floor-only.
+- [x] **Holiday** — W3 is Mon/Tue/Wed + optional F1/F2 at the tiny gym; W4 is a normal week.
 - [ ] **🔴 Back check, the morning after every squat and sumo day.** One word. From W2, no word = repeat the load.
 - [ ] **🔴 Elbows** — still both sides, still unexamined. The December visit is the last one in the series; one
       sentence about them costs nothing.

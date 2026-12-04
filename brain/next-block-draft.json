@@ -27,6 +27,18 @@
       "label": "D4",
       "focus": "Sumo (moderate) + Comp Bench (6s)",
       "weekday": "Fri"
+    },
+    {
+      "label": "F1",
+      "focus": "Travel Fun A - Legs & Core (light, optional)",
+      "weekday": "Thu",
+      "optional": true
+    },
+    {
+      "label": "F2",
+      "focus": "Travel Fun B - Upper Pump (optional)",
+      "weekday": "Sat",
+      "optional": true
     }
   ],
   "week_phases": {
@@ -37,15 +49,15 @@
     },
     "2": {
       "label": "ESTABLISH",
-      "description": "Squat 415 -> 435. Sumo 355 (gated). December shot ~Fri 12-18 - confirm."
+      "description": "Squat 415 -> 435. Sumo 355 (gated). DIP PEAK (Thu). December shot Fri 12-18 - the last one."
     },
     "3": {
       "label": "PUSH",
-      "description": "Squat 430 -> 450. DIP PEAK. Holiday week: D3 Wed 12-23, D4 Thu 12-24 (confirm)."
+      "description": "HOLIDAY 3-DAY WEEK, Mon/Tue/Wed. Squat 430 floor only (post-shot window). D3 dropped; dip on Tue, sumo + 6s on WED 12-23. Optional travel days F1 (Thu 12-24) + F2 (Sat 12-26) at the tiny gym."
     },
     "4": {
       "label": "PEAK",
-      "description": "SQUAT + BENCH PEAK, same Monday (meet order). Dip holds. Holiday week: D3 Wed 12-30, D4 Thu 12-31 (confirm)."
+      "description": "SQUAT + BENCH PEAK, same Monday (meet order). Dip holds. Regular week: Mon 12-28, Tue 12-29, Thu 12-31, Fri Jan 1."
     },
     "5": {
       "label": "DELOAD",
@@ -1296,8 +1308,8 @@
         {
           "name": "Weighted Dip",
           "tier": "primary",
-          "display_load": "BW+100",
-          "notes": "W2 - BW+100x5 @7.5, backoffs 3x5 @ BW+80. DEPTH BEFORE LOAD - stop above the pinch every rep.",
+          "display_load": "BW+115 -> BW+125",
+          "notes": "W2 DIP PEAK (moved up from W3 - W3 is the holiday week and the dip rides Tuesday, after the pull-up). Floor BW+115x3, work up to @8, LID BW+125. You did BW+110x3 @6 in B7 W3, so the reserve is real. Backoffs 3x5 @ BW+90. DEPTH BEFORE LOAD - stop above the pinch every rep (AC joint + bursa live at the bottom). The shot is tomorrow morning; a dip peak the day before is fine - pain >3/10 at the bottom ends it, as always.",
           "sets": [
             {
               "type": "warmup",
@@ -1311,25 +1323,25 @@
             },
             {
               "type": "normal",
-              "weight_kg": 45.35929094356398,
-              "reps": 5,
-              "rpe": 7.5
+              "weight_kg": 52.16318458509857,
+              "reps": 3,
+              "rpe": 8
             },
             {
               "type": "normal",
-              "weight_kg": 36.28743275485118,
-              "reps": 5,
-              "rpe": 7
-            },
-            {
-              "type": "normal",
-              "weight_kg": 36.28743275485118,
+              "weight_kg": 40.82336184920758,
               "reps": 5,
               "rpe": 7
             },
             {
               "type": "normal",
-              "weight_kg": 36.28743275485118,
+              "weight_kg": 40.82336184920758,
+              "reps": 5,
+              "rpe": 7
+            },
+            {
+              "type": "normal",
+              "weight_kg": 40.82336184920758,
               "reps": 5,
               "rpe": 7
             }
@@ -1338,25 +1350,25 @@
         {
           "name": "3ct Pause Bench",
           "tier": "secondary",
-          "display_load": "225",
+          "display_load": "215",
           "hold": false,
-          "notes": "W2 - ROTATED IN (Spoto -> 3ct Pause Bench, secondary-rotation). 225x3 x3, @7.5 cap. Three-count pause ON the chest, dead still, then press. This is your own W3 note turned into a lift: you rush the pause, and the W4 285 needed a minute between reps out of fear. A long pause makes the bottom position familiar. Stale anchor (97 sessions, last Feb 2026, 225-245), so it opens under it.",
+          "notes": "W2 - ROTATED IN (Spoto -> 3ct Pause Bench, secondary-rotation). 215x3 x3, @7.5 cap. Three-count pause ON the chest, dead still, then press. This is your own W3 note turned into a lift: you rush the pause, and the W4 285 needed a minute between reps out of fear. A long pause makes the bottom position familiar. Stale anchor (97 sessions, last Feb 2026, 225-245), so it opens under it. HOLDS in W2 at 215: the dip peaks earlier in this session.",
           "sets": [
             {
               "type": "normal",
-              "weight_kg": 102.05840462301894,
+              "weight_kg": 97.52247552866254,
               "reps": 3,
               "rpe": 7.5
             },
             {
               "type": "normal",
-              "weight_kg": 102.05840462301894,
+              "weight_kg": 97.52247552866254,
               "reps": 3,
               "rpe": 7.5
             },
             {
               "type": "normal",
-              "weight_kg": 102.05840462301894,
+              "weight_kg": 97.52247552866254,
               "reps": 3,
               "rpe": 7.5
             }
@@ -1492,7 +1504,7 @@
           "display_load": "355",
           "hold": true,
           "hold_reason": "MODERATE sumo this block (alternating-axial-emphasis + sumo-skill-lift): fixed band 345-375, gated +10/week, under sumo-back-cap's 405 ceiling. Deliberately below the log (B7 reached 415). The sync must not rebase it.",
-          "notes": "W2 - MODERATE SUMO (alternating-axial-emphasis: B8 is the squat's block). 355x3, FIXED, @7 cap - no range, no lid, no 'feels light'. Backoffs 3x3 @ 325. Opens at ~85% of B7's 405 ceiling, climbs +10/week, each step gated on Saturday's back check: `fine` -> next step; `tight` or no check -> repeat this load. Why fixed, and why it's written this firmly: B7's sumo went 405 against a 395 lid in W3 and 415 against the 405 HARD ceiling in W4, with no back checks logged after W1. 405 stays the ceiling through B8 (sumo-back-cap); B9 re-opens it as a ladder FROM 405, not from 415. Sumo goes FIRST on D4. Tall lockout, no hitch. Any rounding or bar-speed loss -> rack it. CLINIC: the December shot is ~this Friday (not booked - confirm). Pull at 6 am BEFORE it, as always. If the shot is Thursday instead, today's sumo drops to 315x3 x3 flat.",
+          "notes": "W2 - MODERATE SUMO (alternating-axial-emphasis: B8 is the squat's block). 355x3, FIXED, @7 cap - no range, no lid, no 'feels light'. Backoffs 3x3 @ 325. Opens at ~85% of B7's 405 ceiling, climbs +10/week, each step gated on Saturday's back check: `fine` -> next step; `tight` or no check -> repeat this load. Why fixed, and why it's written this firmly: B7's sumo went 405 against a 395 lid in W3 and 415 against the 405 HARD ceiling in W4, with no back checks logged after W1. 405 stays the ceiling through B8 (sumo-back-cap); B9 re-opens it as a ladder FROM 405, not from 415. Sumo goes FIRST on D4. Tall lockout, no hitch. Any rounding or bar-speed loss -> rack it. CLINIC: the December shot is LATER TODAY (Fri 12-18, the last one). Pull at 6 am BEFORE it, as always - and the rest of the day is the clinic's.",
           "sets": [
             {
               "type": "warmup",
@@ -1677,8 +1689,8 @@
         {
           "name": "Low-bar Squat",
           "tier": "primary",
-          "display_load": "430 -> 450",
-          "notes": "W3 - SQUAT IS THE BLOCK, and it goes FIRST on D1. Floor 430x3, work up to @8, LID 450. Take the heaviest triple at or under @8 and stop. Above the floor is not creep; above the lid IS - and it costs next week's range. Backoffs 4x4 @ 355, keyed off the floor, not off what you reached. Climb in 10s. Depth every rep - you flagged depth at 445 in B1. Hard stops: leg symptoms, night/rest pain, pain not settling in 24 h, or two `sore` checks -> axial work stops. One word Tuesday morning: fine / tight / sore. December shot (~Fri 12-18, NOT BOOKED - confirm the date): if it lands Thu/Fri of W2, the W3-D1 squat sits inside the 72 h window - floor only, no range (masked-pain-load-cap).",
+          "display_load": "430 (floor only)",
+          "notes": "W3 - SQUAT, FLOOR ONLY THIS WEEK. 430x3 @<=8 and stop - no work-up, no lid. POST-SHOT WINDOW: the December shot is Fri 12-18 (the LAST one of the series). This squat is ~66 h after it - inside the 72 h window, so FLOOR ONLY: 430x3 and stop, no range, no lid (masked-pain-load-cap). The anaesthetic/steroid can mask what the back would normally tell you. Backoffs 4x4 @ 355. Depth every rep. Hard stops as always: leg symptoms, night/rest pain, pain not settling in 24 h, or two `sore` checks -> axial work stops. One word tomorrow morning: fine / tight / sore. HOLIDAY WEEK: 3-day powerlifting week, Mon/Tue/Wed (you're away Dec 24-26). D3 is dropped, not moved: its dip comes to Tuesday, its 3ct pause bench and lat/quad work skip a week.",
           "sets": [
             {
               "type": "warmup",
@@ -1886,6 +1898,7 @@
     {
       "week": 3,
       "day": "D2",
+      "focus": "Pull-up + Dip + Upper Back (holiday 3-day week)",
       "exercises": [
         {
           "name": "Weighted Pull-up",
@@ -1893,7 +1906,7 @@
           "display_load": "BW+85",
           "hold": true,
           "hold_reason": "Absolute-load cap: BOTH elbows (pain on loaded flexion, unexamined) + shares D2 with the Paused Sumo (CLAUDE.md deadlift + pull-up overlap). Tops at BW+90.",
-          "notes": "W3 - FIXED BW+85x3, backoffs 3x5 @ BW+50. Absolute load, not RPE - cap-is-a-target stays suspended for this lift. FIRST on D2, before the Paused Sumo. Grip: wider than shoulder, pronated - NOT the neutral bar. Your B7 finding stands: straps (cobra grip) cut the elbow pain, so use them. Any pain DURING a set ends the exercise for the day. Chin over the bar every rep.",
+          "notes": "W3 - FIXED BW+85x3, backoffs 3x5 @ BW+50. Absolute load, not RPE - cap-is-a-target stays suspended for this lift. FIRST on D2, before the Paused Sumo. Grip: wider than shoulder, pronated - NOT the neutral bar. Your B7 finding stands: straps (cobra grip) cut the elbow pain, so use them. Any pain DURING a set ends the exercise for the day. Chin over the bar every rep. HOLIDAY WEEK: no Paused Sumo today - the WEIGHTED DIP follows the pull-up instead (D3 is dropped). Tomorrow is sumo, so grip and lats: backoffs end the pull work, no extra lat sets.",
           "sets": [
             {
               "type": "warmup",
@@ -1932,29 +1945,43 @@
           ]
         },
         {
-          "name": "Paused Sumo Deadlift",
-          "tier": "secondary",
-          "display_load": "295",
-          "hold": true,
-          "hold_reason": "Stale anchor (last trained Apr 2026, pre-treatment) + fixed-load axial variant at @7 (axial-variant-weekly). Deliberately under the log; the sync must not rebase it.",
-          "notes": "W3 - AXIAL VARIANT (axial-variant-weekly; your pick for the heavy-squat block). 295x3 x3, FIXED, @7 cap, never a peak. Pause 2 s just ABOVE THE KNEE - the hitch position - then finish tall. Second on D2, after the pull-up. Stale anchor (115 sessions, but last trained Apr 2026 at 405-435 and before the back went under treatment): it opens well under that and the log re-establishes it (secondary-first-exposure). Straps optional. If Tuesday morning's back check (after Monday's squat) reads `sore`, skip it today.",
+          "name": "Weighted Dip",
+          "tier": "primary",
+          "display_load": "BW+100",
+          "notes": "W3 - BW+100x5 @7.5, backoffs 3x5 @ BW+80. DEPTH BEFORE LOAD - stop above the pinch every rep. HOLIDAY WEEK: on TUESDAY, second after the pull-up (D3 is dropped). Holds at BW+100 - Monday's heavy bench is 24 h old.",
           "sets": [
             {
+              "type": "warmup",
+              "weight_kg": 0.45359290943563974,
+              "reps": 8
+            },
+            {
+              "type": "warmup",
+              "weight_kg": 20.41168092460379,
+              "reps": 5
+            },
+            {
               "type": "normal",
-              "weight_kg": 133.80990828351372,
-              "reps": 3,
+              "weight_kg": 45.35929094356398,
+              "reps": 5,
+              "rpe": 7.5
+            },
+            {
+              "type": "normal",
+              "weight_kg": 36.28743275485118,
+              "reps": 5,
               "rpe": 7
             },
             {
               "type": "normal",
-              "weight_kg": 133.80990828351372,
-              "reps": 3,
+              "weight_kg": 36.28743275485118,
+              "reps": 5,
               "rpe": 7
             },
             {
               "type": "normal",
-              "weight_kg": 133.80990828351372,
-              "reps": 3,
+              "weight_kg": 36.28743275485118,
+              "reps": 5,
               "rpe": 7
             }
           ]
@@ -2031,27 +2058,54 @@
           "hold_reason": "Stale 2023 anchor (secondary-first-exposure): open under it and let the log re-establish."
         },
         {
-          "name": "Hip Abduction (Machine)",
+          "name": "Face Pull",
           "tier": "accessory",
-          "notes": "NEW TO THE PLAN (expansion: glute medius, which nothing else in the program trains). Lateral hip stability for the heavy-squat block. You ran it twice off-plan in B7 at 115; log median 100 over 22 sessions. Stop at @8.",
+          "notes": "SUPERSET with Rear Delt Reverse Fly (Cable) - same cable station. External rotation + scapular control. @7 CAP: you ran 48 to @9.5 in B7 under this same cap, so the load comes back to 43. Alt: Band pull-apart x20.",
           "sets": [
             {
               "type": "normal",
-              "weight_kg": 52.16318458509857,
+              "weight_kg": 19.50449510573251,
               "reps": 15
             },
             {
               "type": "normal",
-              "weight_kg": 52.16318458509857,
+              "weight_kg": 19.50449510573251,
               "reps": 15
             },
             {
               "type": "normal",
-              "weight_kg": 52.16318458509857,
+              "weight_kg": 19.50449510573251,
               "reps": 15
             }
           ],
-          "superset_id": null
+          "superset_id": 1,
+          "hold": true,
+          "hold_reason": "Shoulder slot under a hard @7 cap - ran to @9.5 at 48 in B7. The cap sets the load."
+        },
+        {
+          "name": "Rear Delt Reverse Fly (Cable)",
+          "tier": "accessory",
+          "notes": "ROTATED (pec-deck machine -> cables). SUPERSET with Face Pull. Per side, arms straight, pull out wide at shoulder height. FIRST EXPOSURE on cables: converted with your own machine->cable fly ratio (machine chest fly 100 vs cable crossover 20/side), then rounded down. @7 CAP - the intact posterior cuff shares load off two torn anterior tendons. Alt: Rear Delt Reverse Fly (Machine) 100.",
+          "sets": [
+            {
+              "type": "normal",
+              "weight_kg": 6.8038936415345965,
+              "reps": 15
+            },
+            {
+              "type": "normal",
+              "weight_kg": 6.8038936415345965,
+              "reps": 15
+            },
+            {
+              "type": "normal",
+              "weight_kg": 6.8038936415345965,
+              "reps": 15
+            }
+          ],
+          "superset_id": 1,
+          "hold": true,
+          "hold_reason": "First exposure on cables (0 sessions) - converted conservatively; let the log establish it. Shoulder @7 cap."
         },
         {
           "name": "Pallof Press",
@@ -2079,200 +2133,9 @@
     },
     {
       "week": 3,
-      "day": "D3",
-      "exercises": [
-        {
-          "name": "Weighted Dip",
-          "tier": "primary",
-          "display_load": "BW+115 -> BW+125",
-          "notes": "W3 DIP PEAK - floor BW+115x3, work up to @8, LID BW+125. You did BW+110x3 @6 in B7 W3, so the reserve is real. Backoffs 3x5 @ BW+90. DEPTH BEFORE LOAD - stop above the pinch every rep (AC joint + bursa live at the bottom). Peaks W3 so it never shares a week with the bench peak.",
-          "sets": [
-            {
-              "type": "warmup",
-              "weight_kg": 0.45359290943563974,
-              "reps": 8
-            },
-            {
-              "type": "warmup",
-              "weight_kg": 20.41168092460379,
-              "reps": 5
-            },
-            {
-              "type": "normal",
-              "weight_kg": 52.16318458509857,
-              "reps": 3,
-              "rpe": 8
-            },
-            {
-              "type": "normal",
-              "weight_kg": 40.82336184920758,
-              "reps": 5,
-              "rpe": 7
-            },
-            {
-              "type": "normal",
-              "weight_kg": 40.82336184920758,
-              "reps": 5,
-              "rpe": 7
-            },
-            {
-              "type": "normal",
-              "weight_kg": 40.82336184920758,
-              "reps": 5,
-              "rpe": 7
-            }
-          ]
-        },
-        {
-          "name": "3ct Pause Bench",
-          "tier": "secondary",
-          "display_load": "225",
-          "hold": false,
-          "notes": "W3 - ROTATED IN (Spoto -> 3ct Pause Bench, secondary-rotation). 225x3 x3, @7.5 cap. Three-count pause ON the chest, dead still, then press. This is your own W3 note turned into a lift: you rush the pause, and the W4 285 needed a minute between reps out of fear. A long pause makes the bottom position familiar. Stale anchor (97 sessions, last Feb 2026, 225-245), so it opens under it. HOLDS in W3: the dip peaks earlier in this session.",
-          "sets": [
-            {
-              "type": "normal",
-              "weight_kg": 102.05840462301894,
-              "reps": 3,
-              "rpe": 7.5
-            },
-            {
-              "type": "normal",
-              "weight_kg": 102.05840462301894,
-              "reps": 3,
-              "rpe": 7.5
-            },
-            {
-              "type": "normal",
-              "weight_kg": 102.05840462301894,
-              "reps": 3,
-              "rpe": 7.5
-            }
-          ]
-        },
-        {
-          "name": "Lat Pulldown",
-          "tier": "accessory",
-          "notes": "Lats, seated. UNPINNED: Friday's sumo is moderate this block, so the lats don't need protecting the way they did before a 405. Log median 165; you ran 175 with straps. WIDE PRONATED GRIP - the neutral bar is what hurt the right inner elbow. Straps fine. Alt: Wide-grip pulldown, same load.",
-          "sets": [
-            {
-              "type": "normal",
-              "weight_kg": 77.11079460405875,
-              "reps": 12
-            },
-            {
-              "type": "normal",
-              "weight_kg": 77.11079460405875,
-              "reps": 12
-            },
-            {
-              "type": "normal",
-              "weight_kg": 77.11079460405875,
-              "reps": 12
-            }
-          ],
-          "superset_id": null
-        },
-        {
-          "name": "Leg Extension (Machine)",
-          "tier": "accessory",
-          "notes": "Thursday's lower-body dose, and still the cheapest one before Friday's pull: no spine, no hinge, no adductors. From your log (145-160). Stop at @8 - you hit @9 on the last set in W4. Alt: Leg Press 270, ROM-capped.",
-          "sets": [
-            {
-              "type": "normal",
-              "weight_kg": 68.03893641534596,
-              "reps": 12
-            },
-            {
-              "type": "normal",
-              "weight_kg": 68.03893641534596,
-              "reps": 12
-            },
-            {
-              "type": "normal",
-              "weight_kg": 68.03893641534596,
-              "reps": 12
-            }
-          ],
-          "superset_id": null
-        },
-        {
-          "name": "Face Pull",
-          "tier": "accessory",
-          "notes": "SUPERSET with Rear Delt Reverse Fly (Cable) - same cable station. External rotation + scapular control. @7 CAP: you ran 48 to @9.5 in B7 under this same cap, so the load comes back to 43. Alt: Band pull-apart x20.",
-          "sets": [
-            {
-              "type": "normal",
-              "weight_kg": 19.50449510573251,
-              "reps": 15
-            },
-            {
-              "type": "normal",
-              "weight_kg": 19.50449510573251,
-              "reps": 15
-            },
-            {
-              "type": "normal",
-              "weight_kg": 19.50449510573251,
-              "reps": 15
-            }
-          ],
-          "superset_id": 0,
-          "hold": true,
-          "hold_reason": "Shoulder slot under a hard @7 cap - ran to @9.5 at 48 in B7. The cap sets the load."
-        },
-        {
-          "name": "Rear Delt Reverse Fly (Cable)",
-          "tier": "accessory",
-          "notes": "ROTATED (pec-deck machine -> cables). SUPERSET with Face Pull. Per side, arms straight, pull out wide at shoulder height. FIRST EXPOSURE on cables: converted with your own machine->cable fly ratio (machine chest fly 100 vs cable crossover 20/side), then rounded down. @7 CAP - the intact posterior cuff shares load off two torn anterior tendons. Alt: Rear Delt Reverse Fly (Machine) 100.",
-          "sets": [
-            {
-              "type": "normal",
-              "weight_kg": 6.8038936415345965,
-              "reps": 15
-            },
-            {
-              "type": "normal",
-              "weight_kg": 6.8038936415345965,
-              "reps": 15
-            },
-            {
-              "type": "normal",
-              "weight_kg": 6.8038936415345965,
-              "reps": 15
-            }
-          ],
-          "superset_id": 0,
-          "hold": true,
-          "hold_reason": "First exposure on cables (0 sessions) - converted conservatively; let the log establish it. Shoulder @7 cap."
-        },
-        {
-          "name": "Dead Bug",
-          "tier": "core",
-          "notes": "Anti-extension. Ribs down, low back flat to the floor.",
-          "sets": [
-            {
-              "type": "normal",
-              "weight_kg": 0,
-              "reps": 10
-            },
-            {
-              "type": "normal",
-              "weight_kg": 0,
-              "reps": 10
-            },
-            {
-              "type": "normal",
-              "weight_kg": 0,
-              "reps": 10
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "week": 3,
       "day": "D4",
+      "weekday": "Wed",
+      "focus": "Sumo (moderate) + Comp Bench (6s) - WED Dec 23",
       "exercises": [
         {
           "name": "Sumo Deadlift",
@@ -2280,7 +2143,7 @@
           "display_load": "365",
           "hold": true,
           "hold_reason": "MODERATE sumo this block (alternating-axial-emphasis + sumo-skill-lift): fixed band 345-375, gated +10/week, under sumo-back-cap's 405 ceiling. Deliberately below the log (B7 reached 415). The sync must not rebase it.",
-          "notes": "W3 - MODERATE SUMO (alternating-axial-emphasis: B8 is the squat's block). 365x3, FIXED, @7 cap - no range, no lid, no 'feels light'. Backoffs 3x3 @ 335. Opens at ~85% of B7's 405 ceiling, climbs +10/week, each step gated on Saturday's back check: `fine` -> next step; `tight` or no check -> repeat this load. Why fixed, and why it's written this firmly: B7's sumo went 405 against a 395 lid in W3 and 415 against the 405 HARD ceiling in W4, with no back checks logged after W1. 405 stays the ceiling through B8 (sumo-back-cap); B9 re-opens it as a ladder FROM 405, not from 415. Sumo goes FIRST on D4. Tall lockout, no hitch. Any rounding or bar-speed loss -> rack it. HOLIDAY WEEK (draft default, confirm): Fri is Dec 25 / Jan 1, so D3 moves to WED and D4 to THU this week. D2 -> D3 becomes back-to-back: the Landmine Press is cut on D2 this week so the shoulder isn't pressed two days running.",
+          "notes": "W3 - MODERATE SUMO (alternating-axial-emphasis: B8 is the squat's block). 365x3, FIXED, @7 cap - no range, no lid, no 'feels light'. Backoffs 3x3 @ 335. Opens at ~85% of B7's 405 ceiling, climbs +10/week, each step gated on Saturday's back check: `fine` -> next step; `tight` or no check -> repeat this load. Why fixed, and why it's written this firmly: B7's sumo went 405 against a 395 lid in W3 and 415 against the 405 HARD ceiling in W4, with no back checks logged after W1. 405 stays the ceiling through B8 (sumo-back-cap); B9 re-opens it as a ladder FROM 405, not from 415. Sumo goes FIRST on D4. Tall lockout, no hitch. Any rounding or bar-speed loss -> rack it. WEDNESDAY Dec 23 this week (holiday: 3-day week Mon/Tue/Wed). Two days after Monday's squat instead of four - so the gate is Tuesday's AND Wednesday's back check: anything but `fine` -> repeat 355 instead of 365.",
           "sets": [
             {
               "type": "warmup",
@@ -2327,7 +2190,7 @@
           "name": "Comp Bench",
           "tier": "primary",
           "display_load": "225",
-          "notes": "W3 - SECOND COMP-BENCH EXPOSURE (kept from B7 - it's the first input that moved your bench in four blocks). 225x6 x4, FIXED, @7 ceiling - B7's last sets drifted to @8-8.5. Position, not load: rep 6 looks like rep 1, arch and upper back set. If the arch collapses, the set is over even if the reps are there. Bench goes AFTER sumo today.",
+          "notes": "W3 - SECOND COMP-BENCH EXPOSURE (kept from B7 - it's the first input that moved your bench in four blocks). 225x6 x3, FIXED, @7 ceiling - B7's last sets drifted to @8-8.5. Position, not load: rep 6 looks like rep 1, arch and upper back set. If the arch collapses, the set is over even if the reps are there. Bench goes AFTER sumo today. HOLIDAY WEEK: WEDNESDAY, the third pressing day running (Mon bench, Tue dip). 3 sets, not 4, and the @7 ceiling is hard - if set 2 reads @7.5, set 3 doesn't happen.",
           "sets": [
             {
               "type": "warmup",
@@ -2338,12 +2201,6 @@
               "type": "warmup",
               "weight_kg": 83.91468824559335,
               "reps": 2
-            },
-            {
-              "type": "normal",
-              "weight_kg": 102.05840462301894,
-              "reps": 6,
-              "rpe": 7
             },
             {
               "type": "normal",
@@ -2453,6 +2310,371 @@
               "type": "normal",
               "weight_kg": 0,
               "reps": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "week": 3,
+      "day": "F1",
+      "optional": true,
+      "exercises": [
+        {
+          "name": "Goblet Squat",
+          "tier": "accessory",
+          "notes": "OPTIONAL - tiny community gym, Dec 24-26 (DBs to 50, cables, bench, mat). Light/medium, for fun: finish every set with 2-3 reps in the tank, nothing to failure. Skip it and nothing is owed - the make-up job ignores this day. HARD LIMITS while the back and shoulder are under treatment: no curls (elbows), no overhead pressing, no loaded hinge (no RDLs, no DB deadlifts, no swings), no sit-ups or crunches. | 50 is the heaviest bell there and under your 70 median, so make it work: 3-second descent, 1-second pause in the hole, stand up fast. Upright torso, elbows inside the knees. Your Monday squat peak is 4 days out - this is grooving, not training.",
+          "sets": [
+            {
+              "type": "normal",
+              "weight_kg": 22.67964547178199,
+              "reps": 10,
+              "rpe": 6
+            },
+            {
+              "type": "normal",
+              "weight_kg": 22.67964547178199,
+              "reps": 10,
+              "rpe": 6
+            },
+            {
+              "type": "normal",
+              "weight_kg": 22.67964547178199,
+              "reps": 10,
+              "rpe": 6
+            }
+          ],
+          "superset_id": null,
+          "hold": true,
+          "hold_reason": "Tiny-gym session (DBs to 50 lb): the rack sets the load, not the log. Only appears on the optional travel days."
+        },
+        {
+          "name": "Bulgarian Split Squat",
+          "tier": "accessory",
+          "notes": "25 per hand, 8 per leg, back foot on the bench. Torso tall - a forward lean turns it into a hinge. Front knee tracks the toes. Your recent log is 50-ish, so this is deliberately easy.",
+          "sets": [
+            {
+              "type": "normal",
+              "weight_kg": 11.339822735890994,
+              "reps": 8,
+              "rpe": 7
+            },
+            {
+              "type": "normal",
+              "weight_kg": 11.339822735890994,
+              "reps": 8,
+              "rpe": 7
+            },
+            {
+              "type": "normal",
+              "weight_kg": 11.339822735890994,
+              "reps": 8,
+              "rpe": 7
+            }
+          ],
+          "superset_id": null,
+          "hold": true,
+          "hold_reason": "Tiny-gym session (DBs to 50 lb): the rack sets the load, not the log. Only appears on the optional travel days."
+        },
+        {
+          "name": "Single Leg Hip Thrust (Dumbbell)",
+          "tier": "accessory",
+          "notes": "Upper back on the bench, 25 on the working hip, 12 per leg, 1-second squeeze at the top. Ribs down: the glutes finish the rep, not a lumbar arch. First time logging it.",
+          "sets": [
+            {
+              "type": "normal",
+              "weight_kg": 11.339822735890994,
+              "reps": 12,
+              "rpe": 7
+            },
+            {
+              "type": "normal",
+              "weight_kg": 11.339822735890994,
+              "reps": 12,
+              "rpe": 7
+            },
+            {
+              "type": "normal",
+              "weight_kg": 11.339822735890994,
+              "reps": 12,
+              "rpe": 7
+            }
+          ],
+          "superset_id": null,
+          "hold": true,
+          "hold_reason": "Tiny-gym session (DBs to 50 lb): the rack sets the load, not the log. Only appears on the optional travel days."
+        },
+        {
+          "name": "Farmers Walk",
+          "tier": "accessory",
+          "hold": true,
+          "hold_reason": "Tiny-gym session: the rack (50s) sets the load.",
+          "notes": "50 per hand, 3 x ~30 m (down the room and back). Tall, shoulders packed, short fast steps. Grip and trunk under a load your back already handles. If the room is too short, stand and hold 40 s instead.",
+          "sets": [
+            {
+              "type": "normal",
+              "weight_kg": 22.67964547178199,
+              "distance_meters": 30
+            },
+            {
+              "type": "normal",
+              "weight_kg": 22.67964547178199,
+              "distance_meters": 30
+            },
+            {
+              "type": "normal",
+              "weight_kg": 22.67964547178199,
+              "distance_meters": 30
+            }
+          ]
+        },
+        {
+          "name": "Side Plank",
+          "tier": "core",
+          "notes": "30-45 s per side, on the yoga mat.",
+          "sets": [
+            {
+              "type": "duration",
+              "weight_kg": 0.0,
+              "duration_seconds": 40,
+              "rpe": 7
+            },
+            {
+              "type": "duration",
+              "weight_kg": 0.0,
+              "duration_seconds": 40,
+              "rpe": 7
+            },
+            {
+              "type": "duration",
+              "weight_kg": 0.0,
+              "duration_seconds": 40,
+              "rpe": 7
+            }
+          ]
+        },
+        {
+          "name": "Dead Bug",
+          "tier": "core",
+          "notes": "Anti-extension. Ribs down, low back flat. 10 per side.",
+          "sets": [
+            {
+              "type": "normal",
+              "weight_kg": 0,
+              "reps": 10
+            },
+            {
+              "type": "normal",
+              "weight_kg": 0,
+              "reps": 10
+            },
+            {
+              "type": "normal",
+              "weight_kg": 0,
+              "reps": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "week": 3,
+      "day": "F2",
+      "optional": true,
+      "exercises": [
+        {
+          "name": "Bench Press (Dumbbell)",
+          "tier": "accessory",
+          "notes": "OPTIONAL - tiny community gym, Dec 24-26 (DBs to 50, cables, bench, mat). Light/medium, for fun: finish every set with 2-3 reps in the tank, nothing to failure. Skip it and nothing is owed - the make-up job ignores this day. HARD LIMITS while the back and shoulder are under treatment: no curls (elbows), no overhead pressing, no loaded hinge (no RDLs, no DB deadlifts, no swings), no sit-ups or crunches. | 50s for 12, @7: Monday is the bench peak, 48 h out, so leave 3 in the tank. Elbows ~45 degrees, stop the descent at chest height - no deep DB stretch on the torn anterior shoulder.",
+          "sets": [
+            {
+              "type": "normal",
+              "weight_kg": 22.67964547178199,
+              "reps": 12,
+              "rpe": 7
+            },
+            {
+              "type": "normal",
+              "weight_kg": 22.67964547178199,
+              "reps": 12,
+              "rpe": 7
+            },
+            {
+              "type": "normal",
+              "weight_kg": 22.67964547178199,
+              "reps": 12,
+              "rpe": 7
+            }
+          ],
+          "superset_id": null,
+          "hold": true,
+          "hold_reason": "Tiny-gym session (DBs to 50 lb): the rack sets the load, not the log. Only appears on the optional travel days."
+        },
+        {
+          "name": "Dumbbell Row",
+          "tier": "accessory",
+          "notes": "Per arm, 12. Knee and hand on the bench, back flat and still - the bench carries the torso, your low back doesn't. If the bench inclines, do it chest-supported instead. Under your 75-85 log on purpose.",
+          "sets": [
+            {
+              "type": "normal",
+              "weight_kg": 22.67964547178199,
+              "reps": 12,
+              "rpe": 7
+            },
+            {
+              "type": "normal",
+              "weight_kg": 22.67964547178199,
+              "reps": 12,
+              "rpe": 7
+            },
+            {
+              "type": "normal",
+              "weight_kg": 22.67964547178199,
+              "reps": 12,
+              "rpe": 7
+            }
+          ],
+          "superset_id": null,
+          "hold": true,
+          "hold_reason": "Tiny-gym session (DBs to 50 lb): the rack sets the load, not the log. Only appears on the optional travel days."
+        },
+        {
+          "name": "Lateral Raise (Cable)",
+          "tier": "accessory",
+          "notes": "SUPERSET with Face Pull - same cable. Per arm, pulley at the bottom. B8's own load.",
+          "sets": [
+            {
+              "type": "normal",
+              "weight_kg": 6.8038936415345965,
+              "reps": 12,
+              "rpe": 7
+            },
+            {
+              "type": "normal",
+              "weight_kg": 6.8038936415345965,
+              "reps": 12,
+              "rpe": 7
+            },
+            {
+              "type": "normal",
+              "weight_kg": 6.8038936415345965,
+              "reps": 12,
+              "rpe": 7
+            }
+          ],
+          "superset_id": 0
+        },
+        {
+          "name": "Face Pull",
+          "tier": "accessory",
+          "notes": "SUPERSET with Lateral Raise. @7 cap as always (shoulder). If the stack's numbers don't match home, pick the weight that feels like 15 clean reps with 3 left.",
+          "sets": [
+            {
+              "type": "normal",
+              "weight_kg": 19.50449510573251,
+              "reps": 15,
+              "rpe": 7
+            },
+            {
+              "type": "normal",
+              "weight_kg": 19.50449510573251,
+              "reps": 15,
+              "rpe": 7
+            },
+            {
+              "type": "normal",
+              "weight_kg": 19.50449510573251,
+              "reps": 15,
+              "rpe": 7
+            }
+          ],
+          "superset_id": 0
+        },
+        {
+          "name": "Triceps Rope Pushdown",
+          "tier": "accessory",
+          "notes": "SUPERSET with Cable Fly - same cable. Stop at @7 today, not @8: Monday's bench lockout needs these triceps.",
+          "sets": [
+            {
+              "type": "normal",
+              "weight_kg": 24.947610018960187,
+              "reps": 12,
+              "rpe": 7
+            },
+            {
+              "type": "normal",
+              "weight_kg": 24.947610018960187,
+              "reps": 12,
+              "rpe": 7
+            },
+            {
+              "type": "normal",
+              "weight_kg": 24.947610018960187,
+              "reps": 12,
+              "rpe": 7
+            }
+          ],
+          "superset_id": 1
+        },
+        {
+          "name": "Cable Fly Crossovers",
+          "tier": "accessory",
+          "notes": "SUPERSET with the pushdown. Per side. Elbows never travel behind the torso (anterior capsule).",
+          "sets": [
+            {
+              "type": "normal",
+              "weight_kg": 9.071858188712795,
+              "reps": 12,
+              "rpe": 7
+            },
+            {
+              "type": "normal",
+              "weight_kg": 9.071858188712795,
+              "reps": 12,
+              "rpe": 7
+            },
+            {
+              "type": "normal",
+              "weight_kg": 9.071858188712795,
+              "reps": 12,
+              "rpe": 7
+            }
+          ],
+          "superset_id": 1
+        },
+        {
+          "name": "Push Up",
+          "tier": "accessory",
+          "hold": true,
+          "hold_reason": "Bodyweight finisher on the optional travel day.",
+          "notes": "One set, stop 2 reps short of failure. Hands just outside shoulder width, body in one line. Finisher, not a test - the bench peaks Monday.",
+          "sets": [
+            {
+              "type": "normal",
+              "weight_kg": 0,
+              "reps": 15
+            }
+          ]
+        },
+        {
+          "name": "Pallof Press",
+          "tier": "core",
+          "notes": "Anti-rotation, on the cable. Slow, no hip rotation.",
+          "sets": [
+            {
+              "type": "normal",
+              "weight_kg": 9.071858188712795,
+              "reps": 12
+            },
+            {
+              "type": "normal",
+              "weight_kg": 9.071858188712795,
+              "reps": 12
+            },
+            {
+              "type": "normal",
+              "weight_kg": 9.071858188712795,
+              "reps": 12
             }
           ]
         }
@@ -2715,26 +2937,26 @@
         {
           "name": "Paused Sumo Deadlift",
           "tier": "secondary",
-          "display_load": "295",
+          "display_load": "285",
           "hold": true,
           "hold_reason": "Stale anchor (last trained Apr 2026, pre-treatment) + fixed-load axial variant at @7 (axial-variant-weekly). Deliberately under the log; the sync must not rebase it.",
-          "notes": "W4 - AXIAL VARIANT (axial-variant-weekly; your pick for the heavy-squat block). 295x3 x3, FIXED, @7 cap, never a peak. Pause 2 s just ABOVE THE KNEE - the hitch position - then finish tall. Second on D2, after the pull-up. Stale anchor (115 sessions, but last trained Apr 2026 at 405-435 and before the back went under treatment): it opens well under that and the log re-establishes it (secondary-first-exposure). Straps optional. If Tuesday morning's back check (after Monday's squat) reads `sore`, skip it today. HOLDS in W4: the squat peaks the day before.",
+          "notes": "W4 - AXIAL VARIANT (axial-variant-weekly; your pick for the heavy-squat block). 285x3 x3, FIXED, @7 cap, never a peak. Pause 2 s just ABOVE THE KNEE - the hitch position - then finish tall. Second on D2, after the pull-up. Stale anchor (115 sessions, but last trained Apr 2026 at 405-435 and before the back went under treatment): it opens well under that and the log re-establishes it (secondary-first-exposure). Straps optional. If Tuesday morning's back check (after Monday's squat) reads `sore`, skip it today. HOLDS in W4 (285, not up): the squat peaks the day before, and W3 skipped it for the holiday, so this is a re-entry.",
           "sets": [
             {
               "type": "normal",
-              "weight_kg": 133.80990828351372,
+              "weight_kg": 129.27397918915733,
               "reps": 3,
               "rpe": 7
             },
             {
               "type": "normal",
-              "weight_kg": 133.80990828351372,
+              "weight_kg": 129.27397918915733,
               "reps": 3,
               "rpe": 7
             },
             {
               "type": "normal",
-              "weight_kg": 133.80990828351372,
+              "weight_kg": 129.27397918915733,
               "reps": 3,
               "rpe": 7
             }
@@ -2835,6 +3057,31 @@
           "superset_id": null
         },
         {
+          "name": "Single Arm Landmine Press (Barbell)",
+          "tier": "accessory",
+          "notes": "Per arm. Front delts on a diagonal path. @7 CAP - the shoulder's cap, not a preference (two low-grade partial tears + bursitis). You took it to 50 @8 in W4; that's over the cap. Plates on the sleeve, not counting the bar. FIRST CUT on D2. NEVER barbell OHP.",
+          "sets": [
+            {
+              "type": "normal",
+              "weight_kg": 20.41168092460379,
+              "reps": 10
+            },
+            {
+              "type": "normal",
+              "weight_kg": 20.41168092460379,
+              "reps": 10
+            },
+            {
+              "type": "normal",
+              "weight_kg": 20.41168092460379,
+              "reps": 10
+            }
+          ],
+          "superset_id": null,
+          "hold": true,
+          "hold_reason": "Shoulder slot under a hard @7 cap; the cap sets the load, not the log."
+        },
+        {
           "name": "Pallof Press",
           "tier": "core",
           "notes": "Anti-rotation. Slow, no hip rotation.",
@@ -2907,25 +3154,25 @@
         {
           "name": "3ct Pause Bench",
           "tier": "secondary",
-          "display_load": "235",
+          "display_load": "225",
           "hold": false,
-          "notes": "W4 - ROTATED IN (Spoto -> 3ct Pause Bench, secondary-rotation). 235x3 x3, @7.5 cap. Three-count pause ON the chest, dead still, then press. This is your own W3 note turned into a lift: you rush the pause, and the W4 285 needed a minute between reps out of fear. A long pause makes the bottom position familiar. Stale anchor (97 sessions, last Feb 2026, 225-245), so it opens under it.",
+          "notes": "W4 - ROTATED IN (Spoto -> 3ct Pause Bench, secondary-rotation). 225x3 x3, @7.5 cap. Three-count pause ON the chest, dead still, then press. This is your own W3 note turned into a lift: you rush the pause, and the W4 285 needed a minute between reps out of fear. A long pause makes the bottom position familiar. Stale anchor (97 sessions, last Feb 2026, 225-245), so it opens under it. W3 skipped it (holiday), so 225 is a +10 over two weeks, not one.",
           "sets": [
             {
               "type": "normal",
-              "weight_kg": 106.59433371737533,
+              "weight_kg": 102.05840462301894,
               "reps": 3,
               "rpe": 7.5
             },
             {
               "type": "normal",
-              "weight_kg": 106.59433371737533,
+              "weight_kg": 102.05840462301894,
               "reps": 3,
               "rpe": 7.5
             },
             {
               "type": "normal",
-              "weight_kg": 106.59433371737533,
+              "weight_kg": 102.05840462301894,
               "reps": 3,
               "rpe": 7.5
             }
@@ -3061,7 +3308,7 @@
           "display_load": "375",
           "hold": true,
           "hold_reason": "MODERATE sumo this block (alternating-axial-emphasis + sumo-skill-lift): fixed band 345-375, gated +10/week, under sumo-back-cap's 405 ceiling. Deliberately below the log (B7 reached 415). The sync must not rebase it.",
-          "notes": "W4 - MODERATE SUMO (alternating-axial-emphasis: B8 is the squat's block). 375x3, FIXED, @7 cap - no range, no lid, no 'feels light'. Backoffs 2x3 @ 345. Opens at ~85% of B7's 405 ceiling, climbs +10/week, each step gated on Saturday's back check: `fine` -> next step; `tight` or no check -> repeat this load. Why fixed, and why it's written this firmly: B7's sumo went 405 against a 395 lid in W3 and 415 against the 405 HARD ceiling in W4, with no back checks logged after W1. 405 stays the ceiling through B8 (sumo-back-cap); B9 re-opens it as a ladder FROM 405, not from 415. Sumo goes FIRST on D4. Tall lockout, no hitch. Any rounding or bar-speed loss -> rack it. HOLIDAY WEEK (draft default, confirm): Fri is Dec 25 / Jan 1, so D3 moves to WED and D4 to THU this week. D2 -> D3 becomes back-to-back: the Landmine Press is cut on D2 this week so the shoulder isn't pressed two days running.",
+          "notes": "W4 - MODERATE SUMO (alternating-axial-emphasis: B8 is the squat's block). 375x3, FIXED, @7 cap - no range, no lid, no 'feels light'. Backoffs 2x3 @ 345. Opens at ~85% of B7's 405 ceiling, climbs +10/week, each step gated on Saturday's back check: `fine` -> next step; `tight` or no check -> repeat this load. Why fixed, and why it's written this firmly: B7's sumo went 405 against a 395 lid in W3 and 415 against the 405 HARD ceiling in W4, with no back checks logged after W1. 405 stays the ceiling through B8 (sumo-back-cap); B9 re-opens it as a ladder FROM 405, not from 415. Sumo goes FIRST on D4. Tall lockout, no hitch. Any rounding or bar-speed loss -> rack it.",
           "sets": [
             {
               "type": "warmup",
