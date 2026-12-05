@@ -1165,3 +1165,24 @@ adductors 34, calves 39.
   180 days before the block) required, and the neglected groups are printed from the log.
 - B8 regenerated on the accessory and core slate (see `brain/next-block-draft.md`, rotation table).
 → rules: `accessory-rotation` (tightened: cosmetic swaps, try-a-new enforced), `core-rotation` (new)
+
+### 2026-12-05 · general · The review lands at noon on its own, and opens with a summary · 2026-Q4-B08 →
+**Feedback:** "Can we also add a scheduled task to generate the reviews as soon as the last training of
+week 4 is done, around Friday noon of week 4 … so I can take a look at it before looking at the draft at
+night?" And: "I also want to have a good summary of what the block review was, mainly around: what is
+something that I need to improve, what I did well, what I need to continue on. Maybe have bullet points,
+and maybe you can have some questions and anything you want to mention."
+**Verified:** the review and the draft were one evening job (`review-with-draft`, Fri/Sat 19:47), so the
+review only ever arrived alongside the draft it had already shaped. No review has had a summary: B7's
+verdict is a paragraph, and the useful parts are spread across four sections.
+**Actions taken:**
+- New scheduled task **"End-of-W4 block review"**, Fri + Sat 11:42 Toronto, prompt
+  `scripts/review/review_block.prompt.md`. `draft_next_block check --for review` is the guard (same
+  W4 calendar; done once `reviews/<id>.md` exists). The session syncs Hevy itself, writes the review,
+  opens a `(end-of-W4 review)` PR and dispatches the new `review-ready` Action **once** for the Telegram
+  (dispatch, not push, so no repeat copies).
+- The evening draft prompt merges that branch and designs from it, writing a review only as a fallback.
+- `scripts/review/review_notify.py` (new): `--check` validates the five-part summary; default sends it.
+- `reviewing-block` skill: the Summary is the review's first section. B7's review got one retroactively.
+→ rules: `review-before-the-draft` (new; amends `review-with-draft`), `review-summary` (new)
+

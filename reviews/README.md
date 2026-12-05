@@ -6,7 +6,9 @@ the Google Sheets are the planning surface only. A review is written at the end 
 block — or, if missing, before the next block is designed (the `designing-training-block`
 skill enforces this).
 
-Each review covers four things, plus coach's notes on power and health:
+Each review opens with a **Summary** in bullets (`review-summary`: 🔧 Improve · ✅ Did well ·
+➡️ Continue · ❓ Questions for you · 📌 Worth mentioning), then covers four things, plus coach's
+notes on power and health:
 1. **What's been done** — block summary, plan vs actual on the Big 5 (real numbers)
 2. **What to continue** — what's working, keep it
 3. **What to improve / change** — the honest part

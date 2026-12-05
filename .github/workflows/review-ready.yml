@@ -1,0 +1,52 @@
+name: Block review ready (Telegram)
+
+# The end-of-W4 block review is written by a scheduled Claude Code cloud session around Friday noon
+# Toronto (rule review-before-the-draft; see scripts/review/review_block.prompt.md). That session
+# has no Telegram token, so after it opens its PR it dispatches this workflow ONCE, on its branch,
+# with the PR link. This job sends the review's Summary to Telegram.
+#
+# Dispatch only, never on push: a push trigger would fire again on the evening draft's branch and
+# on the merge to master, and the athlete has already had seven copies of one message (2026-12-05).
+on:
+  workflow_dispatch:
+    inputs:
+      pr_url:
+        description: "The review PR's URL, linked in the message"
+        type: string
+        required: false
+      dry_run:
+        description: "Print the Telegram text instead of sending"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: review-ready
+  cancel-in-progress: false
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install
+        run: pip install -e .
+
+      - name: Telegram summary
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          PR_URL: ${{ inputs.pr_url }}
+        run: |
+          ARGS=""
+          [ -n "$PR_URL" ] && ARGS="--pr-url $PR_URL"
+          [ "${{ inputs.dry_run }}" = "true" ] && ARGS="$ARGS --dry-run"
+          python -m scripts.review.review_notify $ARGS

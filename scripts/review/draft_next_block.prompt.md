@@ -27,10 +27,23 @@ reviews the draft over the weekend, so it has to land tonight if it's due. Do th
    ```
    If any title ends with `(end-of-W4)`, **stop**: the draft exists and is awaiting his review.
 
-2. **Review the running block (W1–W4).** Invoke the `reviewing-block` skill in **provisional
-   mode** (see its "Provisional mode" section). Write `reviews/<current block id>.md` with the
-   PROVISIONAL REVIEW banner, update `reviews/README.md` and `data/maxes.md`. Plan comes from
-   `brain/current-block.json`, notes from the Hevy archive; there are no Sheet credentials here.
+2. **Review the running block (W1–W4).** Normally the **noon review** has already written it
+   (`review-before-the-draft`, `review_block.prompt.md`). Use it; don't rewrite it.
+   - If an open PR's title ends with `(end-of-W4 review)`, merge its branch into yours:
+     ```
+     gh api 'repos/dw2kim/ai-powerlifting-coach/pulls?state=open&per_page=100' \
+       --jq '.[] | select(.title | endswith("(end-of-W4 review)")) | .head.ref'
+     git fetch origin <that ref> && git merge --no-edit FETCH_HEAD
+     ```
+     Your draft PR then carries the review commit, and merging it merges both. GitHub marks
+     the review PR merged too.
+   - Else, if `reviews/<current block id>.md` is already on master, read it.
+   - **Only if neither exists** (D4 slipped past Saturday noon, or the noon run failed), write it
+     yourself: invoke the `reviewing-block` skill in **provisional mode** (see its "Provisional
+     mode" section). Write `reviews/<current block id>.md` with the PROVISIONAL REVIEW banner and
+     its `## Summary` (`review-summary`; `python3 -m scripts.review.review_notify --check` must
+     pass), and update `reviews/README.md` and `data/maxes.md`. Plan comes from
+     `brain/current-block.json`, notes from the Hevy archive; there are no Sheet credentials here.
 
 3. **Draft the next block, from that review.** Invoke the `designing-training-block` skill in
    **draft mode** (see its "Draft mode" section). The review's "what to improve" and "action
@@ -38,7 +51,7 @@ reviews the draft over the weekend, so it has to land tonight if it's due. Do th
    `brain/next-block-draft.md` + `brain/next-block-draft.json` with the PROVISIONAL banner. Do
    **not** touch `current-block.*`, do **not** archive, do **not** push to Hevy.
 
-4. **Deliver.** Commit the review, the index, `data/maxes.md` and the two draft files on your
+4. **Deliver.** Commit the two draft files (and the review, the index and `data/maxes.md` if you wrote them) on your
    session branch and push it, then open a
    **draft** pull request titled `Draft: <next block id> (end-of-W4)`. The push trips the
    `draft-next-block` GitHub Action, which renders the Sheet and sends the Telegram heads-up.
