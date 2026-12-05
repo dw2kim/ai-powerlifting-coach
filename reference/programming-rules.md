@@ -93,8 +93,8 @@
     restricts axial load, `clinical-override` puts the squat back on it. [FB 2026-10-18]
 - **axial-floor-range-ceiling** — Once an axial lift is out of a medical course (injection or
   medication window) but still on `axial-return-ladder`, write each gated rung as a **floor → range →
-  ceiling**, not a single number. The **floor** is the rung: gated by the ladder, the load the app shows,
-  and the backoffs key off it. The **range** above it is earned on the day, only when the last morning
+  ceiling**, not a single number. The **floor** is the rung: gated by the ladder, the bad-day load in the
+  notes, and the backoffs key off it. *(Since 2026-12-05 the app shows the **ceiling**, see `top-set-at-the-lid`.)* The **range** above it is earned on the day, only when the last morning
   check was *fine*, a clean unmedicated check is on file, last week's top was ≤@7.5 and the warm-ups move
   fast. Climb in 10s and stop at the week's RPE or the ceiling. The **ceiling** is hard: above it is creep
   and forfeits the next rung. Going above the floor inside the range is not creep. **Next week's floor
@@ -422,8 +422,9 @@
     one loaded set: **pull-up +45×3**; **dip +35×5 up to a +70 top, +45×5 above** (he sometimes
     takes +50 — his call on the day). A pull-up top of **+90 or more adds +70×1**.
   - **Generated, not hand-written:** `python -m scripts.hevy.warmups --apply` rewrites warm-ups
-    on every `primary`; re-run it whenever a primary's load changes. Secondaries/accessories
-    keep whatever the plan wrote.
+    on every `primary` **and `secondary`** (barbell variants: Paused Sumo, 3ct Pause Bench, Spoto …;
+    every B7 Spoto went out with none). Re-run it whenever a primary's or secondary's load changes.
+    Accessories keep whatever the plan wrote. [secondaries FB 2026-12-05]
   - Warm-ups are **not counted** in the `[sets×reps]` note prefix — that describes the work.
   [FB 2026-10-01 ×2]
 - **push-is-idempotent-with-update** — A block that's already live gets **corrected in place**:
@@ -431,6 +432,21 @@
   everything before the start point alone. **Hevy has no DELETE for routines**, so a plain re-push
   is additive and strands duplicates the athlete has to clear by hand. **Never ask him to delete
   routines to make room for a correction** — fix the push instead. [FB 2026-08-11]
+- **top-set-at-the-lid** — **Where a lift is written as a range (floor → lid), the top set in Hevy is the
+  lid**, not the floor. The floor goes in the notes as the bad-day load (`• Bad day: floor 405x3`). The week's
+  RPE still stops the climb: if the lid would cost more than the cap, he takes the heaviest set under it.
+  Backoffs stay keyed off the floor. `display_load` keeps "floor -> lid", and `load_checks` refuses a push whose
+  ranged top set isn't the lid. Fixed (non-ranged) lifts are unchanged. **Why:** he trains off the app number,
+  so a floor in the app became the target. *"Let's put the ceiling value as a default. If I don't feel like
+  the condition is good, then I can always look at the notes and … lower the load."* [FB 2026-12-05]
+- **plate-loadable** — **Every primary and secondary load has to go on a bar or a belt.** Barbell: a 45 lb bar
+  plus pairs of 45/25/10/5/2.5 → **5 lb steps**. Belt (pull-up/dip): single plates → **2.5 lb steps**
+  (bodyweight warm-up, written as 1 lb, is exempt). No 137.5s. `scripts/hevy/load_checks.py` checks this, and
+  `push_block --apply` refuses on a miss. [FB 2026-12-05]
+- **notes-as-bullets** — **Primary and secondary notes are short bullet lines** (`• …`, one idea each),
+  not paragraphs. Lead with the load the app shows, then the bad-day floor, the stops, cues and that week's
+  context. Leave out what the app already shows (exercise order). `push_block` puts the `[sets×reps]` scheme
+  on its own line above them. Accessory notes can stay one line. [FB 2026-12-05]
 - **hevy-folder-per-week** — **From B8 on, every block is pushed as one Hevy folder per week**,
   titled `<block-id>-W<n>` (`2026-Q4-B08-W1` … `-W5`), each holding that week's routines. Routine
   titles stay `W<n>-D<n> <focus>`. Per-week is the push default — a new block JSON leaves

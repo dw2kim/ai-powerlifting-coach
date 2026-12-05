@@ -95,9 +95,13 @@ description: Design a new training block — pull context from prior block + mem
      field.
    - **Warm-ups on the Big-5 come from the generator, not by hand** (rule
      `primary-warmup-ramp`). Write the working sets, then run
-     `python -m scripts.hevy.warmups --apply`: every `primary` gets a ramp scaled to that day's
-     top set — barbell ramps close to within ~10% of the work, pull-ups and dips get a loaded
-     bridge after the BW set. Don't paste one ramp into every week.
+     `python -m scripts.hevy.warmups --apply`: every `primary` and `secondary` gets a ramp scaled
+     to that day's top set — barbell ramps close to within ~10% of the work, pull-ups and dips get
+     a loaded bridge after the BW set. Don't paste one ramp into every week.
+   - **Ranged lifts put the lid in the app** (`top-set-at-the-lid`): top set = the lid, the floor
+     goes in the notes as the bad-day load. **Loads go on a bar** (`plate-loadable`: 5 lb barbell,
+     2.5 lb belt). **Primary/secondary notes are bullets** (`notes-as-bullets`). Check with
+     `python -m scripts.hevy.load_checks --spec <json>`; `push_block --apply` refuses on a miss.
    - **Mark `hold` on anything deliberately prescribed below the log** (rule `sheet-load-sync`) —
      medical caps, technique work, first-exposure pattern work. Sweep the finished JSON against
      `reconcile_loads` output and confirm every under-prescribed lift is pinned; an unheld one

@@ -1109,3 +1109,35 @@ at two is too blunt now. Step down instead, stop at three. Symptom hard stops st
   notes rewritten. No tests added, at the athlete's call.
 → rules: `sore-step-down` (new)
 
+
+### 2026-12-05 · load + general · App shows the lid, loads go on a bar, notes in bullets, secondaries warm up · 2026-Q4-B08 →
+**Feedback (three items):**
+1. *Loads.* "I know we are setting the floor value … Make sure the value is something that I can put the weight
+   on, like there's only 45 lbs., 25 lbs., 10 lbs., 5 lbs., 2.5 lbs. … don't put … 137.5." First ask: a value
+   between floor and lid, on the higher side, "so I can aim for the north. Otherwise … I need to target the
+   floor." Then, his final call: "instead of putting the floor value, let's put the ceiling value as a default.
+   If I don't feel like the condition is … good, then I can always look at the notes and adjust it to lower the
+   load. Let's do that, actually."
+2. *Notes.* "Sometimes it's not quite easy to read … summarize it with bullet points … especially with the
+   primary lift … quite multi-line notes."
+3. *Warm-ups.* "Even for the secondary lift, such as the bench variant, let's put the warm-up sets as well."
+**Verified:**
+- Under `axial-floor-range-ceiling` the app's top set was the **floor** on every ranged lift (B8: squat W1/W2/W4,
+  D1 bench W1–W4, W2 dip), and he trains off the app number. So the floor became the target.
+- Plate-loadability: B7 and the B8 draft already pass, so nothing was un-loadable yet. Nothing enforced it,
+  though: `push_block` snapped to 0.5 lb, which lets a 137.5 squat through.
+- Warm-ups: `warmups.py` only touched `primary`. Every B7 Spoto (5/5) and every B8 Paused Sumo and 3ct Pause
+  Bench shipped with zero warm-up sets.
+**Coach's position:** the lid as the app number is fine, and arguably better, because his four-block pattern is
+running *past* the number in the app. Putting the lid there makes the app number the hard line. Two things stay:
+the week's RPE still stops the climb under the lid, and backoffs stay keyed off the floor.
+**Actions taken:**
+- `scripts/hevy/load_checks.py` (new): barbell loads in 5 lb steps from a 45 bar, belt loads in 2.5 lb steps
+  (BW warm-up exempt), primaries and secondaries. A ranged top set must equal the lid in `display_load`.
+  `push_block` prints the problems and **refuses `--apply`** on any.
+- `push_block._notes_with_scheme`: multi-line notes get the `[sets×reps]` scheme on its own line.
+- `warmups.py`: secondaries (barbell variants) get the same ramp as primaries.
+- B8 draft: ranged top sets moved to the lid, every primary/secondary note rewritten as bullets (floor on a
+  "Bad day" line), warm-ups regenerated (Paused Sumo, 3ct Pause Bench, ramps under the new lids). Tests: 179 pass.
+→ rules: `top-set-at-the-lid` (new; amends `axial-floor-range-ceiling`), `plate-loadable` (new),
+`notes-as-bullets` (new), `primary-warmup-ramp` (extended to secondaries)

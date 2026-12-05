@@ -159,6 +159,16 @@ pairs). 🔄 = rotation. ➕ = expansion.
 | **W5** DELOAD | 335×3 @6 | 225×4 @6 | 185×6 ×3 @6 | 295×3 @6 | BW+45×5 | BW+65×5 @6 |
 
 🔒 = gated on the log: last week's sumo top set **≤@7** and no `tight`/`sore` reported → next step; otherwise repeat. ⛰️ = peak week.
+
+**What the app shows (FB 2026-12-05):**
+- **Ranged lifts:** the top set in Hevy is the **lid** (`top-set-at-the-lid`), and the floor is in the notes as the
+  bad-day number. That covers the squat in W1, W2 and W4, the D1 bench in W1–W4, and the W2 dip. The week's RPE
+  still stops you: if the lid would cost more than @X, take the heaviest triple under it. The W3 squat has no
+  range, so its post-shot 430 is the app number.
+- **Plate-loadable:** every load is 5 lb steps on the bar and 2.5 on the belt (`plate-loadable`). `push_block`
+  refuses anything else.
+- **Notes:** primary and secondary notes are short bullets (`notes-as-bullets`).
+- **Warm-ups:** the Paused Sumo and 3ct Pause Bench now get the same ramp as the primaries.
 W1 is a working week (`light: false`), so primaries keep the 1:15 timer.
 
 **Backoffs** (`primary-backoff-volume`, keyed off the **floor**, never off what the range reached):

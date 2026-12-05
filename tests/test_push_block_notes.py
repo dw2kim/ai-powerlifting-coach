@@ -28,6 +28,11 @@ class SchemePrefixTests(unittest.TestCase):
         sets = [{"type": "normal", "duration_seconds": 30}] * 3
         self.assertEqual(_notes_with_scheme(sets, ""), "[3×30s]")
 
+    def test_bullet_notes_put_the_scheme_on_its_own_line(self):
+        sets = [_s(3, 8)] + [_s(4, 7)] * 4
+        notes = "• Lid 425\n• Floor 405"
+        self.assertEqual(_notes_with_scheme(sets, notes), "[1×3 @8 + 4×4 @7]\n• Lid 425\n• Floor 405")
+
     def test_only_warmups_leaves_note_untouched(self):
         self.assertEqual(_notes_with_scheme([_s(8, type_="warmup")], "n"), "n")
 

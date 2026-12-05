@@ -67,8 +67,9 @@ cut.
   (`hevy-rest-timers`). Don't leave
   it to the name classifier and don't re-inflate the numbers; they're his.
 - Keep week/day numbering intact so `--update` matches routines by title.
-- **Changed a primary's load? Re-run `python -m scripts.hevy.warmups --apply`** so its
-  warm-up ramp follows the new top set (`primary-warmup-ramp`). It only touches warm-ups.
+- **Changed a primary's or secondary's load? Re-run `python -m scripts.hevy.warmups --apply`** so its
+  warm-up ramp follows the new top set (`primary-warmup-ramp`). It only touches warm-ups. Then
+  `python -m scripts.hevy.load_checks` (`plate-loadable`, `top-set-at-the-lid`): the push refuses a miss.
 
 ### 4. Sweep for holds — the step that gets skipped
 
