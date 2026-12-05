@@ -1141,3 +1141,27 @@ the week's RPE still stops the climb under the lid, and backoffs stay keyed off 
   "Bad day" line), warm-ups regenerated (Paused Sumo, 3ct Pause Bench, ramps under the new lids). Tests: 179 pass.
 → rules: `top-set-at-the-lid` (new; amends `axial-floor-range-ceiling`), `plate-loadable` (new),
 `notes-as-bullets` (new), `primary-warmup-ramp` (extended to secondaries)
+
+### 2026-12-05 · block + exercise · Real rotations, core rotates half, "try a new" every block · 2026-Q4-B08 →
+**Feedback:** after the coach's own B8 audit (accessories mostly carried over, two of the four
+"rotations" a handle change, core identical B5 → B8): "I don't have Ab Wheel. But going forward, let's
+rotate half of the core exercises. We have a 4-day training, so I want the two of them rotated for core
+exercises. Also, for the accessories … let's make sure we are rotating at least four of them. I mentioned
+it to you: I want to target the muscles that I can't target in the previous blocks. Going forward, always
+something like 'try a new' and maybe target the muscle that I haven't touched on for a while. I trusted
+you, but you didn't capture it. Can you make sure that's captured?"
+**Verified:** he did say it, and it *was* written down: `accessory-rotation` has required "1–2 genuinely
+new accessory/secondary movements that expand an under-trained muscle group" since 2026-06-18. It was
+never checked. `rotation_check` only counted name changes per muscle, so B8 passed with Rope Pushdown for
+Pushdown and a cable reverse fly for the pec deck, and its "expansion" was a re-entry (Hip Abduction) the
+draft itself admitted wasn't new. Core: Side Plank 3×40s, Pallof 20 lb, Dead Bug 3×10, Bird Dog 3×10 in
+B5, B6, B7 and B8, never rotated, never progressed. Meanwhile the log has Side Plank at 70–76 s.
+Neglected muscles, last 180 days (Hevy log, working sets): forearms 0, neck 0, **traps 3**, abductors 5,
+adductors 34, calves 39.
+**Root cause:** a rule with no check. The coach treated "rotation check ✅" as done.
+**Actions taken:**
+- `rotation_check`: cosmetic swaps (same movement after implement/handle words are stripped) are reported
+  and not counted; ≥2 core rotations required; ≥1 new movement for a neglected muscle (<20 sets in the
+  180 days before the block) required, and the neglected groups are printed from the log.
+- B8 regenerated on the accessory and core slate (see `brain/next-block-draft.md`, rotation table).
+→ rules: `accessory-rotation` (tightened: cosmetic swaps, try-a-new enforced), `core-rotation` (new)

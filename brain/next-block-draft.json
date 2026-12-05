@@ -181,32 +181,34 @@
           ]
         },
         {
-          "name": "Triceps Rope Pushdown",
+          "name": "Triceps Kickback (Cable)",
           "tier": "accessory",
-          "notes": "ROTATED (bar pushdown -> rope). SUPERSET with Cable Fly Crossovers - same cable station, alternate sets. Lockout (bench weak point) -> triceps. Rope from your log: 72 sessions, 57.5 median, last 60x8 in Sep. Stop at @8. Alt: Triceps Extension (Cable) bar, 55.",
+          "superset_id": 0,
+          "notes": "ROTATED IN (pushdown -> kickback). Single arm, upper arm pinned at your side and slightly behind the torso, extend to lockout, squeeze. Triceps loaded SHORT - every pushdown since B5 loaded them the same way. Lockout (bench weak point) -> triceps. SUPERSET with Cable Fly - same cable station. FIRST EXPOSURE (never logged): 15/arm is deliberately light, the log sets it. Elbow EXTENSION - not the flexion that hurts. @8 stop.",
           "sets": [
             {
               "type": "normal",
-              "weight_kg": 24.947610018960187,
+              "weight_kg": 6.8038936415345965,
               "reps": 12
             },
             {
               "type": "normal",
-              "weight_kg": 24.947610018960187,
+              "weight_kg": 6.8038936415345965,
               "reps": 12
             },
             {
               "type": "normal",
-              "weight_kg": 24.947610018960187,
+              "weight_kg": 6.8038936415345965,
               "reps": 12
             }
           ],
-          "superset_id": 0
+          "hold": true,
+          "hold_reason": "First exposure (0 sessions) - conservative start, let the log establish it."
         },
         {
           "name": "Cable Fly Crossovers",
           "tier": "accessory",
-          "notes": "SUPERSET with Triceps Rope Pushdown - same cable station. Per side. From your log (20-23, and you called 18 'too light'). STOP before the elbows travel behind the torso - the stretched end loads the anterior capsule where the subscapularis tear sits. Stop at @8.",
+          "notes": "SUPERSET with Triceps Kickback (Cable) - same cable station. Per side. From your log (20-23, and you called 18 'too light'). STOP before the elbows travel behind the torso - the stretched end loads the anterior capsule where the subscapularis tear sits. Stop at @8.",
           "sets": [
             {
               "type": "normal",
@@ -254,24 +256,24 @@
         {
           "name": "Side Plank",
           "tier": "core",
-          "notes": "Anti-lateral-flexion. 30-45 s per side. Fallback: Pallof Press - NOT a decline crunch (W5-D1 sub) - loaded lumbar flexion stays out while the back is under treatment.",
+          "notes": "Anti-lateral-flexion. HELD, PROGRESSED: written 40 s since B5, and you've logged 67-80 s per side - so 60 s. Fallback: Pallof Press - NOT a decline crunch (loaded lumbar flexion).",
           "sets": [
             {
               "type": "duration",
               "weight_kg": 0.0,
-              "duration_seconds": 40,
+              "duration_seconds": 60,
               "rpe": 7
             },
             {
               "type": "duration",
               "weight_kg": 0.0,
-              "duration_seconds": 40,
+              "duration_seconds": 60,
               "rpe": 7
             },
             {
               "type": "duration",
               "weight_kg": 0.0,
-              "duration_seconds": 40,
+              "duration_seconds": 60,
               "rpe": 7
             }
           ]
@@ -486,7 +488,7 @@
         {
           "name": "Pallof Press",
           "tier": "core",
-          "notes": "Anti-rotation. Slow, no hip rotation.",
+          "notes": "Anti-rotation. Slow, no hip rotation. HELD, PROGRESSED: 20 lb since B5 at @7-8; 25 from W3.",
           "sets": [
             {
               "type": "normal",
@@ -640,7 +642,7 @@
         {
           "name": "Face Pull",
           "tier": "accessory",
-          "notes": "SUPERSET with Rear Delt Reverse Fly (Cable) - same cable station. External rotation + scapular control. @7 CAP: you ran 48 to @9.5 in B7 under this same cap, so the load comes back to 43. Alt: Band pull-apart x20.",
+          "notes": "External rotation + scapular control. @7 CAP: you ran 48 to @9.5 in B7 under this same cap, so the load comes back to 43. Alt: Band pull-apart x20.",
           "sets": [
             {
               "type": "normal",
@@ -658,54 +660,78 @@
               "reps": 15
             }
           ],
-          "superset_id": 0,
           "hold": true,
           "hold_reason": "Shoulder slot under a hard @7 cap - ran to @9.5 at 48 in B7. The cap sets the load."
         },
         {
-          "name": "Rear Delt Reverse Fly (Cable)",
+          "name": "Chest Supported Y Raise (Dumbbell)",
           "tier": "accessory",
-          "notes": "ROTATED (pec-deck machine -> cables). SUPERSET with Face Pull. Per side, arms straight, pull out wide at shoulder height. FIRST EXPOSURE on cables: converted with your own machine->cable fly ratio (machine chest fly 100 vs cable crossover 20/side), then rounded down. @7 CAP - the intact posterior cuff shares load off two torn anterior tendons. Alt: Rear Delt Reverse Fly (Machine) 100.",
+          "superset_id": 0,
+          "notes": "ROTATED IN (pec deck -> Y raise). Chest down on a 30-45 deg incline bench, thumbs up, raise to a Y at ear height, 1 s hold. LOWER TRAPS + rear delts: scapular control for the bench arch. @7 CAP (shoulder). Any pinch -> lower the arms to a T for the rest of the sets. You logged 15x21 in July. SUPERSET with the chest-supported shrug - same bench.",
           "sets": [
             {
               "type": "normal",
-              "weight_kg": 5.896707822663316,
-              "reps": 15
+              "weight_kg": 6.8038936415345965,
+              "reps": 12
             },
             {
               "type": "normal",
-              "weight_kg": 5.896707822663316,
-              "reps": 15
+              "weight_kg": 6.8038936415345965,
+              "reps": 12
             },
             {
               "type": "normal",
-              "weight_kg": 5.896707822663316,
-              "reps": 15
+              "weight_kg": 6.8038936415345965,
+              "reps": 12
             }
           ],
-          "superset_id": 0,
           "hold": true,
-          "hold_reason": "First exposure on cables (0 sessions) - converted conservatively; let the log establish it. Shoulder @7 cap."
+          "hold_reason": "Shoulder slot under a hard @7 cap; re-entry (last Jul 2026)."
         },
         {
-          "name": "Dead Bug",
-          "tier": "core",
-          "notes": "Anti-extension. Ribs down, low back flat to the floor.",
+          "name": "Shrug (Dumbbell)",
+          "tier": "accessory",
+          "superset_id": 0,
+          "notes": "TRY A NEW - TRAPS: 3 working sets in the last 6 months, the least-trained muscle you can safely train. CHEST-SUPPORTED: face down on the same incline bench, DBs hanging, shrug up and back, 1 s squeeze. No standing axial load - that's why the standing shrug stayed out. Per hand. You did 95x10 standing on 11-24; chest-supported is much weaker, so 55. @7.",
           "sets": [
             {
               "type": "normal",
-              "weight_kg": 0,
-              "reps": 10
+              "weight_kg": 24.947610018960187,
+              "reps": 12
             },
             {
               "type": "normal",
-              "weight_kg": 0,
-              "reps": 10
+              "weight_kg": 24.947610018960187,
+              "reps": 12
             },
             {
               "type": "normal",
-              "weight_kg": 0,
-              "reps": 10
+              "weight_kg": 24.947610018960187,
+              "reps": 12
+            }
+          ],
+          "hold": true,
+          "hold_reason": "First exposure chest-supported - logged under the standing shrug template, so the sync would rebase it to 95."
+        },
+        {
+          "name": "Plank",
+          "tier": "core",
+          "notes": "ROTATED IN (dead bug -> RKC plank). Anti-extension. MAX TENSION: elbows under shoulders, squeeze glutes and quads, pull elbows toward toes, ribs down. If you could hold it 60 s it isn't an RKC plank - you logged 60 s regular planks in July.",
+          "sets": [
+            {
+              "type": "duration",
+              "weight_kg": 0.0,
+              "duration_seconds": 20
+            },
+            {
+              "type": "duration",
+              "weight_kg": 0.0,
+              "duration_seconds": 20
+            },
+            {
+              "type": "duration",
+              "weight_kg": 0.0,
+              "duration_seconds": 20
             }
           ]
         }
@@ -876,24 +902,24 @@
           "superset_id": null
         },
         {
-          "name": "Bird Dog",
+          "name": "Reverse Plank",
           "tier": "core",
-          "notes": "Spine-neutral endurance. Slow, no lumbar rotation. Per side.",
+          "notes": "ROTATED IN, NEW (bird dog -> reverse plank). Spine-neutral endurance: hands under shoulders, heels down, hips up to a straight line, ribs down - no arching. Never logged. Bird dog stays in your pre-squat back prep.",
           "sets": [
             {
-              "type": "normal",
-              "weight_kg": 0,
-              "reps": 10
+              "type": "duration",
+              "weight_kg": 0.0,
+              "duration_seconds": 30
             },
             {
-              "type": "normal",
-              "weight_kg": 0,
-              "reps": 10
+              "type": "duration",
+              "weight_kg": 0.0,
+              "duration_seconds": 30
             },
             {
-              "type": "normal",
-              "weight_kg": 0,
-              "reps": 10
+              "type": "duration",
+              "weight_kg": 0.0,
+              "duration_seconds": 30
             }
           ]
         }
@@ -1015,32 +1041,34 @@
           ]
         },
         {
-          "name": "Triceps Rope Pushdown",
+          "name": "Triceps Kickback (Cable)",
           "tier": "accessory",
-          "notes": "ROTATED (bar pushdown -> rope). SUPERSET with Cable Fly Crossovers - same cable station, alternate sets. Lockout (bench weak point) -> triceps. Rope from your log: 72 sessions, 57.5 median, last 60x8 in Sep. Stop at @8. Alt: Triceps Extension (Cable) bar, 55.",
+          "superset_id": 0,
+          "notes": "ROTATED IN (pushdown -> kickback). Single arm, upper arm pinned at your side and slightly behind the torso, extend to lockout, squeeze. Triceps loaded SHORT - every pushdown since B5 loaded them the same way. Lockout (bench weak point) -> triceps. SUPERSET with Cable Fly - same cable station. FIRST EXPOSURE (never logged): 15/arm is deliberately light, the log sets it. Elbow EXTENSION - not the flexion that hurts. @8 stop.",
           "sets": [
             {
               "type": "normal",
-              "weight_kg": 24.947610018960187,
+              "weight_kg": 6.8038936415345965,
               "reps": 12
             },
             {
               "type": "normal",
-              "weight_kg": 24.947610018960187,
+              "weight_kg": 6.8038936415345965,
               "reps": 12
             },
             {
               "type": "normal",
-              "weight_kg": 24.947610018960187,
+              "weight_kg": 6.8038936415345965,
               "reps": 12
             }
           ],
-          "superset_id": 0
+          "hold": true,
+          "hold_reason": "First exposure (0 sessions) - conservative start, let the log establish it."
         },
         {
           "name": "Cable Fly Crossovers",
           "tier": "accessory",
-          "notes": "SUPERSET with Triceps Rope Pushdown - same cable station. Per side. From your log (20-23, and you called 18 'too light'). STOP before the elbows travel behind the torso - the stretched end loads the anterior capsule where the subscapularis tear sits. Stop at @8.",
+          "notes": "SUPERSET with Triceps Kickback (Cable) - same cable station. Per side. From your log (20-23, and you called 18 'too light'). STOP before the elbows travel behind the torso - the stretched end loads the anterior capsule where the subscapularis tear sits. Stop at @8.",
           "sets": [
             {
               "type": "normal",
@@ -1088,24 +1116,24 @@
         {
           "name": "Side Plank",
           "tier": "core",
-          "notes": "Anti-lateral-flexion. 30-45 s per side. Fallback: Pallof Press - NOT a decline crunch (W5-D1 sub) - loaded lumbar flexion stays out while the back is under treatment.",
+          "notes": "Anti-lateral-flexion. HELD, PROGRESSED: written 40 s since B5, and you've logged 67-80 s per side - so 60 s. Fallback: Pallof Press - NOT a decline crunch (loaded lumbar flexion).",
           "sets": [
             {
               "type": "duration",
               "weight_kg": 0.0,
-              "duration_seconds": 40,
+              "duration_seconds": 60,
               "rpe": 7
             },
             {
               "type": "duration",
               "weight_kg": 0.0,
-              "duration_seconds": 40,
+              "duration_seconds": 60,
               "rpe": 7
             },
             {
               "type": "duration",
               "weight_kg": 0.0,
-              "duration_seconds": 40,
+              "duration_seconds": 60,
               "rpe": 7
             }
           ]
@@ -1320,7 +1348,7 @@
         {
           "name": "Pallof Press",
           "tier": "core",
-          "notes": "Anti-rotation. Slow, no hip rotation.",
+          "notes": "Anti-rotation. Slow, no hip rotation. HELD, PROGRESSED: 20 lb since B5 at @7-8; 25 from W3.",
           "sets": [
             {
               "type": "normal",
@@ -1473,7 +1501,7 @@
         {
           "name": "Face Pull",
           "tier": "accessory",
-          "notes": "SUPERSET with Rear Delt Reverse Fly (Cable) - same cable station. External rotation + scapular control. @7 CAP: you ran 48 to @9.5 in B7 under this same cap, so the load comes back to 43. Alt: Band pull-apart x20.",
+          "notes": "External rotation + scapular control. @7 CAP: you ran 48 to @9.5 in B7 under this same cap, so the load comes back to 43. Alt: Band pull-apart x20.",
           "sets": [
             {
               "type": "normal",
@@ -1491,54 +1519,78 @@
               "reps": 15
             }
           ],
-          "superset_id": 0,
           "hold": true,
           "hold_reason": "Shoulder slot under a hard @7 cap - ran to @9.5 at 48 in B7. The cap sets the load."
         },
         {
-          "name": "Rear Delt Reverse Fly (Cable)",
+          "name": "Chest Supported Y Raise (Dumbbell)",
           "tier": "accessory",
-          "notes": "ROTATED (pec-deck machine -> cables). SUPERSET with Face Pull. Per side, arms straight, pull out wide at shoulder height. FIRST EXPOSURE on cables: converted with your own machine->cable fly ratio (machine chest fly 100 vs cable crossover 20/side), then rounded down. @7 CAP - the intact posterior cuff shares load off two torn anterior tendons. Alt: Rear Delt Reverse Fly (Machine) 100.",
+          "superset_id": 0,
+          "notes": "ROTATED IN (pec deck -> Y raise). Chest down on a 30-45 deg incline bench, thumbs up, raise to a Y at ear height, 1 s hold. LOWER TRAPS + rear delts: scapular control for the bench arch. @7 CAP (shoulder). Any pinch -> lower the arms to a T for the rest of the sets. You logged 15x21 in July. SUPERSET with the chest-supported shrug - same bench.",
           "sets": [
             {
               "type": "normal",
-              "weight_kg": 5.896707822663316,
-              "reps": 15
+              "weight_kg": 6.8038936415345965,
+              "reps": 12
             },
             {
               "type": "normal",
-              "weight_kg": 5.896707822663316,
-              "reps": 15
+              "weight_kg": 6.8038936415345965,
+              "reps": 12
             },
             {
               "type": "normal",
-              "weight_kg": 5.896707822663316,
-              "reps": 15
+              "weight_kg": 6.8038936415345965,
+              "reps": 12
             }
           ],
-          "superset_id": 0,
           "hold": true,
-          "hold_reason": "First exposure on cables (0 sessions) - converted conservatively; let the log establish it. Shoulder @7 cap."
+          "hold_reason": "Shoulder slot under a hard @7 cap; re-entry (last Jul 2026)."
         },
         {
-          "name": "Dead Bug",
-          "tier": "core",
-          "notes": "Anti-extension. Ribs down, low back flat to the floor.",
+          "name": "Shrug (Dumbbell)",
+          "tier": "accessory",
+          "superset_id": 0,
+          "notes": "TRY A NEW - TRAPS: 3 working sets in the last 6 months, the least-trained muscle you can safely train. CHEST-SUPPORTED: face down on the same incline bench, DBs hanging, shrug up and back, 1 s squeeze. No standing axial load - that's why the standing shrug stayed out. Per hand. You did 95x10 standing on 11-24; chest-supported is much weaker, so 55. @7.",
           "sets": [
             {
               "type": "normal",
-              "weight_kg": 0,
-              "reps": 10
+              "weight_kg": 24.947610018960187,
+              "reps": 12
             },
             {
               "type": "normal",
-              "weight_kg": 0,
-              "reps": 10
+              "weight_kg": 24.947610018960187,
+              "reps": 12
             },
             {
               "type": "normal",
-              "weight_kg": 0,
-              "reps": 10
+              "weight_kg": 24.947610018960187,
+              "reps": 12
+            }
+          ],
+          "hold": true,
+          "hold_reason": "First exposure chest-supported - logged under the standing shrug template, so the sync would rebase it to 95."
+        },
+        {
+          "name": "Plank",
+          "tier": "core",
+          "notes": "ROTATED IN (dead bug -> RKC plank). Anti-extension. MAX TENSION: elbows under shoulders, squeeze glutes and quads, pull elbows toward toes, ribs down. If you could hold it 60 s it isn't an RKC plank - you logged 60 s regular planks in July.",
+          "sets": [
+            {
+              "type": "duration",
+              "weight_kg": 0.0,
+              "duration_seconds": 20
+            },
+            {
+              "type": "duration",
+              "weight_kg": 0.0,
+              "duration_seconds": 20
+            },
+            {
+              "type": "duration",
+              "weight_kg": 0.0,
+              "duration_seconds": 20
             }
           ]
         }
@@ -1709,24 +1761,24 @@
           "superset_id": null
         },
         {
-          "name": "Bird Dog",
+          "name": "Reverse Plank",
           "tier": "core",
-          "notes": "Spine-neutral endurance. Slow, no lumbar rotation. Per side.",
+          "notes": "ROTATED IN, NEW (bird dog -> reverse plank). Spine-neutral endurance: hands under shoulders, heels down, hips up to a straight line, ribs down - no arching. Never logged. Bird dog stays in your pre-squat back prep.",
           "sets": [
             {
-              "type": "normal",
-              "weight_kg": 0,
-              "reps": 10
+              "type": "duration",
+              "weight_kg": 0.0,
+              "duration_seconds": 30
             },
             {
-              "type": "normal",
-              "weight_kg": 0,
-              "reps": 10
+              "type": "duration",
+              "weight_kg": 0.0,
+              "duration_seconds": 30
             },
             {
-              "type": "normal",
-              "weight_kg": 0,
-              "reps": 10
+              "type": "duration",
+              "weight_kg": 0.0,
+              "duration_seconds": 30
             }
           ]
         }
@@ -1848,32 +1900,34 @@
           ]
         },
         {
-          "name": "Triceps Rope Pushdown",
+          "name": "Triceps Kickback (Cable)",
           "tier": "accessory",
-          "notes": "ROTATED (bar pushdown -> rope). SUPERSET with Cable Fly Crossovers - same cable station, alternate sets. Lockout (bench weak point) -> triceps. Rope from your log: 72 sessions, 57.5 median, last 60x8 in Sep. Stop at @8. Alt: Triceps Extension (Cable) bar, 55.",
+          "superset_id": 0,
+          "notes": "ROTATED IN (pushdown -> kickback). Single arm, upper arm pinned at your side and slightly behind the torso, extend to lockout, squeeze. Triceps loaded SHORT - every pushdown since B5 loaded them the same way. Lockout (bench weak point) -> triceps. SUPERSET with Cable Fly - same cable station. FIRST EXPOSURE (never logged): 15/arm is deliberately light, the log sets it. Elbow EXTENSION - not the flexion that hurts. @8 stop.",
           "sets": [
             {
               "type": "normal",
-              "weight_kg": 27.215574566138386,
+              "weight_kg": 6.8038936415345965,
               "reps": 12
             },
             {
               "type": "normal",
-              "weight_kg": 27.215574566138386,
+              "weight_kg": 6.8038936415345965,
               "reps": 12
             },
             {
               "type": "normal",
-              "weight_kg": 27.215574566138386,
+              "weight_kg": 6.8038936415345965,
               "reps": 12
             }
           ],
-          "superset_id": 0
+          "hold": true,
+          "hold_reason": "First exposure (0 sessions) - conservative start, let the log establish it."
         },
         {
           "name": "Cable Fly Crossovers",
           "tier": "accessory",
-          "notes": "SUPERSET with Triceps Rope Pushdown - same cable station. Per side. From your log (20-23, and you called 18 'too light'). STOP before the elbows travel behind the torso - the stretched end loads the anterior capsule where the subscapularis tear sits. Stop at @8.",
+          "notes": "SUPERSET with Triceps Kickback (Cable) - same cable station. Per side. From your log (20-23, and you called 18 'too light'). STOP before the elbows travel behind the torso - the stretched end loads the anterior capsule where the subscapularis tear sits. Stop at @8.",
           "sets": [
             {
               "type": "normal",
@@ -1921,24 +1975,24 @@
         {
           "name": "Side Plank",
           "tier": "core",
-          "notes": "Anti-lateral-flexion. 30-45 s per side. Fallback: Pallof Press - NOT a decline crunch (W5-D1 sub) - loaded lumbar flexion stays out while the back is under treatment.",
+          "notes": "Anti-lateral-flexion. HELD, PROGRESSED: written 40 s since B5, and you've logged 67-80 s per side - so 60 s. Fallback: Pallof Press - NOT a decline crunch (loaded lumbar flexion).",
           "sets": [
             {
               "type": "duration",
               "weight_kg": 0.0,
-              "duration_seconds": 40,
+              "duration_seconds": 60,
               "rpe": 7
             },
             {
               "type": "duration",
               "weight_kg": 0.0,
-              "duration_seconds": 40,
+              "duration_seconds": 60,
               "rpe": 7
             },
             {
               "type": "duration",
               "weight_kg": 0.0,
-              "duration_seconds": 40,
+              "duration_seconds": 60,
               "rpe": 7
             }
           ]
@@ -2110,7 +2164,7 @@
         {
           "name": "Face Pull",
           "tier": "accessory",
-          "notes": "SUPERSET with Rear Delt Reverse Fly (Cable) - same cable station. External rotation + scapular control. @7 CAP: you ran 48 to @9.5 in B7 under this same cap, so the load comes back to 43. Alt: Band pull-apart x20.",
+          "notes": "External rotation + scapular control. @7 CAP: you ran 48 to @9.5 in B7 under this same cap, so the load comes back to 43. Alt: Band pull-apart x20.",
           "sets": [
             {
               "type": "normal",
@@ -2128,53 +2182,27 @@
               "reps": 15
             }
           ],
-          "superset_id": 1,
           "hold": true,
           "hold_reason": "Shoulder slot under a hard @7 cap - ran to @9.5 at 48 in B7. The cap sets the load."
         },
         {
-          "name": "Rear Delt Reverse Fly (Cable)",
-          "tier": "accessory",
-          "notes": "ROTATED (pec-deck machine -> cables). SUPERSET with Face Pull. Per side, arms straight, pull out wide at shoulder height. FIRST EXPOSURE on cables: converted with your own machine->cable fly ratio (machine chest fly 100 vs cable crossover 20/side), then rounded down. @7 CAP - the intact posterior cuff shares load off two torn anterior tendons. Alt: Rear Delt Reverse Fly (Machine) 100.",
-          "sets": [
-            {
-              "type": "normal",
-              "weight_kg": 6.8038936415345965,
-              "reps": 15
-            },
-            {
-              "type": "normal",
-              "weight_kg": 6.8038936415345965,
-              "reps": 15
-            },
-            {
-              "type": "normal",
-              "weight_kg": 6.8038936415345965,
-              "reps": 15
-            }
-          ],
-          "superset_id": 1,
-          "hold": true,
-          "hold_reason": "First exposure on cables (0 sessions) - converted conservatively; let the log establish it. Shoulder @7 cap."
-        },
-        {
           "name": "Pallof Press",
           "tier": "core",
-          "notes": "Anti-rotation. Slow, no hip rotation.",
+          "notes": "Anti-rotation. Slow, no hip rotation. HELD, PROGRESSED: 20 lb since B5 at @7-8, so 25 from W3.",
           "sets": [
             {
               "type": "normal",
-              "weight_kg": 9.071858188712795,
+              "weight_kg": 11.339822735890994,
               "reps": 12
             },
             {
               "type": "normal",
-              "weight_kg": 9.071858188712795,
+              "weight_kg": 11.339822735890994,
               "reps": 12
             },
             {
               "type": "normal",
-              "weight_kg": 9.071858188712795,
+              "weight_kg": 11.339822735890994,
               "reps": 12
             }
           ]
@@ -2342,24 +2370,24 @@
           "superset_id": null
         },
         {
-          "name": "Bird Dog",
+          "name": "Reverse Plank",
           "tier": "core",
-          "notes": "Spine-neutral endurance. Slow, no lumbar rotation. Per side.",
+          "notes": "ROTATED IN, NEW (bird dog -> reverse plank). Spine-neutral endurance: hands under shoulders, heels down, hips up to a straight line, ribs down - no arching. Never logged. Bird dog stays in your pre-squat back prep.",
           "sets": [
             {
-              "type": "normal",
-              "weight_kg": 0,
-              "reps": 10
+              "type": "duration",
+              "weight_kg": 0.0,
+              "duration_seconds": 30
             },
             {
-              "type": "normal",
-              "weight_kg": 0,
-              "reps": 10
+              "type": "duration",
+              "weight_kg": 0.0,
+              "duration_seconds": 30
             },
             {
-              "type": "normal",
-              "weight_kg": 0,
-              "reps": 10
+              "type": "duration",
+              "weight_kg": 0.0,
+              "duration_seconds": 30
             }
           ]
         }
@@ -2839,32 +2867,34 @@
           ]
         },
         {
-          "name": "Triceps Rope Pushdown",
+          "name": "Triceps Kickback (Cable)",
           "tier": "accessory",
-          "notes": "ROTATED (bar pushdown -> rope). SUPERSET with Cable Fly Crossovers - same cable station, alternate sets. Lockout (bench weak point) -> triceps. Rope from your log: 72 sessions, 57.5 median, last 60x8 in Sep. Stop at @8. Alt: Triceps Extension (Cable) bar, 55.",
+          "superset_id": 0,
+          "notes": "ROTATED IN (pushdown -> kickback). Single arm, upper arm pinned at your side and slightly behind the torso, extend to lockout, squeeze. Triceps loaded SHORT - every pushdown since B5 loaded them the same way. Lockout (bench weak point) -> triceps. SUPERSET with Cable Fly - same cable station. FIRST EXPOSURE (never logged): 15/arm is deliberately light, the log sets it. Elbow EXTENSION - not the flexion that hurts. @8 stop.",
           "sets": [
             {
               "type": "normal",
-              "weight_kg": 27.215574566138386,
+              "weight_kg": 9.071858188712795,
               "reps": 12
             },
             {
               "type": "normal",
-              "weight_kg": 27.215574566138386,
+              "weight_kg": 9.071858188712795,
               "reps": 12
             },
             {
               "type": "normal",
-              "weight_kg": 27.215574566138386,
+              "weight_kg": 9.071858188712795,
               "reps": 12
             }
           ],
-          "superset_id": 0
+          "hold": true,
+          "hold_reason": "First exposure (0 sessions) - conservative start, let the log establish it."
         },
         {
           "name": "Cable Fly Crossovers",
           "tier": "accessory",
-          "notes": "SUPERSET with Triceps Rope Pushdown - same cable station. Per side. From your log (20-23, and you called 18 'too light'). STOP before the elbows travel behind the torso - the stretched end loads the anterior capsule where the subscapularis tear sits. Stop at @8.",
+          "notes": "SUPERSET with Triceps Kickback (Cable) - same cable station. Per side. From your log (20-23, and you called 18 'too light'). STOP before the elbows travel behind the torso - the stretched end loads the anterior capsule where the subscapularis tear sits. Stop at @8.",
           "sets": [
             {
               "type": "normal",
@@ -2912,24 +2942,24 @@
         {
           "name": "Side Plank",
           "tier": "core",
-          "notes": "Anti-lateral-flexion. 30-45 s per side. Fallback: Pallof Press - NOT a decline crunch (W5-D1 sub) - loaded lumbar flexion stays out while the back is under treatment.",
+          "notes": "Anti-lateral-flexion. HELD, PROGRESSED: written 40 s since B5, and you've logged 67-80 s per side - so 60 s. Fallback: Pallof Press - NOT a decline crunch (loaded lumbar flexion).",
           "sets": [
             {
               "type": "duration",
               "weight_kg": 0.0,
-              "duration_seconds": 40,
+              "duration_seconds": 60,
               "rpe": 7
             },
             {
               "type": "duration",
               "weight_kg": 0.0,
-              "duration_seconds": 40,
+              "duration_seconds": 60,
               "rpe": 7
             },
             {
               "type": "duration",
               "weight_kg": 0.0,
-              "duration_seconds": 40,
+              "duration_seconds": 60,
               "rpe": 7
             }
           ]
@@ -3149,21 +3179,21 @@
         {
           "name": "Pallof Press",
           "tier": "core",
-          "notes": "Anti-rotation. Slow, no hip rotation.",
+          "notes": "Anti-rotation. Slow, no hip rotation. HELD, PROGRESSED: 20 lb since B5 at @7-8, so 25 from W3.",
           "sets": [
             {
               "type": "normal",
-              "weight_kg": 9.071858188712795,
+              "weight_kg": 11.339822735890994,
               "reps": 12
             },
             {
               "type": "normal",
-              "weight_kg": 9.071858188712795,
+              "weight_kg": 11.339822735890994,
               "reps": 12
             },
             {
               "type": "normal",
-              "weight_kg": 9.071858188712795,
+              "weight_kg": 11.339822735890994,
               "reps": 12
             }
           ]
@@ -3302,7 +3332,7 @@
         {
           "name": "Face Pull",
           "tier": "accessory",
-          "notes": "SUPERSET with Rear Delt Reverse Fly (Cable) - same cable station. External rotation + scapular control. @7 CAP: you ran 48 to @9.5 in B7 under this same cap, so the load comes back to 43. Alt: Band pull-apart x20.",
+          "notes": "External rotation + scapular control. @7 CAP: you ran 48 to @9.5 in B7 under this same cap, so the load comes back to 43. Alt: Band pull-apart x20.",
           "sets": [
             {
               "type": "normal",
@@ -3320,54 +3350,78 @@
               "reps": 15
             }
           ],
-          "superset_id": 0,
           "hold": true,
           "hold_reason": "Shoulder slot under a hard @7 cap - ran to @9.5 at 48 in B7. The cap sets the load."
         },
         {
-          "name": "Rear Delt Reverse Fly (Cable)",
+          "name": "Chest Supported Y Raise (Dumbbell)",
           "tier": "accessory",
-          "notes": "ROTATED (pec-deck machine -> cables). SUPERSET with Face Pull. Per side, arms straight, pull out wide at shoulder height. FIRST EXPOSURE on cables: converted with your own machine->cable fly ratio (machine chest fly 100 vs cable crossover 20/side), then rounded down. @7 CAP - the intact posterior cuff shares load off two torn anterior tendons. Alt: Rear Delt Reverse Fly (Machine) 100.",
+          "superset_id": 0,
+          "notes": "ROTATED IN (pec deck -> Y raise). Chest down on a 30-45 deg incline bench, thumbs up, raise to a Y at ear height, 1 s hold. LOWER TRAPS + rear delts: scapular control for the bench arch. @7 CAP (shoulder). Any pinch -> lower the arms to a T for the rest of the sets. You logged 15x21 in July. SUPERSET with the chest-supported shrug - same bench.",
           "sets": [
             {
               "type": "normal",
               "weight_kg": 6.8038936415345965,
-              "reps": 15
+              "reps": 12
             },
             {
               "type": "normal",
               "weight_kg": 6.8038936415345965,
-              "reps": 15
+              "reps": 12
             },
             {
               "type": "normal",
               "weight_kg": 6.8038936415345965,
-              "reps": 15
+              "reps": 12
             }
           ],
-          "superset_id": 0,
           "hold": true,
-          "hold_reason": "First exposure on cables (0 sessions) - converted conservatively; let the log establish it. Shoulder @7 cap."
+          "hold_reason": "Shoulder slot under a hard @7 cap; re-entry (last Jul 2026)."
         },
         {
-          "name": "Dead Bug",
-          "tier": "core",
-          "notes": "Anti-extension. Ribs down, low back flat to the floor.",
+          "name": "Shrug (Dumbbell)",
+          "tier": "accessory",
+          "superset_id": 0,
+          "notes": "TRY A NEW - TRAPS: 3 working sets in the last 6 months, the least-trained muscle you can safely train. CHEST-SUPPORTED: face down on the same incline bench, DBs hanging, shrug up and back, 1 s squeeze. No standing axial load - that's why the standing shrug stayed out. Per hand. You did 95x10 standing on 11-24; chest-supported is much weaker, so 55. @7.",
           "sets": [
             {
               "type": "normal",
-              "weight_kg": 0,
-              "reps": 10
+              "weight_kg": 27.215574566138386,
+              "reps": 12
             },
             {
               "type": "normal",
-              "weight_kg": 0,
-              "reps": 10
+              "weight_kg": 27.215574566138386,
+              "reps": 12
             },
             {
               "type": "normal",
-              "weight_kg": 0,
-              "reps": 10
+              "weight_kg": 27.215574566138386,
+              "reps": 12
+            }
+          ],
+          "hold": true,
+          "hold_reason": "First exposure chest-supported - logged under the standing shrug template, so the sync would rebase it to 95."
+        },
+        {
+          "name": "Plank",
+          "tier": "core",
+          "notes": "ROTATED IN (dead bug -> RKC plank). Anti-extension. MAX TENSION: elbows under shoulders, squeeze glutes and quads, pull elbows toward toes, ribs down. If you could hold it 60 s it isn't an RKC plank - you logged 60 s regular planks in July.",
+          "sets": [
+            {
+              "type": "duration",
+              "weight_kg": 0.0,
+              "duration_seconds": 25
+            },
+            {
+              "type": "duration",
+              "weight_kg": 0.0,
+              "duration_seconds": 25
+            },
+            {
+              "type": "duration",
+              "weight_kg": 0.0,
+              "duration_seconds": 25
             }
           ]
         }
@@ -3526,24 +3580,24 @@
           "superset_id": null
         },
         {
-          "name": "Bird Dog",
+          "name": "Reverse Plank",
           "tier": "core",
-          "notes": "Spine-neutral endurance. Slow, no lumbar rotation. Per side.",
+          "notes": "ROTATED IN, NEW (bird dog -> reverse plank). Spine-neutral endurance: hands under shoulders, heels down, hips up to a straight line, ribs down - no arching. Never logged. Bird dog stays in your pre-squat back prep.",
           "sets": [
             {
-              "type": "normal",
-              "weight_kg": 0,
-              "reps": 10
+              "type": "duration",
+              "weight_kg": 0.0,
+              "duration_seconds": 40
             },
             {
-              "type": "normal",
-              "weight_kg": 0,
-              "reps": 10
+              "type": "duration",
+              "weight_kg": 0.0,
+              "duration_seconds": 40
             },
             {
-              "type": "normal",
-              "weight_kg": 0,
-              "reps": 10
+              "type": "duration",
+              "weight_kg": 0.0,
+              "duration_seconds": 40
             }
           ]
         }
@@ -3643,32 +3697,37 @@
           ]
         },
         {
-          "name": "Triceps Rope Pushdown",
+          "name": "Triceps Kickback (Cable)",
           "tier": "accessory",
-          "notes": "ROTATED (bar pushdown -> rope). SUPERSET with Cable Fly Crossovers - same cable station, alternate sets. Lockout (bench weak point) -> triceps. Rope from your log: 72 sessions, 57.5 median, last 60x8 in Sep. Stop at @8. Alt: Triceps Extension (Cable) bar, 55.",
+          "superset_id": 0,
+          "notes": "ROTATED IN (pushdown -> kickback). Single arm, upper arm pinned at your side and slightly behind the torso, extend to lockout, squeeze. Triceps loaded SHORT - every pushdown since B5 loaded them the same way. Lockout (bench weak point) -> triceps. SUPERSET with Cable Fly - same cable station. FIRST EXPOSURE (never logged): 15/arm is deliberately light, the log sets it. Elbow EXTENSION - not the flexion that hurts. @8 stop. DELOAD.",
           "sets": [
             {
               "type": "normal",
-              "weight_kg": 20.41168092460379,
-              "reps": 12
+              "weight_kg": 4.535929094356398,
+              "reps": 12,
+              "rpe": 6
             },
             {
               "type": "normal",
-              "weight_kg": 20.41168092460379,
-              "reps": 12
+              "weight_kg": 4.535929094356398,
+              "reps": 12,
+              "rpe": 6
             },
             {
               "type": "normal",
-              "weight_kg": 20.41168092460379,
-              "reps": 12
+              "weight_kg": 4.535929094356398,
+              "reps": 12,
+              "rpe": 6
             }
           ],
-          "superset_id": 0
+          "hold": true,
+          "hold_reason": "First exposure (0 sessions) - conservative start, let the log establish it."
         },
         {
           "name": "Cable Fly Crossovers",
           "tier": "accessory",
-          "notes": "SUPERSET with Triceps Rope Pushdown - same cable station. Per side. From your log (20-23, and you called 18 'too light'). STOP before the elbows travel behind the torso - the stretched end loads the anterior capsule where the subscapularis tear sits. Stop at @8.",
+          "notes": "SUPERSET with Triceps Kickback (Cable) - same cable station. Per side. From your log (20-23, and you called 18 'too light'). STOP before the elbows travel behind the torso - the stretched end loads the anterior capsule where the subscapularis tear sits. Stop at @8.",
           "sets": [
             {
               "type": "normal",
@@ -3716,24 +3775,24 @@
         {
           "name": "Side Plank",
           "tier": "core",
-          "notes": "Anti-lateral-flexion. 30-45 s per side. Fallback: Pallof Press - NOT a decline crunch (W5-D1 sub) - loaded lumbar flexion stays out while the back is under treatment.",
+          "notes": "Anti-lateral-flexion. HELD, PROGRESSED: written 40 s since B5, and you've logged 67-80 s per side - so 45 s. Fallback: Pallof Press - NOT a decline crunch (loaded lumbar flexion).",
           "sets": [
             {
               "type": "duration",
               "weight_kg": 0.0,
-              "duration_seconds": 40,
+              "duration_seconds": 45,
               "rpe": 7
             },
             {
               "type": "duration",
               "weight_kg": 0.0,
-              "duration_seconds": 40,
+              "duration_seconds": 45,
               "rpe": 7
             },
             {
               "type": "duration",
               "weight_kg": 0.0,
-              "duration_seconds": 40,
+              "duration_seconds": 45,
               "rpe": 7
             }
           ]
@@ -3942,7 +4001,7 @@
         {
           "name": "Pallof Press",
           "tier": "core",
-          "notes": "Anti-rotation. Slow, no hip rotation.",
+          "notes": "Anti-rotation. Slow, no hip rotation. HELD, PROGRESSED: 20 lb since B5 at @7-8; 25 from W3.",
           "sets": [
             {
               "type": "normal",
@@ -4091,7 +4150,7 @@
         {
           "name": "Face Pull",
           "tier": "accessory",
-          "notes": "SUPERSET with Rear Delt Reverse Fly (Cable) - same cable station. External rotation + scapular control. @7 CAP: you ran 48 to @9.5 in B7 under this same cap, so the load comes back to 43. Alt: Band pull-apart x20.",
+          "notes": "External rotation + scapular control. @7 CAP: you ran 48 to @9.5 in B7 under this same cap, so the load comes back to 43. Alt: Band pull-apart x20.",
           "sets": [
             {
               "type": "normal",
@@ -4109,54 +4168,84 @@
               "reps": 15
             }
           ],
-          "superset_id": 0,
           "hold": true,
           "hold_reason": "Shoulder slot under a hard @7 cap - ran to @9.5 at 48 in B7. The cap sets the load."
         },
         {
-          "name": "Rear Delt Reverse Fly (Cable)",
+          "name": "Chest Supported Y Raise (Dumbbell)",
           "tier": "accessory",
-          "notes": "ROTATED (pec-deck machine -> cables). SUPERSET with Face Pull. Per side, arms straight, pull out wide at shoulder height. FIRST EXPOSURE on cables: converted with your own machine->cable fly ratio (machine chest fly 100 vs cable crossover 20/side), then rounded down. @7 CAP - the intact posterior cuff shares load off two torn anterior tendons. Alt: Rear Delt Reverse Fly (Machine) 100.",
+          "superset_id": 0,
+          "notes": "ROTATED IN (pec deck -> Y raise). Chest down on a 30-45 deg incline bench, thumbs up, raise to a Y at ear height, 1 s hold. LOWER TRAPS + rear delts: scapular control for the bench arch. @7 CAP (shoulder). Any pinch -> lower the arms to a T for the rest of the sets. You logged 15x21 in July. SUPERSET with the chest-supported shrug - same bench.",
           "sets": [
             {
               "type": "normal",
               "weight_kg": 4.535929094356398,
-              "reps": 15
+              "reps": 12,
+              "rpe": 6
             },
             {
               "type": "normal",
               "weight_kg": 4.535929094356398,
-              "reps": 15
+              "reps": 12,
+              "rpe": 6
             },
             {
               "type": "normal",
               "weight_kg": 4.535929094356398,
-              "reps": 15
+              "reps": 12,
+              "rpe": 6
             }
           ],
-          "superset_id": 0,
           "hold": true,
-          "hold_reason": "First exposure on cables (0 sessions) - converted conservatively; let the log establish it. Shoulder @7 cap."
+          "hold_reason": "Shoulder slot under a hard @7 cap; re-entry (last Jul 2026)."
         },
         {
-          "name": "Dead Bug",
-          "tier": "core",
-          "notes": "Anti-extension. Ribs down, low back flat to the floor.",
+          "name": "Shrug (Dumbbell)",
+          "tier": "accessory",
+          "superset_id": 0,
+          "notes": "TRY A NEW - TRAPS: 3 working sets in the last 6 months, the least-trained muscle you can safely train. CHEST-SUPPORTED: face down on the same incline bench, DBs hanging, shrug up and back, 1 s squeeze. No standing axial load - that's why the standing shrug stayed out. Per hand. You did 95x10 standing on 11-24; chest-supported is much weaker, so 55. @7.",
           "sets": [
             {
               "type": "normal",
-              "weight_kg": 0,
-              "reps": 10
+              "weight_kg": 18.14371637742559,
+              "reps": 12,
+              "rpe": 6
             },
             {
               "type": "normal",
-              "weight_kg": 0,
-              "reps": 10
+              "weight_kg": 18.14371637742559,
+              "reps": 12,
+              "rpe": 6
             },
             {
               "type": "normal",
-              "weight_kg": 0,
-              "reps": 10
+              "weight_kg": 18.14371637742559,
+              "reps": 12,
+              "rpe": 6
+            }
+          ],
+          "hold": true,
+          "hold_reason": "First exposure chest-supported - logged under the standing shrug template, so the sync would rebase it to 95."
+        },
+        {
+          "name": "Plank",
+          "tier": "core",
+          "notes": "ROTATED IN (dead bug -> RKC plank). Anti-extension. MAX TENSION: elbows under shoulders, squeeze glutes and quads, pull elbows toward toes, ribs down. If you could hold it 60 s it isn't an RKC plank - you logged 60 s regular planks in July.",
+          "sets": [
+            {
+              "type": "duration",
+              "weight_kg": 0.0,
+              "duration_seconds": 20
+            },
+            {
+              "type": "duration",
+              "weight_kg": 0.0,
+              "duration_seconds": 20
+            },
+            {
+              "type": "duration",
+              "weight_kg": 0.0,
+              "duration_seconds": 20
             }
           ]
         }
@@ -4311,24 +4400,24 @@
           "superset_id": null
         },
         {
-          "name": "Bird Dog",
+          "name": "Reverse Plank",
           "tier": "core",
-          "notes": "Spine-neutral endurance. Slow, no lumbar rotation. Per side.",
+          "notes": "ROTATED IN, NEW (bird dog -> reverse plank). Spine-neutral endurance: hands under shoulders, heels down, hips up to a straight line, ribs down - no arching. Never logged. Bird dog stays in your pre-squat back prep.",
           "sets": [
             {
-              "type": "normal",
-              "weight_kg": 0,
-              "reps": 10
+              "type": "duration",
+              "weight_kg": 0.0,
+              "duration_seconds": 30
             },
             {
-              "type": "normal",
-              "weight_kg": 0,
-              "reps": 10
+              "type": "duration",
+              "weight_kg": 0.0,
+              "duration_seconds": 30
             },
             {
-              "type": "normal",
-              "weight_kg": 0,
-              "reps": 10
+              "type": "duration",
+              "weight_kg": 0.0,
+              "duration_seconds": 30
             }
           ]
         }

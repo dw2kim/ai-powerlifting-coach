@@ -1086,3 +1086,10 @@ fourth axial ceiling run hot in four blocks. B8's answer is mechanical, not anot
   exposure: the first input to move it in four blocks, so keep it. **Fourth block running of axial ceilings exceeded
   "because nothing broke"** (sumo 415 over a 405 hard ceiling). And the **deload crept 4 of 7**: watch deloads as
   closely as peaks.
+
+- **2026-12-05 — a rule without a check doesn't hold.** "1–2 genuinely new movements for an under-trained
+  muscle" sat in `accessory-rotation` from 2026-06-18, and B8's first draft still shipped a re-entry, two
+  handle-swap "rotations" and the same core as B5. He noticed: *"I trusted you, but you didn't capture it."* It
+  was written down; I treated "rotation check ✅" as done. Now the check refuses cosmetic swaps, needs 2 core
+  rotations and one try-a-new for a neglected muscle (from the log). **When he gives a design rule, ask
+  what checks it.**

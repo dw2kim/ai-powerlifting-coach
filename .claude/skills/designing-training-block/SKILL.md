@@ -46,10 +46,16 @@ description: Design a new training block — pull context from prior block + mem
 5. **Assign accessories** with weak-point chain: weak point → target → exercise → expected carryover. Offer one alternative per slot.
    - **Rotate mindfully** (rule `accessory-rotation`): carry most accessories over from the
      prior block, but rotate **at least 4 — at least one on every training day (D1–D4)**. A
-     rotation = same target, new implement (DB→cable→machine) OR more specific targeting
-     (general back → rear delt). A drop, re-entry or addition is **not** a rotation. Primaries
-     never rotate. **Run `python -m scripts.review.rotation_check --block <draft.json>`** — it
-     prints the rotation table and exits 1 under the floor. Paste its table into the block file
+     rotation = same target, **a different movement, body position or line of pull**. A handle
+     or implement swap of the same movement (bar → rope pushdown, DB → cable lateral raise) is
+     **cosmetic and doesn't count** (2026-12-05). A drop, re-entry or addition is **not** a
+     rotation. Primaries never rotate.
+     **Core rotates half** (`core-rotation`): 2 of the 4 core movements change every block, same
+     pattern per day; the held 2 progress from the log. No ab wheel at his gym.
+     **Try a new** (enforced): at least one new movement for a neglected muscle (<20 working sets
+     in the 180 days before the block). The check prints the neglected groups from the log, so pick
+     from it. **Run `python -m scripts.review.rotation_check --block <draft.json>`** — it
+     prints the rotation table and exits 1 under any of these floors. Paste its table into the block file
      and add the *why* per row. A fresh `push_block --apply` refuses a block that fails it.
    - **Supersets** (rule `superset-same-equipment`): only same equipment (DB+DB, cable+cable),
      never a machine. Prefer rotations that create a legal pair. `push_block` refuses the rest.
