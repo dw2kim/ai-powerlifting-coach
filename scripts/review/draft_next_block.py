@@ -97,7 +97,12 @@ def last_session_logged(block: dict, week: int, today: date_cls) -> bool:
     return False
 
 
-def evaluate_guard(today: date_cls, force: bool) -> tuple[bool, dict]:
+def review_present(block_id: str | None) -> bool:
+    """Is the running block's review on disk (`reviews/<block-id>.md`, provisional or final)?"""
+    return bool(block_id) and (handover.REVIEWS / f"{block_id}.md").exists()
+
+
+def evaluate_guard(today: date_cls, force: bool, kind: str = "draft") -> tuple[bool, dict]:
     """(proceed, geometry). `draft-before-the-weekend` [FB 2026-12-04]: the athlete reviews the
     draft over the weekend, so it lands before it. The job fires Fri and Sat ~8 pm Toronto:
 
@@ -111,6 +116,11 @@ def evaluate_guard(today: date_cls, force: bool) -> tuple[bool, dict]:
     `weekly_metrics.geometry` **clamps** week_no to the block length, so one missed firing became
     permanent silence (B7's start Monday arrived with no draft). Catch-up is conditioned on the
     draft, not on the date, so it can't churn out a second draft over one under review.
+
+    `kind="review"` is the same calendar for the **noon review** (`review-before-the-draft`,
+    FB 2026-12-05): it fires Fri and Sat ~noon Toronto and is "done" once `reviews/<block-id>.md`
+    exists, instead of once a current draft does. A current draft also counts as done, because a
+    draft never lands without its review (`review-with-draft`).
     """
     block = json.loads(CURRENT_BLOCK.read_text())
     geo = geometry(block, today)
@@ -121,25 +131,29 @@ def evaluate_guard(today: date_cls, force: bool) -> tuple[bool, dict]:
     true_week = (today - start).days // 7 + 1
     draft_state, draft_id = handover.draft_status(block.get("block_id"))
     drafted = draft_state == "current"
+    reviewed = review_present(block.get("block_id"))
+    done = drafted or reviewed if kind == "review" else drafted
     in_target = true_week == target
     label, due = last_session(block, target)
     logged = in_target and weekday == FRIDAY and last_session_logged(block, target, today)
-    on_time = not drafted and in_target and (logged or weekday >= SATURDAY)
-    catching_up = not drafted and true_week > target and weekday >= FRIDAY
-    waiting = not drafted and in_target and weekday == FRIDAY and not logged
+    on_time = not done and in_target and (logged or weekday >= SATURDAY)
+    catching_up = not done and true_week > target and weekday >= FRIDAY
+    waiting = not done and in_target and weekday == FRIDAY and not logged
     proceed = force or on_time or catching_up
     if on_time:
         reason = ("on time: W%d Friday, %s logged" % (target, label) if weekday == FRIDAY
                   else "deadline: W%d %s" % (target, _WEEKDAYS[weekday]))
     elif catching_up:
-        reason = "catch-up: past W%d and the draft is %s" % (target, draft_state)
+        reason = ("catch-up: past W%d and the review is missing" % target if kind == "review"
+                  else "catch-up: past W%d and the draft is %s" % (target, draft_state))
     elif waiting:
         reason = ("waiting: W%d-%s (%s) isn't logged yet; Saturday is the deadline"
                   % (target, label, due.isoformat()))
     elif force:
         reason = "forced"
-    elif drafted and true_week >= target:
-        reason = "already drafted (%s)" % draft_id
+    elif done and true_week >= target:
+        reason = ("already reviewed (%s)" % block.get("block_id") if kind == "review" and reviewed
+                  else "already drafted (%s)" % draft_id)
     else:
         reason = "not due"
     geo.update({
@@ -149,6 +163,8 @@ def evaluate_guard(today: date_cls, force: bool) -> tuple[bool, dict]:
         "last_session": f"W{target}-{label} {due.isoformat()}",
         "draft_status": draft_state,
         "draft_block_id": draft_id,
+        "review_present": reviewed,
+        "guard_for": kind,
         "reason": reason,
     })
     return proceed, geo
@@ -245,7 +261,7 @@ def commit_draft() -> None:
 
 def cmd_check(args) -> int:
     today = _today(args.date)
-    proceed, geo = evaluate_guard(today, args.force)
+    proceed, geo = evaluate_guard(today, args.force, args.kind)
     print(json.dumps({"today": today.isoformat(), "proceed": proceed, **geo}, indent=2))
     if proceed and not args.no_sync:
         sync_log(args.skip_sync)
@@ -289,6 +305,9 @@ def main() -> None:
 
     c = sub.add_parser("check", help="Guard: is the draft due? W4 Fri (D4 logged) / W4 Sat (exit 3 = skip)")
     c.add_argument("--force", action="store_true")
+    c.add_argument("--for", dest="kind", choices=("draft", "review"), default="draft",
+                   help="draft (evening, done once a current draft exists) or review (noon, done "
+                        "once reviews/<block-id>.md exists). Same W4 calendar.")
     c.add_argument("--date")
     c.add_argument("--no-sync", action="store_true", help="Don't sync even when proceeding.")
     c.add_argument("--skip-sync", action="store_true", help="Treat sync as a no-op success.")

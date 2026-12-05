@@ -35,7 +35,17 @@ athlete's planning surface (planned loads, RPE targets, athlete notes) — usefu
    shows where the prescription was wrong all block. Feed the drifted ones into section 3 and
    the corrected anchors into the next block (`sheet-load-sync`). An **unmatched** name is a
    mapping bug to fix in `OVERRIDES`, not an untrained lift (`exercise-name-mapping`).
-4. **Write the review** to `reviews/<block-id>.md` with these sections:
+4. **Write the review** to `reviews/<block-id>.md`. It **opens with a summary** (rule `review-summary`),
+   right after the header and the one-sentence verdict, then the sections below:
+   - **Summary**: `## Summary`, five bold parts, in this order, each with 2–5 one-line bullets
+     carrying real numbers. He reads it on the phone first, and often only this:
+     - **🔧 Improve**: the honest part, compressed. Cap breaches by name.
+     - **✅ Did well**: results *this block* (e1RM moves, caps held, attendance, his own fixes).
+     - **➡️ Continue**: practices to *keep* into the next block. Not a repeat of "did well".
+     - **❓ Questions for you**: what the log can't answer, aimed at a design decision ("was the
+       fear the shoulder or missing the rep? shoulder → X, missing → Y"). Never filler.
+     - **📌 Worth mentioning**: the rest: coach's own mistakes, health flags, a pattern to watch.
+     `python -m scripts.review.review_notify --check` validates it.
    - **1. What's been done** — block summary + a Big-5 plan-vs-actual table with real e1RMs.
      Per `review-status-emoji`: show each Big-5 lift's **e1RM delta vs the prior block** (read
      the prior `reviews/<id>.md`) and a **status emoji** — 🟢 great · 🟡 okay/flat · 🔴 needs
@@ -65,10 +75,14 @@ athlete's planning surface (planned loads, RPE targets, athlete notes) — usefu
 Soft but honest (per the active project instructions). It's a review to learn from, not a scolding — but if a cap was
 blown or a deload was skipped, say so plainly. Always include the WHY.
 
-## Provisional mode (end of W4, run by the draft routine)
+## Provisional mode (end of W4, the noon review)
 
-The end-of-W4 routine (`scripts/review/draft_next_block.prompt.md`, Fri/Sat 19:47 Toronto,
-`review-with-draft`) runs this skill **first**, then designs the next block from what it found.
+The **noon review** routine (`scripts/review/review_block.prompt.md`, Fri/Sat 11:42 Toronto,
+`review-before-the-draft`) runs this skill by itself once W4's last session is logged. It opens a
+`Review: <id> W1–W4 (end-of-W4 review)` PR and dispatches the `review-ready` Action, which sends the
+Summary to Telegram. He reads it at lunch. The evening draft routine
+(`draft_next_block.prompt.md`, 19:47) merges that branch and designs from the review; it only runs
+this skill itself if no review exists by then (`review-with-draft`).
 W5 is a deload: it produces no design-relevant data, so W1–W4 is the whole review that matters.
 
 - **Window:** W1 Monday → today (W4's last session). Same procedure, steps 1–7.

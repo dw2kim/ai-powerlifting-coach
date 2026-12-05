@@ -504,6 +504,13 @@
   then drafts the next block from that review**. Both land together for the weekend. W5 (deload) gets a short
   addendum at finalization; the review is never rewritten. A draft written without its review is incomplete.
   [FB 2026-12-04]
+- **review-before-the-draft** — The W1–W4 review lands **on its own, ~noon on the W4 Friday**, once that
+  week's last session is logged (Saturday noon if D4 slipped), with a Telegram of its summary. He reads it
+  at lunch, then the draft that night is built from it and carries it in the same PR. Amends
+  `review-with-draft`: same pair, two landings. [FB 2026-12-05]
+- **review-summary** — Every block review **opens with a `## Summary`** in short bullets: **🔧 Improve ·
+  ✅ Did well · ➡️ Continue · ❓ Questions for you · 📌 Worth mentioning**. Real numbers, one line each.
+  Questions are aimed at a design decision, not filler. `review_notify --check` enforces it. [FB 2026-12-05]
 - **review-status-emoji** — Every review (session, weekly, block) reports the Big-5 progress
   with a **status emoji** per lift so it's glanceable: 🟢 great (e1RM up / cap held / ahead of
   plan) · 🟡 okay (flat / on plan) · 🔴 needs attention (down, or RPE-cap breach). Show **how

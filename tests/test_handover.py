@@ -196,5 +196,48 @@ class DraftGuardCatchUpTests(unittest.TestCase):
         self.assertEqual((label, due), ("D4", date(2026, 10, 21)))
 
 
+class ReviewGuardTests(unittest.TestCase):
+    """The noon review (`review-before-the-draft`): same W4 calendar as the draft, done once the
+    running block's review exists. B6 calendar: W4 Fri 2026-10-23, Sat 10-24."""
+
+    def _guard(self, today, reviewed=False, draft="stale", sessions=()):
+        blk = _block()
+        with mock.patch.object(draft_next_block, "CURRENT_BLOCK", mock.MagicMock(
+                read_text=lambda: json.dumps(blk))), \
+             mock.patch.object(draft_next_block, "load_window", lambda s, e: [
+                 w for w in sessions if s <= w["start_time"][:10] <= e]), \
+             mock.patch.object(draft_next_block, "review_present", lambda _: reviewed), \
+             mock.patch.object(handover, "draft_status", lambda _: (draft, "2026-Q3-B04")):
+            return draft_next_block.evaluate_guard(date.fromisoformat(today), force=False, kind="review")
+
+    D4 = {"start_time": "2026-10-23T11:30:00+00:00", "title": "W4-D4 Sumo"}
+
+    def test_w4_friday_noon_fires_once_d4_is_logged(self):
+        proceed, geo = self._guard("2026-10-23", sessions=[self.D4])
+        self.assertTrue(proceed)
+        self.assertEqual(geo["guard_for"], "review")
+
+    def test_friday_waits_for_d4(self):
+        self.assertFalse(self._guard("2026-10-23")[0])
+
+    def test_saturday_is_a_no_op_after_the_friday_review(self):
+        proceed, geo = self._guard("2026-10-24", reviewed=True)
+        self.assertFalse(proceed)
+        self.assertIn("already reviewed", geo["reason"])
+
+    def test_a_current_draft_means_the_review_is_done_too(self):
+        self.assertFalse(self._guard("2026-10-24", draft="current")[0])
+
+    def test_the_evening_draft_guard_ignores_the_noon_review(self):
+        """The noon review must not stop the evening draft: the draft guard keys on the draft."""
+        blk = _block()
+        with mock.patch.object(draft_next_block, "CURRENT_BLOCK", mock.MagicMock(
+                read_text=lambda: json.dumps(blk))), \
+             mock.patch.object(draft_next_block, "load_window", lambda s, e: [self.D4]), \
+             mock.patch.object(draft_next_block, "review_present", lambda _: True), \
+             mock.patch.object(handover, "draft_status", lambda _: ("stale", "2026-Q3-B04")):
+            self.assertTrue(draft_next_block.evaluate_guard(date(2026, 10, 23), force=False)[0])
+
+
 if __name__ == "__main__":
     unittest.main()
