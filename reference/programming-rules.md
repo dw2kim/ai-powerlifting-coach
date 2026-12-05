@@ -147,6 +147,27 @@
   the same Hevy primary muscle group. A first push of a new block refuses under the floor
   (`--skip-rotation-check` / workflow input only on the athlete's say-so).
   [FB 2026-11-11, athlete set 4; check built 2026-11-11]
+  **Tightened 2026-12-05: cosmetic swaps don't count.** A swap of implement or handle on the *same
+  movement* is not a rotation: pushdown bar → rope, lateral raise DB → cable, pec deck → cable reverse
+  fly. A rotation changes the **movement, body position or line of pull**: seated → lying leg curl
+  (hip angle), machine fly → cable crossover, chest-supported row → seated cable row, pushdown →
+  kickback. `rotation_check` strips implement and attachment words from both names; if what's left
+  matches, the pair is reported as a cosmetic swap and not counted. B8's first draft passed the old
+  check with 4 "rotations", two of them a handle change.
+  **Try a new, every block (enforced 2026-12-05).** At least one new movement in the block must
+  target a **neglected muscle**: a Hevy primary group with **under 20 working sets in the 180 days
+  before the block starts**. `rotation_check` prints those groups from the log and refuses without
+  one. Pick from the bottom of that list, inside the medical limits. The "1–2 genuinely new" line
+  above was in this file since 2026-06-18, and B8's draft still shipped a re-entry in its place. A
+  rule without a check doesn't hold. *"I want to target the muscles that I can't target in the previous
+  blocks. Going forward, always something like 'try a new'."* [FB 2026-12-05]
+- **core-rotation** — **Rotate 2 of the 4 core movements every block** (one per training day, so
+  half). Keep the day's pattern (`core-every-day`: anti-lateral-flexion · anti-rotation ·
+  anti-extension · spine-neutral endurance) and change the movement inside it. Rotate the ones
+  that have run longest. A held core movement still **progresses** (time, load or reps from the
+  log). Side Plank, Pallof, Dead Bug and Bird Dog ran unchanged and unprogressed from B5 to B8's
+  first draft. **No ab wheel at his gym.** `rotation_check` refuses fewer than 2 core rotations.
+  [FB 2026-12-05]
 - **superset-same-equipment** — **A superset only pairs two exercises done on the same equipment**:
   dumbbell + dumbbell, cable + cable, barbell + barbell. **A machine never goes in a superset** —
   you can't hold the chest fly machine while you're on the leg curl, so machine + machine and

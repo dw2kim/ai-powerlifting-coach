@@ -477,9 +477,12 @@ def main() -> None:
     # A brand-new block (not a correction, not a resume) has to clear the rotation floor first.
     # B7 went out with zero real accessory rotations and nobody caught it. FB 2026-11-11.
     if not (args.update or args.folder_id or args.start or args.week):
-        from scripts.review.rotation_check import compare, find_prior, render
+        from scripts.review.rotation_check import compare, find_prior, neglected_muscles, render
 
-        rep = compare(spec, json.loads(find_prior(block_id).read_text()), resolver)
+        # FB 2026-12-05: cosmetic swaps don't count, core rotates half, one try-a-new.
+        neglected = neglected_muscles(spec["start_date"], resolver) if spec.get("start_date") else None
+        rep = compare(spec, json.loads(find_prior(block_id).read_text()), resolver,
+                      neglected=neglected)
         print(render(rep))
         if rep.failures():
             if args.apply and not args.skip_rotation_check:
