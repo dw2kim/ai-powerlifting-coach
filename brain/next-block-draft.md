@@ -40,10 +40,10 @@ one job — B7's loads at @8, paused, after a heavy squat.**
 
 | Day | Session | What's in it | What's out, and why |
 |---|---|---|---|
-| **Mon 12-21** D1 | Squat + Comp Bench | **Squat 430×3, floor only** (post-shot) · 4×4 @355 · Bench 270×2 → @8, lid 285 · Rope Pushdown ⚯ Cable Fly · Iso-Lateral Row · Side Plank | Nothing — but **no squat range**: the shot can mask the back's warning signals for ~72 h |
-| **Tue 12-22** D2 | **Pull-up + Dip** + upper back | Pull-up BW+85×3 · **Dip BW+100×5 @7.5** (hold) · Straight-Arm PD ⚯ Cable Lateral Raise · Lying Leg Curl · Face Pull ⚯ Rear Delt Fly (Cable) · Pallof | **Paused Sumo** (sumo is tomorrow), **Hip Abduction**, **Landmine** |
-| **Wed 12-23** D4 | Sumo + Comp Bench (6s) | Sumo 365×3 + 3×3 @335 🔒 · **Bench 225×6 ×3** (3 sets, not 4) · Hip Thrust · Seated Cable Row · Calf · Bird Dog | — |
-| ~~D3~~ | **dropped** | — | 3ct Pause Bench, Lat Pulldown, Leg Extension, Dead Bug skip one week |
+| **Mon 12-21** D1 | Squat + Comp Bench | **Squat 430×3, floor only** (post-shot) · 4×4 @355 · Bench 270×2 → @8, lid 285 · Triceps Kickback ⚯ Cable Fly · Iso-Lateral Row · Side Plank | Nothing — but **no squat range**: the shot can mask the back's warning signals for ~72 h |
+| **Tue 12-22** D2 | **Pull-up + Dip** + upper back | Pull-up BW+85×3 · **Dip BW+100×5 @7.5** (hold) · Straight-Arm PD ⚯ Cable Lateral Raise · Lying Leg Curl · Face Pull · Pallof | **Paused Sumo** (sumo is tomorrow), **Hip Abduction**, **Landmine** |
+| **Wed 12-23** D4 | Sumo + Comp Bench (6s) | Sumo 365×3 + 3×3 @335 🔒 · **Bench 225×6 ×3** (3 sets, not 4) · Hip Thrust · Seated Cable Row · Calf · Reverse Plank | — |
+| ~~D3~~ | **dropped** | — | 3ct Pause Bench, Lat Pulldown, Leg Extension, Y Raise ⚯ Shrug, Plank skip one week |
 | Thu 12-24 **F1** | *optional* — Travel Fun A | Legs & core, light. See below | — |
 | Sat 12-26 **F2** | *optional* — Travel Fun B | Upper pump. See below | — |
 
@@ -118,10 +118,10 @@ Not a dramatic block — a good one with the same hole in it as B6. The design a
 
 | Day | Primary / secondary | Accessories | Core |
 |---|---|---|---|
-| **D1 Mon** | **Low-bar Squat (HEAVY)** ← *first* · **Comp Bench (heavy)** | Rope Pushdown 🔄 ⚯ Cable Fly · Iso-Lateral Row | Side Plank |
-| **D2 Tue** | **Weighted Pull-up** · **Paused Sumo** 🆕*variant* | Straight-Arm PD ⚯ Cable Lateral Raise · Lying Leg Curl 🔄 · **Hip Abduction ➕** · Landmine Press | Pallof |
-| **D3 Thu** | **Weighted Dip** · **3ct Pause Bench** 🔄*secondary* | Lat Pulldown · Leg Extension · Face Pull ⚯ Rear Delt Fly (Cable) 🔄 | Dead Bug |
-| **D4 Fri** | **Sumo (moderate)** · **Comp Bench (6s)** | Hip Thrust *(moved from D2)* · Seated Cable Row 🔄 · Seated Calf Raise | Bird Dog |
+| **D1 Mon** | **Low-bar Squat (HEAVY)** ← *first* · **Comp Bench (heavy)** | **Triceps Kickback (Cable) 🔄** ⚯ Cable Fly · Iso-Lateral Row | Side Plank *(60 s)* |
+| **D2 Tue** | **Weighted Pull-up** · **Paused Sumo** 🆕*variant* | Straight-Arm PD ⚯ Cable Lateral Raise · Lying Leg Curl 🔄 · **Hip Abduction ➕** · Landmine Press | Pallof *(25 from W3)* |
+| **D3 Thu** | **Weighted Dip** · **3ct Pause Bench** 🔄*secondary* | Lat Pulldown · Leg Extension · Face Pull · **CS Y Raise 🔄 ⚯ CS Shrug 🆕** | **Plank (RKC) 🔄** |
+| **D4 Fri** | **Sumo (moderate)** · **Comp Bench (6s)** | Hip Thrust *(moved from D2)* · Seated Cable Row 🔄 · Seated Calf Raise | **Reverse Plank 🔄** |
 
 ⚯ = superset, **cable + cable on one station only** (`superset-same-equipment`; the push check passes all three
 pairs). 🔄 = rotation. ➕ = expansion.
@@ -255,7 +255,7 @@ Loads from the Hevy log (`loads-from-logs`, last 120 days). 3 working sets, **st
 
 | Day | Exercise | W1 → W4 (W5) | Chain | Alternative |
 |---|---|---|---|---|
-| D1 | **Triceps Rope Pushdown 🔄** | 55 · 55 · 60 · 60 (45) ×12 | Lockout (bench weak point) → triceps. Log: 72 sessions, last 60×8 | Triceps Extension (Cable) bar 55 |
+| D1 | **Triceps Kickback (Cable) 🔄** 🔒 | 15 · 15 · 15 · 20 (10) ×12/arm | Lockout (bench weak point) → triceps, loaded **short** (every pushdown since B5 loaded them the same way). **Never logged**: light start, the log sets it. Elbow extension, not the painful flexion | Triceps Rope Pushdown 55 |
 | D1 | Cable Fly Crossovers | 20 · 20 · 23 · 23 (18) ×12/side | Pec isolation without a fifth press; stop before the elbows pass the torso | Chest Fly (Machine) 100 |
 | D1 | Iso-Lateral Row 🔒 | 125 flat (105) ×12/arm | Monday pull dose, chest-supported. **Held at median** — Tuesday is the pull-up. First cut D1 | CS Incline Row (DB) 45 |
 | D2 | Straight-Arm Lat Pulldown | 50 · 50 · 55 · 55 (43) ×12 | Lats + serratus with **zero elbow flexion** | Rope Straight Arm Pulldown |
@@ -266,40 +266,57 @@ Loads from the Hevy log (`loads-from-logs`, last 120 days). 3 working sets, **st
 | D3 | Lat Pulldown | 165 · 165 · 170 · 170 (145) ×12 | Lats. **Unpinned** (sumo moderate). Wide pronated; straps fine | Wide-grip pulldown |
 | D3 | Leg Extension | 145 · 145 · 150 · 150 (125) ×12 | Thursday's lower dose, zero cost to Friday. **@8 stop — you hit @9** | Leg Press 270, ROM-capped |
 | D3 | Face Pull 🔒 | 43 flat (35) ×15, **@7** | External rotation + scapular control. **Ran 48 to @9.5 under this cap** | Band pull-apart ×20 |
-| D3 | **Rear Delt Fly (Cable) 🔄** 🔒 | 13 · 13 · 15 · 15 (10) ×15/side, **@7** | Posterior cuff shares load off two torn anterior tendons | Rear Delt Fly (Machine) 100 |
+| D3 | **Chest Supported Y Raise (DB) 🔄** 🔒 | 15 flat (10) ×12, **@7** | Bench arch / scapular control → **lower traps** + rear delts. Chest down on an incline. Pinch → drop to a T. Logged 15×21 in July | Face Pull only |
+| D3 | **Chest-Supported Shrug (DB) 🆕** 🔒 | 55 · 55 · — · 60 (40) ×12/hand, @7 | **Try a new: traps** (3 working sets in 6 months, the least-trained muscle you can safely train). Upper back for the bench and the lockout. Face down on the same bench, **no standing axial load**. Logged under *Shrug (Dumbbell)*: you did 95×10 standing on 11-24 | Shrug (Cable), seated |
 | D4 | Hip Thrust (Smith) *(moved)* | 305 · 305 · 315 · 315 (255) ×8 | Glutes / lockout, after a moderate pull. You called 245 *"too easy"* and ran 315 @7–7.5 | Glute Bridge (Barbell) 225 |
 | D4 | **Seated Cable Row (V) 🔄** | 140 · 140 · 145 · 145 (120) ×12 | Mid-back. **You'd already swapped this in yourself** (*"120 too light"*, ran 145 @7). Torso upright, no swing | CS Incline Row (DB) 55. **Never barbell bent-over** |
 | D4 | Seated Calf Raise | 100 · 100 · 110 · 110 (90) ×12 | Calves. First cut D4 | Leg-press calf extension. **No standing/barbell calf raise** |
 
 🔒 = pinned `hold` (deliberately under or off the log; the Saturday sync won't rebase it).
 
-**Core** (`core-every-day`): Side Plank · Pallof · Dead Bug · Bird Dog. **The W5-D1 decline crunch (as a side-plank
-sub) is out** — loaded lumbar flexion, still banned while the back is treated. Fallback is a Pallof press.
+**Core** (`core-every-day` + `core-rotation`: **2 of 4 rotate**, the other 2 progress). No ab wheel at your gym.
 
-### Rotation table (`scripts/review/rotation_check.py` — ✅ floor met, 4 rotations, 1 per day)
+| Day | Pattern | B7 | B8 | W1 → W4 (W5) | Why |
+|---|---|---|---|---|---|
+| D1 | Anti-lateral-flexion | Side Plank 40 s | Side Plank **held, progressed** | 60 s flat (45) | Written 40 s since B5; you've logged 67–80 s |
+| D2 | Anti-rotation | Pallof 20 | Pallof **held, progressed** | 20 · 20 · 25 · 25 (20) ×12 | 20 lb since B5 at @7–8 |
+| D3 | Anti-extension | Dead Bug ×10 | **Plank, RKC 🔄** | 20 · 20 · — · 25 (20) s | Max tension, not duration: you held 60 s regular planks in July |
+| D4 | Spine-neutral endurance | Bird Dog ×10 | **Reverse Plank 🔄 🆕** | 30 · 30 · 30 · 40 (30) s | Posterior-chain isometric, spine neutral. Never logged. Bird dog stays in the pre-squat prep |
 
-| Day | Out | In | Target | Why |
+**Still out:** decline crunch and any loaded lumbar flexion, hanging leg raise (hip flexors on L1–L5).
+
+### Rotation table (`scripts/review/rotation_check.py`, tightened 2026-12-05: ✅ 4 real rotations, 1 per day · 2 core · try-a-new)
+
+**Regenerated 2026-12-05.** The first draft "passed" with 4 rotations, but two of them were a handle change
+(bar → rope pushdown, pec deck → cable reverse fly), and the fly and lateral raise were already cables in B7 W3.
+Real count: 2. Core: unchanged since B5. That's fixed below, and the check now refuses it (`accessory-rotation`,
+`core-rotation`).
+
+| Day | Out (B7) | In (B8) | Target | What actually changes |
 |---|---|---|---|---|
-| D1 | Tricep Pushdown (bar) | **Triceps Rope Pushdown** | triceps | Same target, new attachment; keeps the cable pair with the fly |
-| D2 | Seated Leg Curl | **Lying Leg Curl (Machine)** | hamstrings | Seated has run since B5; new hip angle |
-| D3 | Reverse Pec Deck (machine) | **Rear Delt Reverse Fly (Cable)** | rear delts | New implement — and it creates a legal cable pair with the Face Pull, which buys back time |
-| D4 | CS Incline Row (DB) | **Seated Cable Row – V Grip** | mid-back | Your own swap in W3/W4, made official |
+| D1 | Tricep Pushdown | **Triceps Kickback (Cable)** | triceps | New movement: triceps loaded short, shoulder extended. Never logged |
+| D2 | Seated Leg Curl | **Lying Leg Curl (Machine)** | hamstrings | Hip angle: hamstrings trained shorter. Seated has run since B5 |
+| D3 | Reverse Pec Deck | **Chest Supported Y Raise (DB)** | shoulders / lower traps | New movement and plane: Y overhead line, prone, scapular depression |
+| D4 | CS Incline Row (DB) | **Seated Cable Row – V Grip** | mid-back | Upright and cable, not prone DB. Your own W3/W4 swap |
 
-**Expansion** (`accessory-rotation`): **Hip Abduction (Machine) → glute medius**, the one group nothing in the
-program touches. Honest label: it's a *re-entry* (22 sessions, two off-plan in B7), not a never-done movement. I
-didn't find a genuinely new movement that's safe on both elbows, the shoulder and the back without inventing
-one. If you want a true novelty, tell me the muscle and I'll find it.
-**Moved, not rotated**: Hip Thrust D2 → D4 (Tuesday carries the Paused Sumo now). **Dropped**: Hip Adduction —
-in a moderate-sumo block the adductors get sumo, paused sumo and a heavy low-bar squat.
-**Not added**: the DB shrug you did off-plan on W4-D2 — standing axial compression, same reason as the calf-raise
-ban. Ask if you want traps trained and I'll find a seated/cable option.
+**Try a new** (`accessory-rotation`, now enforced): **Chest-Supported Shrug → traps.** From the log, the
+least-trained groups in the 180 days before B8: forearms 0, neck 0, **traps 3**, abductors 5. **Traps** are the
+pick, for upper-back tightness on the bench and the deadlift lockout. **Forearms wait:** the left elbow pain is
+lateral, which is the wrist-extensor origin; ask on 12-18 first. **Neck** carries little over to the Big 5.
+Hip Abduction (abductors) also covers a neglected group, but it's a re-entry, so it doesn't count as the new one.
+**Not rotated, carried:** Cable Fly Crossovers and Cable Lateral Raise (both already cables since B7 W3), Iso-Lateral
+Row, Straight-Arm PD, Landmine, Lat Pulldown, Leg Extension, Face Pull, Hip Thrust (moved D2 → D4), Calf Raise.
+**Dropped:** Hip Adduction. In a moderate-sumo block the adductors get sumo, paused sumo and a heavy low-bar
+squat.
 
 ### ⚠️ One thing that brushes your rule
 
-*"Don't adjust the number of accessories per day."* Accessory counts are **unchanged on every day** (D1 3 · D2 5 ·
-D3 4 · D4 3). But **D2 gains a barbell secondary** (Paused Sumo, 3 sets) — your own request, and it makes D2 the
+*"Don't adjust the number of accessories per day."* Counts are unchanged on D1 (3), D2 (5) and D4 (3). **D3 goes
+4 → 5**: the shrug is the try-a-new and has no slot to replace. It's supersetted with the Y raise on the same
+incline bench, so it costs ~3 minutes. If you'd rather hold D3 at 4, the shrug comes out and Hip Abduction
+stands as the neglected-muscle pick (a re-entry, not a new movement). But **D2 gains a barbell secondary** (Paused Sumo, 3 sets) — your own request, and it makes D2 the
 longest day (~25 working sets). First cut on D2 is the Landmine Press. **W3 is the exception, on purpose**: D3 is
-dropped and its dip, face pull and rear-delt fly move to D2.
+dropped and its dip and face pull move to D2.
 
 ### Muscle coverage audit (`muscle-coverage-audit`)
 
@@ -308,22 +325,23 @@ dropped and its dip, face pull and rear-delt fly move to D2.
 | Quads | Squat (D1) · Leg Ext (D3) | Lats | Pull-up · Straight-Arm PD (D2) · Lat Pulldown (D3) |
 | Hamstrings | Lying Leg Curl (D2) · sumo · paused sumo | Mid-back | Iso-Lateral Row (D1) · Seated Cable Row (D4) |
 | Glutes | Hip Thrust (D4) · squat · sumo | **Glute med** | **Hip Abduction (D2)** — new coverage |
-| Erectors | Squat · sumo · **paused sumo** · Bird Dog | Front delts | Landmine (D2) · all pressing |
+| Erectors | Squat · sumo · **paused sumo** · Reverse Plank | Front delts | Landmine (D2) · all pressing |
 | Chest | Comp Bench ×2 · Fly (D1) · Dip · 3ct Pause | Lateral delts | Lateral Raise (D2) |
-| Triceps | Rope Pushdown (D1) · Dip · all benching | Rear delts | Face Pull · Rear Delt Fly (D3) |
+| Triceps | **Kickback (D1)** · Dip · all benching | Rear delts | Face Pull · Y Raise (D3) |
 | Calves | Seated Calf Raise (D4) | Biceps | Pull-up + rows — **no direct work, by decision (elbows)** |
 | Adductors | Sumo · paused sumo · low-bar squat — **no direct work, by decision** | Core | All four days, four patterns |
+| **Traps** | **CS Shrug (D3)** · Y Raise (lower) — **new coverage** | | |
 
 **Per day (`whole-body-every-day`)** — lower · push · pull · core:
 
 | Day | Lower | Push | Pull | Core |
 |---|---|---|---|---|
-| D1 | **Squat** | **Bench** · Fly · Pushdown | Iso-Lateral Row | Side Plank |
+| D1 | **Squat** | **Bench** · Fly · Kickback | Iso-Lateral Row | Side Plank |
 | D2 | **Paused Sumo** · Leg Curl · Hip Abduction | Landmine · Lateral Raise | **Pull-up** · Straight-Arm PD | Pallof |
-| D3 | Leg Extension | **Dip** · 3ct Pause Bench | Pulldown · Face Pull · Rear Delt Fly | Dead Bug |
-| D4 | **Sumo** · Hip Thrust · Calf | **Bench (6s)** | Seated Cable Row | Bird Dog |
+| D3 | Leg Extension | **Dip** · 3ct Pause Bench | Pulldown · Face Pull · Y Raise · Shrug | Plank |
+| D4 | **Sumo** · Hip Thrust · Calf | **Bench (6s)** | Seated Cable Row | Reverse Plank |
 
-*(W3 D2: Leg Curl · Dip + Lateral Raise · Pull-up + SAPD + Face Pull + Rear Delt Fly · Pallof — still whole-body.)*
+*(W3 D2: Leg Curl · Dip + Lateral Raise · Pull-up + SAPD + Face Pull · Pallof — still whole-body.)*
 
 ---
 
@@ -331,7 +349,7 @@ dropped and its dip, face pull and rear-delt fly move to D2.
 
 Pinned: **every sumo set** (moderate band, 50 lb under the log on purpose), **every pull-up set** (absolute cap),
 **Paused Sumo** and **3ct Pause Bench** (stale anchors), **Iso-Lateral Row** (protects Tuesday), **Landmine,
-Face Pull, Rear Delt Fly** (shoulder @7 caps), **Lying Leg Curl** (stale anchor). **The travel-day dumbbell lifts** (F1/F2) too:
+Face Pull, Y Raise** (shoulder @7 caps), **Triceps Kickback** and **CS Shrug** (first exposures; the shrug is logged under the standing template, so the sync would rebase it to 95), **Lying Leg Curl** (stale anchor). **The travel-day dumbbell lifts** (F1/F2) too:
 the 50 lb rack sets those loads, not the log. The cable lifts on F2 are the block's own names, so they are **not**
 pinned (a pin there would freeze them for all five weeks).
 
