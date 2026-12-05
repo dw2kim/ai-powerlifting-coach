@@ -73,7 +73,7 @@
           "name": "Low-bar Squat",
           "tier": "primary",
           "display_load": "405 -> 425",
-          "notes": "W1 - SQUAT IS THE BLOCK, and it goes FIRST on D1. Floor 405x3, work up to @7, LID 425. Take the heaviest triple at or under @7 and stop. Above the floor is not creep; above the lid IS - and it costs next week's range. Backoffs 4x4 @ 335, keyed off the floor, not off what you reached. Climb in 10s. Depth every rep - you flagged depth at 445 in B1. Hard stops: leg symptoms, night/rest pain, pain not settling in 24 h -> axial work stops. Sore steps down: 1 = skip the top set, 2 in a row = back-off loads, 3 in a row = stop. Back: tell me only if it's tight or sore (back-check-by-exception).",
+          "notes": "• App shows the LID: 425x3. Aim for it\n• Stop at @7, even under the lid\n• Bad day: floor 405x3. Climb in 10s\n• Over the lid = creep, and it costs next week's range\n• Backoffs 4x4 @ 335 (off the floor)\n• Depth every rep\n• Sore: 1 = skip top set · 2 in a row = back-offs only · 3 in a row = stop\n• Hard stop: leg symptoms, night/rest pain, pain lasting 24 h\n• Back: tell me only if it's tight or sore",
           "sets": [
             {
               "type": "warmup",
@@ -91,8 +91,13 @@
               "reps": 3
             },
             {
-              "type": "normal",
+              "type": "warmup",
               "weight_kg": 183.7051283214341,
+              "reps": 1
+            },
+            {
+              "type": "normal",
+              "weight_kg": 192.77698651014688,
               "reps": 3,
               "rpe": 7
             },
@@ -126,7 +131,7 @@
           "name": "Comp Bench",
           "tier": "primary",
           "display_load": "255 -> 265",
-          "notes": "W1 - HEAVY BENCH, SECOND on D1 this block (after the squat - the heavy lift of the block gets the fresh body; in B7 that was the bench). Floor 255x3, work up to @7.5, LID 265. @8 is a STOP, not a target to beat: B7 logged @9 twice (275x3 W2, 285x2 W4), and the shoulder's RPE 9 cap is structural. PAUSE EVERY REP on the chest - your own W3 note: 'I should really pause at the bottom, felt like I was rushing'. No rest-pause: the W4 285 double had a minute between reps, which makes it two singles. If rep 2 needs a reset, the set is over. Backoffs 4x4 @ 215. Shoulder <=3/10 every rep. Arch and upper back stay set.",
+          "notes": "• App shows the LID: 265x3. Aim for it\n• Stop at @7.5, even under the lid. Never @9\n• Bad day: floor 255x3\n• Pause EVERY rep on the chest\n• No rest-pause: a reset between reps ends the set\n• Backoffs 4x4 @ 215 (off the floor)\n• Shoulder ≤3/10 every rep. Arch + upper back set",
           "sets": [
             {
               "type": "warmup",
@@ -145,7 +150,7 @@
             },
             {
               "type": "normal",
-              "weight_kg": 115.66619190608813,
+              "weight_kg": 120.20212100044454,
               "reps": 3,
               "rpe": 7.5
             },
@@ -283,7 +288,7 @@
           "display_load": "BW+65",
           "hold": true,
           "hold_reason": "Absolute-load cap: BOTH elbows (pain on loaded flexion, unexamined) + shares D2 with the Paused Sumo (CLAUDE.md deadlift + pull-up overlap). Tops at BW+90.",
-          "notes": "W1 - FIXED BW+65x4, backoffs 3x5 @ BW+45. Absolute load, not RPE - cap-is-a-target stays suspended for this lift. FIRST on D2, before the Paused Sumo. Grip: wider than shoulder, pronated - NOT the neutral bar. Your B7 finding stands: straps (cobra grip) cut the elbow pain, so use them. Any pain DURING a set ends the exercise for the day. Chin over the bar every rep.",
+          "notes": "• FIXED BW+65x4, backoffs 3x5 @ BW+45\n• Load, not RPE\n• Wide pronated grip, NOT the neutral bar\n• Cobra straps on (your B7 elbow fix)\n• Pain DURING a set ends it for the day\n• Chin over the bar every rep",
           "sets": [
             {
               "type": "warmup",
@@ -327,8 +332,18 @@
           "display_load": "275",
           "hold": true,
           "hold_reason": "Stale anchor (last trained Apr 2026, pre-treatment) + fixed-load axial variant at @7 (axial-variant-weekly). Deliberately under the log; the sync must not rebase it.",
-          "notes": "W1 - AXIAL VARIANT (axial-variant-weekly; your pick for the heavy-squat block). 275x3 x3, FIXED, @7 cap, never a peak. Pause 2 s just ABOVE THE KNEE - the hitch position - then finish tall. Second on D2, after the pull-up. Stale anchor (115 sessions, but last trained Apr 2026 at 405-435 and before the back went under treatment): it opens well under that and the log re-establishes it (secondary-first-exposure). Straps optional. If the back is sore after Monday's squat, skip it today and tell me.",
+          "notes": "• FIXED 275x3 x3, @7 cap, never a peak\n• Pause 2 s just above the knee, then finish tall\n• Straps optional\n• Back sore after Monday's squat → skip it, tell me\n• Opens under the stale anchor (Apr 2026, 405–435)",
           "sets": [
+            {
+              "type": "warmup",
+              "weight_kg": 61.235042773811365,
+              "reps": 8
+            },
+            {
+              "type": "warmup",
+              "weight_kg": 102.05840462301894,
+              "reps": 2
+            },
             {
               "type": "normal",
               "weight_kg": 124.73805009480093,
@@ -500,7 +515,7 @@
           "name": "Weighted Dip",
           "tier": "primary",
           "display_load": "BW+90",
-          "notes": "W1 - BW+90x5 @7, backoffs 3x5 @ BW+75. DEPTH BEFORE LOAD - stop above the pinch every rep.",
+          "notes": "• BW+90x5 @7, backoffs 3x5 @ BW+75\n• Depth before load: stop above the pinch",
           "sets": [
             {
               "type": "warmup",
@@ -544,8 +559,18 @@
           "display_load": "215",
           "hold": true,
           "hold_reason": "Stale anchor (last Feb 2026): opens under it.",
-          "notes": "W1 - ROTATED IN (Spoto -> 3ct Pause Bench, secondary-rotation). 215x3 x3, @7.5 cap. Three-count pause ON the chest, dead still, then press. This is your own W3 note turned into a lift: you rush the pause, and the W4 285 needed a minute between reps out of fear. A long pause makes the bottom position familiar. Stale anchor (97 sessions, last Feb 2026, 225-245), so it opens under it.",
+          "notes": "• 215x3 x3, @7.5 cap\n• 3-count pause ON the chest, dead still, then press\n• Your W3 note as a lift: you rush the pause\n• Opens under the stale anchor (Feb 2026, 225–245)",
           "sets": [
+            {
+              "type": "warmup",
+              "weight_kg": 61.235042773811365,
+              "reps": 8
+            },
+            {
+              "type": "warmup",
+              "weight_kg": 83.91468824559335,
+              "reps": 2
+            },
             {
               "type": "normal",
               "weight_kg": 97.52247552866254,
@@ -696,7 +721,7 @@
           "display_load": "345",
           "hold": true,
           "hold_reason": "MODERATE sumo this block (alternating-axial-emphasis + sumo-skill-lift): fixed band 345-375, gated +10/week, under sumo-back-cap's 405 ceiling. Deliberately below the log (B7 reached 415). The sync must not rebase it.",
-          "notes": "W1 - MODERATE SUMO (alternating-axial-emphasis: B8 is the squat's block). 345x3, FIXED, @7 cap - no range, no lid, no 'feels light'. Backoffs 3x3 @ 315. Opens at ~85% of B7's 405 ceiling, climbs +10/week, each step gated on the LOG: last week's sumo top set at or under @7 and no `tight`/`sore` reported -> next step; otherwise repeat this load (back-check-by-exception: silence = fine, so the RPE is the gate). Why fixed, and why it's written this firmly: B7's sumo went 405 against a 395 lid in W3 and 415 against the 405 HARD ceiling in W4, with no back checks logged after W1. 405 stays the ceiling through B8 (sumo-back-cap); B9 re-opens it as a ladder FROM 405, not from 415. Sumo goes FIRST on D4. Tall lockout, no hitch. Any rounding or bar-speed loss -> rack it.",
+          "notes": "• FIXED 345x3, @7 cap. No range, no lid\n• Backoffs 3x3 @ 315\n• Next week +10 only if this top set is ≤@7 and no tight/sore\n• RATE THE TOP SET. Blank RPE = repeat the load\n• 405 stays the ceiling all block (B7 went to 415)\n• Tall lockout, no hitch\n• Rounding or bar-speed loss → rack it",
           "sets": [
             {
               "type": "warmup",
@@ -743,7 +768,7 @@
           "name": "Comp Bench",
           "tier": "primary",
           "display_load": "215",
-          "notes": "W1 - SECOND COMP-BENCH EXPOSURE (kept from B7 - it's the first input that moved your bench in four blocks). 215x6 x4, FIXED, @7 ceiling - B7's last sets drifted to @8-8.5. Position, not load: rep 6 looks like rep 1, arch and upper back set. If the arch collapses, the set is over even if the reps are there. Bench goes AFTER sumo today.",
+          "notes": "• FIXED 215x6 x4, @7 ceiling\n• Position, not load: rep 6 looks like rep 1\n• Arch collapses → the set is over",
           "sets": [
             {
               "type": "warmup",
@@ -882,7 +907,7 @@
           "name": "Low-bar Squat",
           "tier": "primary",
           "display_load": "415 -> 435",
-          "notes": "W2 - SQUAT IS THE BLOCK, and it goes FIRST on D1. Floor 415x3, work up to @7.5, LID 435. Take the heaviest triple at or under @7.5 and stop. Above the floor is not creep; above the lid IS - and it costs next week's range. Backoffs 4x4 @ 345, keyed off the floor, not off what you reached. Climb in 10s. Depth every rep - you flagged depth at 445 in B1. Hard stops: leg symptoms, night/rest pain, pain not settling in 24 h -> axial work stops. Sore steps down: 1 = skip the top set, 2 in a row = back-off loads, 3 in a row = stop. Back: tell me only if it's tight or sore (back-check-by-exception).",
+          "notes": "• App shows the LID: 435x3. Aim for it\n• Stop at @7.5, even under the lid\n• Bad day: floor 415x3. Climb in 10s\n• Over the lid = creep, and it costs next week's range\n• Backoffs 4x4 @ 345 (off the floor)\n• Depth every rep\n• Sore: 1 = skip top set · 2 in a row = back-offs only · 3 in a row = stop\n• Hard stop: leg symptoms, night/rest pain, pain lasting 24 h\n• Back: tell me only if it's tight or sore",
           "sets": [
             {
               "type": "warmup",
@@ -900,8 +925,13 @@
               "reps": 3
             },
             {
+              "type": "warmup",
+              "weight_kg": 183.7051283214341,
+              "reps": 1
+            },
+            {
               "type": "normal",
-              "weight_kg": 188.2410574157905,
+              "weight_kg": 197.31291560450327,
               "reps": 3,
               "rpe": 7.5
             },
@@ -935,7 +965,7 @@
           "name": "Comp Bench",
           "tier": "primary",
           "display_load": "265 -> 275",
-          "notes": "W2 - HEAVY BENCH, SECOND on D1 this block (after the squat - the heavy lift of the block gets the fresh body; in B7 that was the bench). Floor 265x3, work up to @8, LID 275. @8 is a STOP, not a target to beat: B7 logged @9 twice (275x3 W2, 285x2 W4), and the shoulder's RPE 9 cap is structural. PAUSE EVERY REP on the chest - your own W3 note: 'I should really pause at the bottom, felt like I was rushing'. No rest-pause: the W4 285 double had a minute between reps, which makes it two singles. If rep 2 needs a reset, the set is over. Backoffs 4x4 @ 225. Shoulder <=3/10 every rep. Arch and upper back stay set.",
+          "notes": "• App shows the LID: 275x3. Aim for it\n• Stop at @8, even under the lid. Never @9\n• Bad day: floor 265x3\n• Pause EVERY rep on the chest\n• No rest-pause: a reset between reps ends the set\n• Backoffs 4x4 @ 225 (off the floor)\n• Shoulder ≤3/10 every rep. Arch + upper back set",
           "sets": [
             {
               "type": "warmup",
@@ -954,7 +984,7 @@
             },
             {
               "type": "normal",
-              "weight_kg": 120.20212100044454,
+              "weight_kg": 124.73805009480093,
               "reps": 3,
               "rpe": 8
             },
@@ -1092,7 +1122,7 @@
           "display_load": "BW+75",
           "hold": true,
           "hold_reason": "Absolute-load cap: BOTH elbows (pain on loaded flexion, unexamined) + shares D2 with the Paused Sumo (CLAUDE.md deadlift + pull-up overlap). Tops at BW+90.",
-          "notes": "W2 - FIXED BW+75x3, backoffs 3x5 @ BW+50. Absolute load, not RPE - cap-is-a-target stays suspended for this lift. FIRST on D2, before the Paused Sumo. Grip: wider than shoulder, pronated - NOT the neutral bar. Your B7 finding stands: straps (cobra grip) cut the elbow pain, so use them. Any pain DURING a set ends the exercise for the day. Chin over the bar every rep.",
+          "notes": "• FIXED BW+75x3, backoffs 3x5 @ BW+50\n• Load, not RPE\n• Wide pronated grip, NOT the neutral bar\n• Cobra straps on (your B7 elbow fix)\n• Pain DURING a set ends it for the day\n• Chin over the bar every rep",
           "sets": [
             {
               "type": "warmup",
@@ -1136,8 +1166,18 @@
           "display_load": "285",
           "hold": true,
           "hold_reason": "Stale anchor (last trained Apr 2026, pre-treatment) + fixed-load axial variant at @7 (axial-variant-weekly). Deliberately under the log; the sync must not rebase it.",
-          "notes": "W2 - AXIAL VARIANT (axial-variant-weekly; your pick for the heavy-squat block). 285x3 x3, FIXED, @7 cap, never a peak. Pause 2 s just ABOVE THE KNEE - the hitch position - then finish tall. Second on D2, after the pull-up. Stale anchor (115 sessions, but last trained Apr 2026 at 405-435 and before the back went under treatment): it opens well under that and the log re-establishes it (secondary-first-exposure). Straps optional. If the back is sore after Monday's squat, skip it today and tell me.",
+          "notes": "• FIXED 285x3 x3, @7 cap, never a peak\n• Pause 2 s just above the knee, then finish tall\n• Straps optional\n• Back sore after Monday's squat → skip it, tell me",
           "sets": [
+            {
+              "type": "warmup",
+              "weight_kg": 61.235042773811365,
+              "reps": 8
+            },
+            {
+              "type": "warmup",
+              "weight_kg": 102.05840462301894,
+              "reps": 3
+            },
             {
               "type": "normal",
               "weight_kg": 129.27397918915733,
@@ -1309,7 +1349,7 @@
           "name": "Weighted Dip",
           "tier": "primary",
           "display_load": "BW+115 -> BW+125",
-          "notes": "W2 DIP PEAK (moved up from W3 - W3 is the holiday week and the dip rides Tuesday, after the pull-up). Floor BW+115x3, work up to @8, LID BW+125. You did BW+110x3 @6 in B7 W3, so the reserve is real. Backoffs 3x5 @ BW+90. DEPTH BEFORE LOAD - stop above the pinch every rep (AC joint + bursa live at the bottom). The shot is tomorrow morning; a dip peak the day before is fine - pain >3/10 at the bottom ends it, as always.",
+          "notes": "• PEAK. App shows the LID: BW+125x3. Aim for it\n• Stop at @8, even under the lid\n• Bad day: floor BW+115x3\n• B7: BW+110x3 @6. The reserve is real\n• Backoffs 3x5 @ BW+90\n• Depth before load: stop above the pinch\n• Pain >3/10 at the bottom ends it\n• Shot is tomorrow. A peak today is fine",
           "sets": [
             {
               "type": "warmup",
@@ -1323,7 +1363,7 @@
             },
             {
               "type": "normal",
-              "weight_kg": 52.16318458509857,
+              "weight_kg": 56.69911367945497,
               "reps": 3,
               "rpe": 8
             },
@@ -1352,8 +1392,18 @@
           "tier": "secondary",
           "display_load": "215",
           "hold": false,
-          "notes": "W2 - ROTATED IN (Spoto -> 3ct Pause Bench, secondary-rotation). 215x3 x3, @7.5 cap. Three-count pause ON the chest, dead still, then press. This is your own W3 note turned into a lift: you rush the pause, and the W4 285 needed a minute between reps out of fear. A long pause makes the bottom position familiar. Stale anchor (97 sessions, last Feb 2026, 225-245), so it opens under it. HOLDS in W2 at 215: the dip peaks earlier in this session.",
+          "notes": "• 215x3 x3, @7.5 cap\n• 3-count pause ON the chest, dead still, then press\n• Your W3 note as a lift: you rush the pause\n• Holds at 215: the dip peaked earlier today",
           "sets": [
+            {
+              "type": "warmup",
+              "weight_kg": 61.235042773811365,
+              "reps": 8
+            },
+            {
+              "type": "warmup",
+              "weight_kg": 83.91468824559335,
+              "reps": 2
+            },
             {
               "type": "normal",
               "weight_kg": 97.52247552866254,
@@ -1504,7 +1554,7 @@
           "display_load": "355",
           "hold": true,
           "hold_reason": "MODERATE sumo this block (alternating-axial-emphasis + sumo-skill-lift): fixed band 345-375, gated +10/week, under sumo-back-cap's 405 ceiling. Deliberately below the log (B7 reached 415). The sync must not rebase it.",
-          "notes": "W2 - MODERATE SUMO (alternating-axial-emphasis: B8 is the squat's block). 355x3, FIXED, @7 cap - no range, no lid, no 'feels light'. Backoffs 3x3 @ 325. Opens at ~85% of B7's 405 ceiling, climbs +10/week, each step gated on the LOG: last week's sumo top set at or under @7 and no `tight`/`sore` reported -> next step; otherwise repeat this load (back-check-by-exception: silence = fine, so the RPE is the gate). Why fixed, and why it's written this firmly: B7's sumo went 405 against a 395 lid in W3 and 415 against the 405 HARD ceiling in W4, with no back checks logged after W1. 405 stays the ceiling through B8 (sumo-back-cap); B9 re-opens it as a ladder FROM 405, not from 415. Sumo goes FIRST on D4. Tall lockout, no hitch. Any rounding or bar-speed loss -> rack it. CLINIC: the December shot is LATER TODAY (Fri 12-18, the last one). Pull at 6 am BEFORE it, as always - and the rest of the day is the clinic's.",
+          "notes": "• FIXED 355x3, @7 cap. No range, no lid\n• Backoffs 3x3 @ 325\n• Next week +10 only if this top set is ≤@7 and no tight/sore\n• RATE THE TOP SET. Blank RPE = repeat the load\n• 405 stays the ceiling all block (B7 went to 415)\n• Tall lockout, no hitch\n• Rounding or bar-speed loss → rack it\n• Shot later today (Fri 12-18, the last). Pull at 6 am, before it",
           "sets": [
             {
               "type": "warmup",
@@ -1551,7 +1601,7 @@
           "name": "Comp Bench",
           "tier": "primary",
           "display_load": "220",
-          "notes": "W2 - SECOND COMP-BENCH EXPOSURE (kept from B7 - it's the first input that moved your bench in four blocks). 220x6 x4, FIXED, @7 ceiling - B7's last sets drifted to @8-8.5. Position, not load: rep 6 looks like rep 1, arch and upper back set. If the arch collapses, the set is over even if the reps are there. Bench goes AFTER sumo today.",
+          "notes": "• FIXED 220x6 x4, @7 ceiling\n• Position, not load: rep 6 looks like rep 1\n• Arch collapses → the set is over",
           "sets": [
             {
               "type": "warmup",
@@ -1690,7 +1740,7 @@
           "name": "Low-bar Squat",
           "tier": "primary",
           "display_load": "430 (floor only)",
-          "notes": "W3 - SQUAT, FLOOR ONLY THIS WEEK. 430x3 @<=8 and stop - no work-up, no lid. POST-SHOT WINDOW: the December shot is Fri 12-18 (the LAST one of the series). This squat is ~66 h after it - inside the 72 h window, so FLOOR ONLY: 430x3 and stop, no range, no lid (masked-pain-load-cap). The anaesthetic/steroid can mask what the back would normally tell you. Backoffs 4x4 @ 355. Depth every rep. Hard stops as always: leg symptoms, night/rest pain, pain not settling in 24 h -> axial work stops. Sore steps down (1: skip top set, 2: back-offs, 3: stop). Back: tell me only if it's tight or sore (back-check-by-exception). HOLIDAY WEEK: 3-day powerlifting week, Mon/Tue/Wed (you're away Dec 24-26). D3 is dropped, not moved: its dip comes to Tuesday, its 3ct pause bench and lat/quad work skip a week.",
+          "notes": "• FLOOR ONLY: 430x3 @≤8 and stop. No work-up, no lid\n• ~66 h after the last shot (Fri 12-18): inside the 72 h window\n• Backoffs 4x4 @ 355\n• Depth every rep\n• Sore: 1 = skip top set · 2 in a row = back-offs only · 3 in a row = stop\n• Hard stop: leg symptoms, night/rest pain, pain lasting 24 h\n• Back: tell me only if it's tight or sore\n• Holiday week: Mon/Tue/Wed. D3 dropped, its dip moves to Tue",
           "sets": [
             {
               "type": "warmup",
@@ -1748,7 +1798,7 @@
           "name": "Comp Bench",
           "tier": "primary",
           "display_load": "270 -> 285",
-          "notes": "W3 - HEAVY BENCH, SECOND on D1 this block (after the squat - the heavy lift of the block gets the fresh body; in B7 that was the bench). Floor 270x2, work up to @8, LID 285. @8 is a STOP, not a target to beat: B7 logged @9 twice (275x3 W2, 285x2 W4), and the shoulder's RPE 9 cap is structural. PAUSE EVERY REP on the chest - your own W3 note: 'I should really pause at the bottom, felt like I was rushing'. No rest-pause: the W4 285 double had a minute between reps, which makes it two singles. If rep 2 needs a reset, the set is over. Backoffs 4x4 @ 225. Shoulder <=3/10 every rep. Arch and upper back stay set.",
+          "notes": "• App shows the LID: 285x2. Aim for it\n• Stop at @8, even under the lid. Never @9\n• Bad day: floor 270x2\n• Pause EVERY rep on the chest\n• No rest-pause: a reset between reps ends the set\n• Backoffs 4x4 @ 225 (off the floor)\n• Shoulder ≤3/10 every rep. Arch + upper back set",
           "sets": [
             {
               "type": "warmup",
@@ -1758,16 +1808,16 @@
             {
               "type": "warmup",
               "weight_kg": 83.91468824559335,
-              "reps": 3
+              "reps": 5
             },
             {
               "type": "warmup",
               "weight_kg": 102.05840462301894,
-              "reps": 2
+              "reps": 3
             },
             {
               "type": "normal",
-              "weight_kg": 122.47008554762273,
+              "weight_kg": 129.27397918915733,
               "reps": 2,
               "rpe": 8
             },
@@ -1906,7 +1956,7 @@
           "display_load": "BW+85",
           "hold": true,
           "hold_reason": "Absolute-load cap: BOTH elbows (pain on loaded flexion, unexamined) + shares D2 with the Paused Sumo (CLAUDE.md deadlift + pull-up overlap). Tops at BW+90.",
-          "notes": "W3 - FIXED BW+85x3, backoffs 3x5 @ BW+50. Absolute load, not RPE - cap-is-a-target stays suspended for this lift. FIRST on D2, before the Paused Sumo. Grip: wider than shoulder, pronated - NOT the neutral bar. Your B7 finding stands: straps (cobra grip) cut the elbow pain, so use them. Any pain DURING a set ends the exercise for the day. Chin over the bar every rep. HOLIDAY WEEK: no Paused Sumo today - the WEIGHTED DIP follows the pull-up instead (D3 is dropped). Tomorrow is sumo, so grip and lats: backoffs end the pull work, no extra lat sets.",
+          "notes": "• FIXED BW+85x3, backoffs 3x5 @ BW+50\n• Load, not RPE\n• Wide pronated grip, NOT the neutral bar\n• Cobra straps on (your B7 elbow fix)\n• Pain DURING a set ends it for the day\n• Chin over the bar every rep\n• Holiday: the dip follows today, no Paused Sumo\n• No extra lat sets: sumo is tomorrow",
           "sets": [
             {
               "type": "warmup",
@@ -1948,7 +1998,7 @@
           "name": "Weighted Dip",
           "tier": "primary",
           "display_load": "BW+100",
-          "notes": "W3 - BW+100x5 @7.5, backoffs 3x5 @ BW+80. DEPTH BEFORE LOAD - stop above the pinch every rep. HOLIDAY WEEK: on TUESDAY, second after the pull-up (D3 is dropped). Holds at BW+100 - Monday's heavy bench is 24 h old.",
+          "notes": "• BW+100x5 @7.5, backoffs 3x5 @ BW+80\n• Depth before load: stop above the pinch\n• Holiday: Tuesday, after the pull-up\n• Holds: Monday's heavy bench is 24 h old",
           "sets": [
             {
               "type": "warmup",
@@ -2143,7 +2193,7 @@
           "display_load": "365",
           "hold": true,
           "hold_reason": "MODERATE sumo this block (alternating-axial-emphasis + sumo-skill-lift): fixed band 345-375, gated +10/week, under sumo-back-cap's 405 ceiling. Deliberately below the log (B7 reached 415). The sync must not rebase it.",
-          "notes": "W3 - MODERATE SUMO (alternating-axial-emphasis: B8 is the squat's block). 365x3, FIXED, @7 cap - no range, no lid, no 'feels light'. Backoffs 3x3 @ 335. Opens at ~85% of B7's 405 ceiling, climbs +10/week, each step gated on the LOG: last week's sumo top set at or under @7 and no `tight`/`sore` reported -> next step; otherwise repeat this load (back-check-by-exception: silence = fine, so the RPE is the gate). Why fixed, and why it's written this firmly: B7's sumo went 405 against a 395 lid in W3 and 415 against the 405 HARD ceiling in W4, with no back checks logged after W1. 405 stays the ceiling through B8 (sumo-back-cap); B9 re-opens it as a ladder FROM 405, not from 415. Sumo goes FIRST on D4. Tall lockout, no hitch. Any rounding or bar-speed loss -> rack it. WEDNESDAY Dec 23 this week (holiday: 3-day week Mon/Tue/Wed). Two days after Monday's squat instead of four. If the back is anything but fine by Wednesday morning, say so and pull 355 instead of 365.",
+          "notes": "• FIXED 365x3, @7 cap. No range, no lid\n• Backoffs 3x3 @ 335\n• Next week +10 only if this top set is ≤@7 and no tight/sore\n• RATE THE TOP SET. Blank RPE = repeat the load\n• 405 stays the ceiling all block (B7 went to 415)\n• Tall lockout, no hitch\n• Rounding or bar-speed loss → rack it\n• Wednesday Dec 23: two days after the squat, not four\n• Back not fine Wed morning → pull 355 instead",
           "sets": [
             {
               "type": "warmup",
@@ -2190,7 +2240,7 @@
           "name": "Comp Bench",
           "tier": "primary",
           "display_load": "225",
-          "notes": "W3 - SECOND COMP-BENCH EXPOSURE (kept from B7 - it's the first input that moved your bench in four blocks). 225x6 x3, FIXED, @7 ceiling - B7's last sets drifted to @8-8.5. Position, not load: rep 6 looks like rep 1, arch and upper back set. If the arch collapses, the set is over even if the reps are there. Bench goes AFTER sumo today. HOLIDAY WEEK: WEDNESDAY, the third pressing day running (Mon bench, Tue dip). 3 sets, not 4, and the @7 ceiling is hard - if set 2 reads @7.5, set 3 doesn't happen.",
+          "notes": "• FIXED 225x6 x3, @7 ceiling\n• Position, not load: rep 6 looks like rep 1\n• Arch collapses → the set is over\n• Holiday: Wednesday, third pressing day running\n• Set 2 reads @7.5 → no set 3",
           "sets": [
             {
               "type": "warmup",
@@ -2688,7 +2738,7 @@
           "name": "Low-bar Squat",
           "tier": "primary",
           "display_load": "440 -> 465",
-          "notes": "W4 - SQUAT IS THE BLOCK, and it goes FIRST on D1. Floor 440x3, work up to @8, LID 465. Take the heaviest triple at or under @8 and stop. Above the floor is not creep; above the lid IS - and it costs next week's range. Backoffs 3x4 @ 365, keyed off the floor, not off what you reached. Climb in 10s. Depth every rep - you flagged depth at 445 in B1. Hard stops: leg symptoms, night/rest pain, pain not settling in 24 h -> axial work stops. Sore steps down: 1 = skip the top set, 2 in a row = back-off loads, 3 in a row = stop. Back: tell me only if it's tight or sore (back-check-by-exception). PEAK - and also the bench peak, same session: this is a meet-order day (squat, then bench). The norm you're walking back to is 455-485; a 455-465 triple here is the target, not a PR attempt.",
+          "notes": "• App shows the LID: 465x3. Aim for it\n• Stop at @8, even under the lid\n• Bad day: floor 440x3. Climb in 10s\n• Over the lid = creep, and it costs next week's range\n• Backoffs 3x4 @ 365 (off the floor)\n• Depth every rep\n• Sore: 1 = skip top set · 2 in a row = back-offs only · 3 in a row = stop\n• Hard stop: leg symptoms, night/rest pain, pain lasting 24 h\n• Back: tell me only if it's tight or sore\n• PEAK: squat then bench, meet order. 455–465 is the target, not a PR",
           "sets": [
             {
               "type": "warmup",
@@ -2708,11 +2758,11 @@
             {
               "type": "warmup",
               "weight_kg": 183.7051283214341,
-              "reps": 1
+              "reps": 2
             },
             {
               "type": "normal",
-              "weight_kg": 199.5808801516815,
+              "weight_kg": 210.92070288757247,
               "reps": 3,
               "rpe": 8
             },
@@ -2740,7 +2790,7 @@
           "name": "Comp Bench",
           "tier": "primary",
           "display_load": "280 -> 295",
-          "notes": "W4 - HEAVY BENCH, SECOND on D1 this block (after the squat - the heavy lift of the block gets the fresh body; in B7 that was the bench). Floor 280x2, work up to @8, LID 295. @8 is a STOP, not a target to beat: B7 logged @9 twice (275x3 W2, 285x2 W4), and the shoulder's RPE 9 cap is structural. PAUSE EVERY REP on the chest - your own W3 note: 'I should really pause at the bottom, felt like I was rushing'. No rest-pause: the W4 285 double had a minute between reps, which makes it two singles. If rep 2 needs a reset, the set is over. Backoffs 3x4 @ 230. Shoulder <=3/10 every rep. Arch and upper back stay set. PEAK. The goal this block is B7's loads at @8, paused, after a heavy squat - that's real progress, not a repeat.",
+          "notes": "• App shows the LID: 295x2. Aim for it\n• Stop at @8, even under the lid. Never @9\n• Bad day: floor 280x2\n• Pause EVERY rep on the chest\n• No rest-pause: a reset between reps ends the set\n• Backoffs 3x4 @ 230 (off the floor)\n• Shoulder ≤3/10 every rep. Arch + upper back set\n• PEAK: B7's loads at @8, paused, after a heavy squat = progress",
           "sets": [
             {
               "type": "warmup",
@@ -2750,16 +2800,21 @@
             {
               "type": "warmup",
               "weight_kg": 83.91468824559335,
-              "reps": 3
+              "reps": 5
             },
             {
               "type": "warmup",
               "weight_kg": 102.05840462301894,
-              "reps": 2
+              "reps": 3
+            },
+            {
+              "type": "warmup",
+              "weight_kg": 124.73805009480093,
+              "reps": 1
             },
             {
               "type": "normal",
-              "weight_kg": 127.00601464197912,
+              "weight_kg": 133.80990828351372,
               "reps": 2,
               "rpe": 8
             },
@@ -2891,7 +2946,7 @@
           "display_load": "BW+90",
           "hold": true,
           "hold_reason": "Absolute-load cap: BOTH elbows (pain on loaded flexion, unexamined) + shares D2 with the Paused Sumo (CLAUDE.md deadlift + pull-up overlap). Tops at BW+90.",
-          "notes": "W4 - FIXED BW+90x3, backoffs 3x5 @ BW+55. Absolute load, not RPE - cap-is-a-target stays suspended for this lift. FIRST on D2, before the Paused Sumo. Grip: wider than shoulder, pronated - NOT the neutral bar. Your B7 finding stands: straps (cobra grip) cut the elbow pain, so use them. Any pain DURING a set ends the exercise for the day. Chin over the bar every rep. W4 tops at BW+90: over B7's 85, under B6's 95 - the elbows still decide this.",
+          "notes": "• FIXED BW+90x3, backoffs 3x5 @ BW+55\n• Load, not RPE\n• Wide pronated grip, NOT the neutral bar\n• Cobra straps on (your B7 elbow fix)\n• Pain DURING a set ends it for the day\n• Chin over the bar every rep\n• BW+90: over B7, under B6. The elbows decide",
           "sets": [
             {
               "type": "warmup",
@@ -2940,8 +2995,18 @@
           "display_load": "285",
           "hold": true,
           "hold_reason": "Stale anchor (last trained Apr 2026, pre-treatment) + fixed-load axial variant at @7 (axial-variant-weekly). Deliberately under the log; the sync must not rebase it.",
-          "notes": "W4 - AXIAL VARIANT (axial-variant-weekly; your pick for the heavy-squat block). 285x3 x3, FIXED, @7 cap, never a peak. Pause 2 s just ABOVE THE KNEE - the hitch position - then finish tall. Second on D2, after the pull-up. Stale anchor (115 sessions, but last trained Apr 2026 at 405-435 and before the back went under treatment): it opens well under that and the log re-establishes it (secondary-first-exposure). Straps optional. If the back is sore after Monday's squat, skip it today and tell me. HOLDS in W4 (285, not up): the squat peaks the day before, and W3 skipped it for the holiday, so this is a re-entry.",
+          "notes": "• FIXED 285x3 x3, @7 cap, never a peak\n• Pause 2 s just above the knee, then finish tall\n• Straps optional\n• Back sore after Monday's squat → skip it, tell me\n• Holds at 285: squat peaked yesterday, W3 skipped it",
           "sets": [
+            {
+              "type": "warmup",
+              "weight_kg": 61.235042773811365,
+              "reps": 8
+            },
+            {
+              "type": "warmup",
+              "weight_kg": 102.05840462301894,
+              "reps": 3
+            },
             {
               "type": "normal",
               "weight_kg": 129.27397918915733,
@@ -3113,7 +3178,7 @@
           "name": "Weighted Dip",
           "tier": "primary",
           "display_load": "BW+100",
-          "notes": "W4 - BW+100x5 @7.5, backoffs 3x5 @ BW+80. DEPTH BEFORE LOAD - stop above the pinch every rep. HOLDS in W4: the bench peaks Monday of this week, so the dip doesn't.",
+          "notes": "• BW+100x5 @7.5, backoffs 3x5 @ BW+80\n• Depth before load: stop above the pinch\n• Holds: the bench peaks Monday this week",
           "sets": [
             {
               "type": "warmup",
@@ -3156,8 +3221,18 @@
           "tier": "secondary",
           "display_load": "225",
           "hold": false,
-          "notes": "W4 - ROTATED IN (Spoto -> 3ct Pause Bench, secondary-rotation). 225x3 x3, @7.5 cap. Three-count pause ON the chest, dead still, then press. This is your own W3 note turned into a lift: you rush the pause, and the W4 285 needed a minute between reps out of fear. A long pause makes the bottom position familiar. Stale anchor (97 sessions, last Feb 2026, 225-245), so it opens under it. W3 skipped it (holiday), so 225 is a +10 over two weeks, not one.",
+          "notes": "• 225x3 x3, @7.5 cap\n• 3-count pause ON the chest, dead still, then press\n• Your W3 note as a lift: you rush the pause\n• 225 = +10 over two weeks (W3 skipped it)",
           "sets": [
+            {
+              "type": "warmup",
+              "weight_kg": 61.235042773811365,
+              "reps": 8
+            },
+            {
+              "type": "warmup",
+              "weight_kg": 83.91468824559335,
+              "reps": 2
+            },
             {
               "type": "normal",
               "weight_kg": 102.05840462301894,
@@ -3308,7 +3383,7 @@
           "display_load": "375",
           "hold": true,
           "hold_reason": "MODERATE sumo this block (alternating-axial-emphasis + sumo-skill-lift): fixed band 345-375, gated +10/week, under sumo-back-cap's 405 ceiling. Deliberately below the log (B7 reached 415). The sync must not rebase it.",
-          "notes": "W4 - MODERATE SUMO (alternating-axial-emphasis: B8 is the squat's block). 375x3, FIXED, @7 cap - no range, no lid, no 'feels light'. Backoffs 2x3 @ 345. Opens at ~85% of B7's 405 ceiling, climbs +10/week, each step gated on the LOG: last week's sumo top set at or under @7 and no `tight`/`sore` reported -> next step; otherwise repeat this load (back-check-by-exception: silence = fine, so the RPE is the gate). Why fixed, and why it's written this firmly: B7's sumo went 405 against a 395 lid in W3 and 415 against the 405 HARD ceiling in W4, with no back checks logged after W1. 405 stays the ceiling through B8 (sumo-back-cap); B9 re-opens it as a ladder FROM 405, not from 415. Sumo goes FIRST on D4. Tall lockout, no hitch. Any rounding or bar-speed loss -> rack it.",
+          "notes": "• FIXED 375x3, @7 cap. No range, no lid\n• Backoffs 2x3 @ 345\n• Next week +10 only if this top set is ≤@7 and no tight/sore\n• RATE THE TOP SET. Blank RPE = repeat the load\n• 405 stays the ceiling all block (B7 went to 415)\n• Tall lockout, no hitch\n• Rounding or bar-speed loss → rack it",
           "sets": [
             {
               "type": "warmup",
@@ -3349,7 +3424,7 @@
           "name": "Comp Bench",
           "tier": "primary",
           "display_load": "225",
-          "notes": "W4 - SECOND COMP-BENCH EXPOSURE (kept from B7 - it's the first input that moved your bench in four blocks). 225x6 x3, FIXED, @7 ceiling - B7's last sets drifted to @8-8.5. Position, not load: rep 6 looks like rep 1, arch and upper back set. If the arch collapses, the set is over even if the reps are there. Bench goes AFTER sumo today.",
+          "notes": "• FIXED 225x6 x3, @7 ceiling\n• Position, not load: rep 6 looks like rep 1\n• Arch collapses → the set is over",
           "sets": [
             {
               "type": "warmup",
@@ -3482,7 +3557,7 @@
           "name": "Low-bar Squat",
           "tier": "primary",
           "display_load": "335",
-          "notes": "W5 DELOAD - 335x3 @6, then 3x4 @ 275. Load drop, not effort: move it fast and leave. Deloads are where you creep (B7 W5 bench 235 vs 225, B6 W5 sumo 245 vs written). Not this one.",
+          "notes": "• DELOAD: 335x3 @6, backoffs 3x4 @ 275\n• Load drop, not effort. Move it fast and leave\n• Deloads are where you creep. Not this one",
           "sets": [
             {
               "type": "warmup",
@@ -3529,7 +3604,7 @@
           "name": "Comp Bench",
           "tier": "primary",
           "display_load": "225",
-          "notes": "W5 DELOAD - 225x4 @6, backoffs 3x4 @ 195. You ran 235 @7 in B7's deload. 225 is the number.",
+          "notes": "• DELOAD: 225x4 @6, backoffs 3x4 @ 195\n• B7's deload ran 235 @7. 225 is the number",
           "sets": [
             {
               "type": "warmup",
@@ -3675,7 +3750,7 @@
           "display_load": "BW+45",
           "hold": true,
           "hold_reason": "Absolute-load cap: BOTH elbows (pain on loaded flexion, unexamined) + shares D2 with the Paused Sumo (CLAUDE.md deadlift + pull-up overlap). Tops at BW+90.",
-          "notes": "W5 DELOAD - BW+45x5, backoffs 3x5 @ BW+35, @6. B6's @8.5 deload pull-up is the session the right elbow started. Light means light.",
+          "notes": "• DELOAD: BW+45x5, backoffs 3x5 @ BW+35, @6\n• Light means light: B6's @8.5 deload started the elbow",
           "sets": [
             {
               "type": "warmup",
@@ -3719,8 +3794,18 @@
           "display_load": "245",
           "hold": true,
           "hold_reason": "Stale anchor (last trained Apr 2026, pre-treatment) + fixed-load axial variant at @7 (axial-variant-weekly). Deliberately under the log; the sync must not rebase it.",
-          "notes": "W5 DELOAD - 245x3 x2 @6. Pause above the knee, smooth.",
+          "notes": "• DELOAD: 245x3 x2 @6\n• Pause above the knee, smooth",
           "sets": [
+            {
+              "type": "warmup",
+              "weight_kg": 61.235042773811365,
+              "reps": 8
+            },
+            {
+              "type": "warmup",
+              "weight_kg": 102.05840462301894,
+              "reps": 1
+            },
             {
               "type": "normal",
               "weight_kg": 111.13026281173174,
@@ -3886,7 +3971,7 @@
           "name": "Weighted Dip",
           "tier": "primary",
           "display_load": "BW+65",
-          "notes": "W5 DELOAD - BW+65x5 @6, backoffs 3x5 @ BW+50.",
+          "notes": "• DELOAD: BW+65x5 @6, backoffs 3x5 @ BW+50",
           "sets": [
             {
               "type": "warmup",
@@ -3930,8 +4015,13 @@
           "display_load": "185",
           "hold": true,
           "hold_reason": "W5 deload - deliberately under the log.",
-          "notes": "W5 DELOAD - 185x3 x3 @6.",
+          "notes": "• DELOAD: 185x3 x3 @6",
           "sets": [
+            {
+              "type": "warmup",
+              "weight_kg": 61.235042773811365,
+              "reps": 8
+            },
             {
               "type": "normal",
               "weight_kg": 83.91468824559335,
@@ -4082,7 +4172,7 @@
           "display_load": "295",
           "hold": true,
           "hold_reason": "MODERATE sumo this block (alternating-axial-emphasis + sumo-skill-lift): fixed band 345-375, gated +10/week, under sumo-back-cap's 405 ceiling. Deliberately below the log (B7 reached 415). The sync must not rebase it.",
-          "notes": "W5 DELOAD - 295x3, backoffs 3x3 @ 265, @6. Same load B7's deload used. Fast pulls, then leave.",
+          "notes": "• DELOAD: 295x3, backoffs 3x3 @ 265, @6\n• Fast pulls, then leave",
           "sets": [
             {
               "type": "warmup",
@@ -4124,7 +4214,7 @@
           "name": "Comp Bench",
           "tier": "primary",
           "display_load": "185",
-          "notes": "W5 DELOAD - 185x6 x3 @6. Fast, clean, done.",
+          "notes": "• DELOAD: 185x6 x3 @6. Fast, clean, done",
           "sets": [
             {
               "type": "warmup",

@@ -53,8 +53,10 @@ class ApplyToSpecTests(unittest.TestCase):
             {"name": "Weighted Dip", "tier": "primary",
              "sets": [{"type": "warmup", "weight_kg": 0.0, "reps": 8}]
              + [{"type": "normal", "weight_kg": lb_to_kg(70), "reps": 5, "rpe": 7}] * 4},
-            {"name": "CGB", "tier": "secondary",
-             "sets": [{"type": "normal", "weight_kg": lb_to_kg(185), "reps": 5}] * 3},
+            {"name": "3ct Pause Bench", "tier": "secondary",
+             "sets": [{"type": "normal", "weight_kg": lb_to_kg(215), "reps": 3}] * 3},
+            {"name": "Lat Pulldown", "tier": "accessory",
+             "sets": [{"type": "normal", "weight_kg": lb_to_kg(150), "reps": 10}] * 3},
         ]}]}
 
     def test_rewrites_primary_warmups_and_keeps_working_sets(self):
@@ -63,11 +65,18 @@ class ApplyToSpecTests(unittest.TestCase):
         dip = spec["prescriptions"][0]["exercises"][0]["sets"]
         self.assertEqual(_lb(dip), [(1, 8), (35, 5)] + [(70, 5)] * 4)
 
-    def test_leaves_secondaries_alone(self):
+    def test_barbell_secondaries_get_the_ramp_too(self):
+        # FB 2026-12-05: B8's 3ct Pause Bench and Paused Sumo shipped with no warm-ups.
         spec = self.spec()
         apply_to_spec(spec)
-        cgb = spec["prescriptions"][0]["exercises"][1]["sets"]
-        self.assertTrue(all(s["type"] == "normal" for s in cgb))
+        pause = spec["prescriptions"][0]["exercises"][1]["sets"]
+        self.assertEqual(_lb(pause), [(135, 8), (185, 2)] + [(215, 3)] * 3)
+
+    def test_leaves_accessories_alone(self):
+        spec = self.spec()
+        apply_to_spec(spec)
+        lat = spec["prescriptions"][0]["exercises"][2]["sets"]
+        self.assertTrue(all(s["type"] == "normal" for s in lat))
 
     def test_idempotent(self):
         spec = self.spec()

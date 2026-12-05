@@ -138,6 +138,9 @@ def _notes_with_scheme(sets: list[dict], notes: str) -> str:
         return txt
 
     scheme = " + ".join(_fmt(g) for g in groups)
+    if "\n" in notes:
+        # Bullet notes (`notes-as-bullets`): the scheme gets its own line above them.
+        return f"[{scheme}]\n{notes.strip()}"
     return f"[{scheme}] {notes}".strip()
 
 
@@ -486,6 +489,16 @@ def main() -> None:
                 )
             print("⚠️  Rotation floor not met"
                   + (" — pushing anyway (--skip-rotation-check)." if args.apply else "."))
+
+    # Every load he sees has to go on a bar or a belt, and a ranged top set shows the lid.
+    # FB 2026-12-05 (`plate-loadable`, `top-set-at-the-lid`).
+    from scripts.hevy.load_checks import check_spec
+
+    load_problems = check_spec(spec)
+    for line in load_problems:
+        print(f"✗ {line}")
+    if load_problems and args.apply:
+        raise SystemExit("Refusing to push: fix the loads above in the block JSON first.")
 
     client = HevyClient() if args.apply else None
     layout = folder_layout(spec)

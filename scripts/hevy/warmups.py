@@ -1,6 +1,7 @@
-"""Warm-up ramps for the Big-5 primaries, scaled to the day's top set.
+"""Warm-up ramps for the Big-5 primaries and their barbell secondaries, scaled to the day's top set.
 
-Rule `primary-warmup-ramp` (reference/programming-rules.md). Before this, ramps were written
+Rule `primary-warmup-ramp` (reference/programming-rules.md); secondaries added 2026-12-05 —
+B8's Paused Sumo and 3ct Pause Bench shipped with no warm-ups at all. Before this, ramps were written
 by hand once per block and copied into every week: a W4 squat went from a 275 warm-up straight
 to a 405 top set, and pull-ups and dips carried a single bodyweight set while he added his own
 loaded set anyway.
@@ -95,7 +96,7 @@ def bodyweight_ramp(kind: str, top_added_lb: float) -> list[tuple[float, int]]:
 
 
 def ramp_for(name: str, sets: list[dict]) -> list[dict] | None:
-    """Warm-up sets for one primary exercise entry, or None if it isn't a loaded Big-5 lift."""
+    """Warm-up sets for one exercise entry, or None if it isn't a loaded Big-5 lift or variant."""
     kind = lift_kind(name)
     working = [s for s in sets if s.get("type") != "warmup" and s.get("weight_kg") is not None]
     if kind is None or not working:
@@ -110,11 +111,11 @@ def ramp_for(name: str, sets: list[dict]) -> list[dict] | None:
 
 
 def apply_to_spec(spec: dict) -> list[tuple[str, str, list, list]]:
-    """Rewrite warm-ups on every primary in place. Returns (session, lift, old, new) changes."""
+    """Rewrite warm-ups on every primary and secondary in place. Returns (session, lift, old, new) changes."""
     changes = []
     for p in spec.get("prescriptions", []):
         for ex in p.get("exercises", []):
-            if tier_for(ex) != "primary":
+            if tier_for(ex) not in ("primary", "secondary"):
                 continue
             ramp = ramp_for(ex["name"], ex.get("sets", []))
             if ramp is None:
