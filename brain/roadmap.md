@@ -11,16 +11,15 @@
 
 ## The horizon: April 2027, the end of the 12-month goal window
 
-Targets come from `reference/goals.md` (kg, converted to lb). **Pull-up and dip are pending a currency decision**
-(retro §7.1, recommended: e1RM from a clean set ≤@8.5, like squat, bench and sumo).
+Targets come from `reference/goals.md` (kg, converted to lb). All five lifts use one currency: **e1RM from a clean set ≤@8.5** (athlete, 2026-12-06; retro §7.1).
 
 | Lift | 12-mo target | Best so far | Projected by B11 | Odds |
 |---|---|---|---|---|
 | Squat | 529 (240 kg) | 511.5 (B4) | **515–530** | ~50% |
 | Bench | 314 (142.5 kg) | 302.5 (B7) | **312–318** | ~55–60% |
 | Sumo | 518 (235 kg) | 507 (B2) | **500–515** | ~35% |
-| Pull-up | BW+55 kg (currency ❓) | BW+95×3 @9.5 / BW+90×3 @8 | **BW+90–100×3 @≤8.5** if the elbows are cleared | — |
-| Dip | BW+50 kg (currency ❓) | BW+110×3 @6 · BW+100×5 @7 | **BW+115–125×3 @≤8** | — |
+| Pull-up | BW+58 kg e1RM (= BW+100×3) | BW+53 kg (BW+90×3 @8) | **BW+53–58 kg** (BW+90–100×3 @≤8.5) if the elbows are cleared | ~30% |
+| Dip | BW+70 kg e1RM | BW+66.5 kg (BW+100×5 @7) | **BW+65.5–70.5 kg** (BW+115–125×3 @≤8) | ~50% |
 
 ## Block by block (dates approximate after B8)
 
@@ -33,7 +32,7 @@ Targets come from `reference/goals.md` (kg, converted to lb). **Pull-up and dip 
 
 **Checkpoints that can move this:**
 - **Dec 18** (last shot): ask about the elbows. If they need rest, the pull-up is held, and the plan absorbs it.
-- **B8 review (~Jan 1): the yearly goal check.** Re-base the goals (pull-up/dip currency), and re-project B9–B11 from B8's squat.
+- **B8 review (~Jan 1): the yearly goal check.** Check pacing against the re-set pull-up/dip goals, and re-project B9–B11 from B8's squat.
 - **B9 W1:** sumo opens at 405 (not 415) and climbs only on a logged ≤@7 with no `tight`/`sore`.
 
 ## How the projection is built (so you can check my working)
