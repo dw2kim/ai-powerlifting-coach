@@ -14,7 +14,8 @@ he asked to learn the program, not just be audited on it.
 Two uses:
 
   --check   The noon review session runs this before it commits. Exit 1 if the summary or any
-            part of it is missing, or a part has no bullet.
+            of its six parts is missing, a part has no bullet, 🎯's last bullet doesn't start
+            "Coach:", or the review has no `## Coach's thinking` section.
   (default) Send the summary to Telegram. Run by the `review-ready` Action, which the noon session
             dispatches once (`review-before-the-draft`). The session has no Telegram token.
 
@@ -42,13 +43,14 @@ PARTS = (
     ("continue", "➡️", "Continue"),
     ("questions", "❓", "Questions for you"),
     ("mention", "📌", "Worth mentioning"),
-    ("heading", "🎯", "Where this is going"),
+    ("going", "🎯", "Where this is going"),
 )
 
 _SUMMARY_HEADING = re.compile(r"^##\s+(?:\d+\.\s*)?Summary\b", re.IGNORECASE)
 _THINKING_HEADING = re.compile(r"^##\s+(?:\d+\.\s*)?Coach['’]s thinking\b", re.IGNORECASE | re.MULTILINE)
 _PART_HEADING = re.compile(r"^(?:#{3,4}\s+|\*\*)(?P<text>.+?)(?:\*\*)?\s*:?\s*$")
 _BULLET = re.compile(r"^\s*[-*]\s+")
+_COACH_LINE = re.compile(r"^[*_\s]*coach[*_\s]*:", re.IGNORECASE)
 
 
 def summary_block(text: str) -> str | None:
@@ -103,7 +105,8 @@ def problems(text: str) -> list[str]:
             issues.append(f"Summary is missing {emoji} {heading}")
         elif not found[key]:
             issues.append(f"Summary's {emoji} {heading} has no bullet")
-    if found.get("heading") and not any(b.lstrip("*_ ").lower().startswith("coach") for b in found["heading"]):
+    going = found.get("going")
+    if going and not _COACH_LINE.match(going[-1]):
         issues.append("Summary's 🎯 Where this is going needs a last bullet starting \"Coach:\" (rule coach-thinking)")
     if not _THINKING_HEADING.search(text):
         issues.append("no `## Coach's thinking` section (rule coach-thinking)")
@@ -180,7 +183,8 @@ def main() -> None:
             print(f"✗ {i}")
         if issues:
             sys.exit(1)
-        print(f"✓ {bid} review has its summary: improve, did well, continue, questions, worth mentioning")
+        print(f"✓ {bid} review has its summary (improve, did well, continue, questions, worth mentioning, "
+              f"where this is going + Coach: line) and its Coach's thinking section")
         return
     for i in issues:
         print(f"⚠️ {i} (sending what there is)")

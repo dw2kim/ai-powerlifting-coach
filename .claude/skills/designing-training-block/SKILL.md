@@ -126,7 +126,9 @@ description: Design a new training block — pull context from prior block + mem
      why that one maintains, why the peaks sit where they do.
    - **Where it goes:** this block's row from `brain/roadmap.md` plus the next two, with the projected
      numbers against the 12-month targets. Update `brain/roadmap.md` if the design changed them, and add
-     this block's projected rows to its graded table.
+     or update this block's projected rows in its graded table: one row per lift, never a duplicate. If draft
+     mode already added them, finalization edits those rows in place (strike through a changed number, don't
+     add a second row).
    - **One line for him**, starting **"Coach:"**, earned by his numbers, his circumstances or his
      last mistake. Never generic motivation.
 7. **Archive** the prior block: move `brain/current-block.md` (pre-overwrite) to `data/block-archive/<old-block-id>.md`. Same for the .json if present.

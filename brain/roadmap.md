@@ -17,7 +17,7 @@ Targets come from `reference/goals.md` (kg, converted to lb). **Pull-up and dip 
 | Lift | 12-mo target | Best so far | Projected by B11 | Odds |
 |---|---|---|---|---|
 | Squat | 529 (240 kg) | 511.5 (B4) | **515–530** | ~50% |
-| Bench | 314 (142.5 kg) | 302.5 (B7) | **310–315** | ~55–60% |
+| Bench | 314 (142.5 kg) | 302.5 (B7) | **312–318** | ~55–60% |
 | Sumo | 518 (235 kg) | 507 (B2) | **500–515** | ~35% |
 | Pull-up | BW+55 kg (currency ❓) | BW+95×3 @9.5 / BW+90×3 @8 | **BW+90–100×3 @≤8.5** if the elbows are cleared | — |
 | Dip | BW+50 kg (currency ❓) | BW+110×3 @6 · BW+100×5 @7 | **BW+115–125×3 @≤8** | — |
@@ -27,9 +27,9 @@ Targets come from `reference/goals.md` (kg, converted to lb). **Pull-up and dip 
 | Block | Dates | Axial focus | What it's for | Key targets |
 |---|---|---|---|---|
 | **B8** | Dec 7 → Jan 8 | **Squat heavy**, sumo moderate (345 → 375 fixed) | The squat comes home on a floor and a lid. Bench: B7's loads at @8, paused, after a heavy squat | Squat W4 **440 → @8, lid 465** (aim 455–465×3) · Bench W4 **280×2 → @8, lid 295** · Dip W2 **BW+115×3 → @8** · Pull-up BW+90×3 |
-| **B9** | Jan 11 → Feb 12 | **Sumo heavy**, squat moderate (~85% of B8's top) | The sumo ceiling becomes a gated ladder, 405 → 455. Bench: heavier doubles at @8 if B8's fear note was confidence, not the shoulder | Sumo **455×3 @8** · Bench **285–290×2 @8** · Squat ~395–405 |
-| **B10** | Feb 15 → Mar 19 | **Both progress**, peaks staggered | The first block past the norm since the back | Squat **475×3 @8** · Sumo **465×3** · Bench **~290×3 @8** |
-| **B11** | Mar 22 → Apr 23 | Optional mock meet | Find out where the 12-month targets actually landed | Squat single 485–500 · Bench single ~300–305 · Sumo 485×2 or a single |
+| **B9** | Jan 11 → Feb 12 | **Sumo heavy**, squat moderate (~85% of B8's top) | The sumo ceiling becomes a gated ladder, 405 → 455. Bench: heavier doubles at @8 if B8's fear note was confidence, not the shoulder | Sumo **455×3 @8** · Bench **285–290×2 @8** (e1RM ~304–309) · Squat ~395–405 |
+| **B10** | Feb 15 → Mar 19 | **Both progress**, peaks staggered | The first block past the norm since the back | Squat **475×3 @8** (~522) · Sumo **465×3** (~512) · Bench **280–285×3 @8** (e1RM ~308–313) |
+| **B11** | Mar 22 → Apr 23 | Optional mock meet | Find out where the 12-month targets actually landed | Squat single ~500–512 (e1RM ~515–530) · Bench single ~302–308 (e1RM ~312–318) · Sumo 475–485×2 (e1RM ~505–517) |
 
 **Checkpoints that can move this:**
 - **Dec 18** (last shot): ask about the elbows. If they need rest, the pull-up is held, and the plan absorbs it.
@@ -42,7 +42,9 @@ Targets come from `reference/goals.md` (kg, converted to lb). **Pull-up and dip 
    recent history. Getting back to them is projected at roughly one block of heavy work each. Past the old best
    (squat 517, sumo 507), I project **+1–2% a year**, the honest rate at 37 with 11 years of training.
 2. **Bench** has gone +9 per block since the second exposure began (B7). I don't project that rate forward.
-   I use **+3–5 per block** from a lifetime best, so 4 blocks gives ~310–315.
+   B8 consolidates (B7's loads at @8, paused, so the raw e1RM holds ~300 while the RPE drops), then I use
+   **+3–5 per block** from a lifetime best over B9–B11: 302.5 + 9–15 gives **~312–318**. Each block's bench
+   target in the table above is that line read off for its week, so they can be checked against each other.
 3. **Dip** has added ~+5–6 e1RM per block for five blocks. I project the same, capped by the shoulder rule
    (retro §7.1: when it reaches BW+70 kg e1RM it moves to maintenance).
 4. **Pull-up** is projected flat until a clinician has seen the elbows. The elbows decide it, not the program.

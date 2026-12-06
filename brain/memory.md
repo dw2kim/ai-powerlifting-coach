@@ -1097,8 +1097,10 @@ fourth axial ceiling run hot in four blocks. B8's answer is mechanical, not anot
 ## 2026-12-06 — nine-month self-reflection: "am I on a good trajectory?" → `reviews/retro-2026-B01-B07.md`
 
 His first ask for a whole-system look. Re-computed from the raw log (2023 → now), not the block reviews.
-- **Era boundary (athlete):** the Claude era starts at **Block 1 (2026-03-09)**; the human coach ran 2023 → Mar 2026.
-  **The back predates the switch:** ~mid/late 2025, under the old coach, crept up (`active-issues.md`). So
+- **Era boundary (athlete):** the Claude era starts at **Block 1 (2026-03-09)**. The human powerlifting coach ended
+  there; his start isn't on record. The back's onset ("about six months in", 1–1.5 years ago) implies ~late 2024 /
+  early 2025, so the 2023–24 log likely predates him. Ask before assuming.
+  **The back predates the switch:** ~Jun–Dec 2025, under the old coach, crept up (`active-issues.md`). So
   "squat/sumo below the handover" is the cost of an inherited injury, not of this program.
 - **Verdict:** good trajectory, better than raw numbers. Bench 278 (handover) → 302.5 (lifetime best, ~300 in
   2023). Dip at lifetime best (adj 358). Back ~90% with an informed clearance. Big-5 @9+ sets 14/6 mo → 9/9 mo.
