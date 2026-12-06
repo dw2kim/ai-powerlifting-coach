@@ -1186,3 +1186,33 @@ verdict is a paragraph, and the useful parts are spread across four sections.
 - `reviewing-block` skill: the Summary is the review's first section. B7's review got one retroactively.
 → rules: `review-before-the-draft` (new; amends `review-with-draft`), `review-summary` (new)
 
+### 2026-12-06 · general · Teach me: the coach's thinking, a multi-block projection, one line for me · 2026-Q4-B08 →
+**Feedback** (asked during the nine-month self-reflection, "which of these are true since switching?"):
+"Actually yeah, I want to learn more and I didn't find it. Maybe when you're drafting the new blocks or
+providing me with a weekly or block-wise review, share what you thought as an elite powerlifting coach.
+I need your input, right? … In terms of costing time, actually you're saving tons of my time, so this is
+great. That you have a scheduled job for generating these reviews, drafting the next block, and pushing
+the routines into the Hevy app does save tons of my work, so keep doing it. For the trust and motivation,
+I think it'll come down to the first point: I want to learn more. I want the rationale behind why you're
+choosing the load that way for the blocks, what we are aiming for in the next 2, 3 blocks, and how we are
+projecting it. It may be one line of motivation, a phrase based on my circumstances, on my progress, or on
+my mistake. That would really help."
+**Verified against the record:** B6's and B7's reviews spend most of their words on cap breaches and gates.
+The `review-summary` parts are all backward-looking. The only multi-block plan is the 2026-11-08 axial
+roadmap in `brain/memory.md`: axial lifts only, no numbers for bench, pull-up or dip, no projection against
+the goals, never graded. The quarterly and yearly goal-pacing reviews in `reference/how-this-works.md`
+never ran. The block files do carry some load rationale (B8's "why floor-and-lid"), but nothing that
+projects forward or explains the program's principles.
+**Root cause:** the review format was built to catch misses (each incident added a check), and nothing
+asked it to teach or to look forward. Same family as 2026-12-05: a wish with no check doesn't hold.
+**Actions taken:**
+- `reviews/retro-2026-B01-B07.md`: the first self-reflection, a goal-pacing review against the human-coach
+  era, and "Coach's thinking: the program in six ideas".
+- `brain/roadmap.md` (new): the B8 → B11 projection per lift against the April 2027 targets, how it's built,
+  and a projected-vs-actual table that every block review fills in.
+- `review_notify`: the summary gains a sixth part, **🎯 Where this is going**, which `--check` requires and
+  the Telegram carries. A review must also have a `## Coach's thinking` section.
+- `reviewing-block` and `designing-training-block` skills, both routine prompts (repo copy and scheduled
+  task), and the weekly narrator (`narrate.py`) are all updated to match.
+- Automation stays exactly as it is (his call: it saves him time).
+→ rules: `coach-thinking` (new), `review-summary` (sixth part)

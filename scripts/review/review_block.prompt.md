@@ -30,14 +30,16 @@ can read it before the evening draft. Most firings should do nothing.
 2. **Review (W1–W4).** Invoke the `reviewing-block` skill in **provisional mode**. Write
    `reviews/<current block id>.md` with the PROVISIONAL REVIEW banner as its first line, **opening
    with the `## Summary`** (rule `review-summary`: 🔧 Improve · ✅ Did well · ➡️ Continue ·
-   ❓ Questions for you · 📌 Worth mentioning, short bullets, real numbers). Update
+   ❓ Questions for you · 📌 Worth mentioning · 🎯 Where this is going, short bullets, real numbers;
+   🎯 ends on a "Coach:" line). Include the `## Coach's thinking` section and grade + re-project
+   `brain/roadmap.md` (rule `coach-thinking`: he asked to learn the why, not just be audited). Update
    `reviews/README.md` and `data/maxes.md`. The plan comes from `brain/current-block.json`, the
    athlete's notes from the Hevy archive. Don't draft the next block: that's tonight's job, and it
    reads this review.
 
 3. **Check.** `python3 -m scripts.review.review_notify --check` must pass. Fix the summary until it does.
 
-4. **Deliver.** Commit only `reviews/<id>.md`, `reviews/README.md` and `data/maxes.md` on your
+4. **Deliver.** Commit only `reviews/<id>.md`, `reviews/README.md`, `data/maxes.md` and `brain/roadmap.md` on your
    session branch, push it, and open a **draft** PR titled
    `Review: <block id> W1–W4 (end-of-W4 review)`. The body gets the summary. Then send the Telegram,
    **once**, by dispatching the Action on your branch (it has the token, this session doesn't):

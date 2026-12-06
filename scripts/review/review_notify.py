@@ -1,10 +1,15 @@
 """The block review's summary: check it's there, and send it to Telegram.
 
 Rule `review-summary` (FB 2026-12-05): every block review opens with a `## Summary` of short bullets
-under five fixed parts. He reads it on the phone before tonight's draft, so the parts are fixed and
+under six fixed parts. He reads it on the phone before tonight's draft, so the parts are fixed and
 the check is mechanical:
 
-    🔧 Improve · ✅ Did well · ➡️ Continue · ❓ Questions for you · 📌 Worth mentioning
+    🔧 Improve · ✅ Did well · ➡️ Continue · ❓ Questions for you · 📌 Worth mentioning ·
+    🎯 Where this is going
+
+Rule `coach-thinking` (FB 2026-12-06): 🎯 carries the projection (`brain/roadmap.md`) and a last bullet
+that starts "Coach:", one line to him. The review body must also have a `## Coach's thinking` section:
+he asked to learn the program, not just be audited on it.
 
 Two uses:
 
@@ -37,9 +42,11 @@ PARTS = (
     ("continue", "➡️", "Continue"),
     ("questions", "❓", "Questions for you"),
     ("mention", "📌", "Worth mentioning"),
+    ("heading", "🎯", "Where this is going"),
 )
 
 _SUMMARY_HEADING = re.compile(r"^##\s+(?:\d+\.\s*)?Summary\b", re.IGNORECASE)
+_THINKING_HEADING = re.compile(r"^##\s+(?:\d+\.\s*)?Coach['’]s thinking\b", re.IGNORECASE | re.MULTILINE)
 _PART_HEADING = re.compile(r"^(?:#{3,4}\s+|\*\*)(?P<text>.+?)(?:\*\*)?\s*:?\s*$")
 _BULLET = re.compile(r"^\s*[-*]\s+")
 
@@ -96,6 +103,10 @@ def problems(text: str) -> list[str]:
             issues.append(f"Summary is missing {emoji} {heading}")
         elif not found[key]:
             issues.append(f"Summary's {emoji} {heading} has no bullet")
+    if found.get("heading") and not any(b.lstrip("*_ ").lower().startswith("coach") for b in found["heading"]):
+        issues.append("Summary's 🎯 Where this is going needs a last bullet starting \"Coach:\" (rule coach-thinking)")
+    if not _THINKING_HEADING.search(text):
+        issues.append("no `## Coach's thinking` section (rule coach-thinking)")
     return issues
 
 

@@ -12,6 +12,9 @@ description: Design a new training block — pull context from prior block + mem
 - `brain/current-block.md` — the block ending now (what worked / what didn't)
 - `data/maxes.md` — reference maxes for prescriptions
 - `reference/goals.md` — 3-month / 12-month targets to drive periodization
+- **`brain/roadmap.md` — the multi-block projection (B8 → B11 and on). The block starts from it**
+  (`coach-thinking`): its row for this block is the brief for the theme and the key targets. If the
+  review re-projected it, use the re-projection.
 - `reference/profile.md` — weak points, preferences
 - `brain/active-issues.md` — anything to work around
 - `reference/programming-rules.md` — **active rules from athlete feedback. Binding.** Read
@@ -112,6 +115,20 @@ description: Design a new training block — pull context from prior block + mem
      medical caps, technique work, first-exposure pattern work. Sweep the finished JSON against
      `reconcile_loads` output and confirm every under-prescribed lift is pinned; an unheld one
      gets auto-raised by the next Saturday sync, which is how a restriction quietly dies.
+6b. **Write the `## Coach's thinking` section** into the block file (`coach-thinking`, FB 2026-12-06),
+   right after "The one-sentence version". He asked to *learn* the program, so explain it the way an elite
+   coach explains a plan to an athlete he respects. Short, concrete, no lecture:
+   - **Why these numbers:** for each primary, the anchor (which logged set, from which block), the %
+     or step from it, the RPE, and what last block showed that set it there. Example: *"Squat W4 lid 465:
+     your best effort-adjusted squat is 465×3 @7.5 (B4). Returning strength comes back in about a block,
+     so the lid sits at that set, not past it."*
+   - **The principle behind the block's shape**, in one or two sentences: why this lift is heavy now,
+     why that one maintains, why the peaks sit where they do.
+   - **Where it goes:** this block's row from `brain/roadmap.md` plus the next two, with the projected
+     numbers against the 12-month targets. Update `brain/roadmap.md` if the design changed them, and add
+     this block's projected rows to its graded table.
+   - **One line for him**, starting **"Coach:"**, earned by his numbers, his circumstances or his
+     last mistake. Never generic motivation.
 7. **Archive** the prior block: move `brain/current-block.md` (pre-overwrite) to `data/block-archive/<old-block-id>.md`. Same for the .json if present.
 8. **Commit** atomically with a one-paragraph message explaining the block's theme.
 9. **Offer to push to Hevy**:
@@ -166,7 +183,7 @@ Draft mode differs from a normal design run:
   (same schema as `current-block.*`). Both get a banner at the top:
   `> ⚠️ PROVISIONAL — drafted end of W4 from W1–W4 actuals. Finalize after W5 deload + block review.`
 - **Skip Step 9 (Hevy push).** A provisional draft is never pushed to Hevy.
-- **Still run Steps 1–6 in full**, obeying all binding rules — including
+- **Still run Steps 1–6b in full** (6b, the `## Coach's thinking` section, included), obeying all binding rules — including
   `primary-backoff-volume` (squat/sumo backoff volume) and the `accessory-rotation`
   expansion clause (1–2 new movements). Loads come from the freshly-synced Hevy log
   (`loads-from-logs`).
