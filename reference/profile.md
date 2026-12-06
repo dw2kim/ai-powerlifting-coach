@@ -6,6 +6,9 @@
 - Training days per week: 4
 - Session length: 60 minutes
 - Training age: 11 years
+- Coaching history: 2023 on his own → human powerlifting coach **Nov 28, 2023 → early June 2025** (weighted
+  pull-up/dip not trained at all, and not again until Feb 19, 2026) → on his own **Jun 2025 → Mar 8, 2026** → this system from
+  Block 1 (2026-03-09).
 - Equipment: LA Fitness — most equipment available except rings.
 - Chronic problem area: shoulder (see brain/active-issues.md)
 

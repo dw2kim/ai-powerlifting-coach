@@ -477,12 +477,18 @@ Proceeding under the written loads, which is the safer of the two ways to disagr
   there, not systemic energy).
 
 ## Lower back (background — from 2026-07-06)
-- **Onset (athlete, 2026-12-06):** **~1–1.5 years ago (≈ Jun–Dec 2025), under the previous human powerlifting
-  coach**, about six months into working with him, and it *"just crept up."* Those two numbers put that coach's
-  start around **late 2024 / early 2025**. That's inferred, not confirmed: the coach's start date isn't on
-  record, and the 2023–24 part of the Hevy log likely predates him. He went to the family doctor (June 2026)
-  to *"tackle this sooner than later."* So the back **predates this system** (Block 1, 2026-03-09); the
-  B3 peak (480 squat, 485 sumo, late June) came after the referral, not before the pain.
+- **Onset (athlete, 2026-12-06, coach dates confirmed the same day):** under the human powerlifting coach
+  (**Nov 28, 2023 → early June 2025**), *"about six months in,"* and it *"just crept up."* The Hevy log fits,
+  though it has almost no notes from then:
+  - **Apr 25–30, 2024** (~5 months in): a max-out week, sumo 452×1 **@10** and squat 463×1 **@9.5**. A planned
+    volume block at @6–7 follows, with no injury label.
+  - **Apr 7–11, 2025**: the first sessions he labelled injury ("Injured Day1", "Day2 injury", "Day3 Injury").
+    Squat went from 445×1 to 235–255 tempo, sumo to 355×4, back extensions were added, and bench was untouched.
+    Normal loads were back within a week.
+  - **Jun 2025 → Mar 2026, on his own:** lifetime squat 485×2 @9 and sumo 485×1 (both Oct 2025), on that back.
+  He went to the family doctor in June 2026 to *"tackle this sooner than later."* So the back **predates this
+  system** (Block 1, 2026-03-09) by at least 11 months (the April 2025 week), probably closer to two years.
+  The B3 peak (480 squat, 485 sumo, late June) came after the referral, not before the pain.
 - **Status**: symptomatic, under active pain-clinic treatment. Pain focused **mid-left lower back**.
 - **MRI on file (2026-07-22, lumbar spine w/o gadolinium)**: reassuring for a barbell athlete —
   **no disc herniation with nerve compression, no significant central canal stenosis, no cord

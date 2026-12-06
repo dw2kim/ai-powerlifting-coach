@@ -1097,10 +1097,14 @@ fourth axial ceiling run hot in four blocks. B8's answer is mechanical, not anot
 ## 2026-12-06 — nine-month self-reflection: "am I on a good trajectory?" → `reviews/retro-2026-B01-B07.md`
 
 His first ask for a whole-system look. Re-computed from the raw log (2023 → now), not the block reviews.
-- **Era boundary (athlete):** the Claude era starts at **Block 1 (2026-03-09)**. The human powerlifting coach ended
-  there; his start isn't on record. The back's onset ("about six months in", 1–1.5 years ago) implies ~late 2024 /
-  early 2025, so the 2023–24 log likely predates him. Ask before assuming.
-  **The back predates the switch:** ~Jun–Dec 2025, under the old coach, crept up (`active-issues.md`). So
+- **Eras (athlete, dates confirmed 2026-12-06):** 2023 on his own (power/BB split, no RPE) → **human powerlifting
+  coach Nov 28, 2023 → early Jun 2025** (last session on his template May 30; routines restructured Jun 9–10) →
+  **on his own Jun 2025 → Mar 8, 2026** → this system from **Block 1 (2026-03-09)**. The "handover" window
+  (Sep 2025 → Mar 2026) was self-run, not coached.
+  **Grinding is his habit when self-programmed, not the coach's:** Big-5 @9+ ran 8 in 18 months with the coach,
+  19 in 9 months on his own, and 9 in 9 months here. The lid in the app is what holds it.
+  **The back predates the switch:** ~6 months into the coach (after the Apr 25–30, 2024 max-out week), crept up,
+  first injury-labelled sessions Apr 7–11, 2025 (`active-issues.md`). So
   "squat/sumo below the handover" is the cost of an inherited injury, not of this program.
 - **Verdict:** good trajectory, better than raw numbers. Bench 278 (handover) → 302.5 (lifetime best, ~300 in
   2023). Dip at lifetime best (adj 358). Back ~90% with an informed clearance. Big-5 @9+ sets 14/6 mo → 9/9 mo.
