@@ -1093,3 +1093,26 @@ fourth axial ceiling run hot in four blocks. B8's answer is mechanical, not anot
   was written down; I treated "rotation check ✅" as done. Now the check refuses cosmetic swaps, needs 2 core
   rotations and one try-a-new for a neglected muscle (from the log). **When he gives a design rule, ask
   what checks it.**
+
+## 2026-12-06 — nine-month self-reflection: "am I on a good trajectory?" → `reviews/retro-2026-B01-B07.md`
+
+His first ask for a whole-system look. Re-computed from the raw log (2023 → now), not the block reviews.
+- **Era boundary (athlete):** the Claude era starts at **Block 1 (2026-03-09)**; the human coach ran 2023 → Mar 2026.
+  **The back predates the switch:** ~mid/late 2025, under the old coach, crept up (`active-issues.md`). So
+  "squat/sumo below the handover" is the cost of an inherited injury, not of this program.
+- **Verdict:** good trajectory, better than raw numbers. Bench 278 (handover) → 302.5 (lifetime best, ~300 in
+  2023). Dip at lifetime best (adj 358). Back ~90% with an informed clearance. Big-5 @9+ sets 14/6 mo → 9/9 mo.
+  RPE logged on ~80% of Big-5 sets. Regressions: **elbows** (new here, B6), axial loads below the handover,
+  ceiling and deload creep.
+- **Correction to 2026-10-08 ("pull-up flat three years"):** weighted pull-ups and dips were **not trained at all
+  in 2024–25** (bodyweight only). The pull-up returned to its 2023 level within B1 and has been stuck at
+  BW+85–95×3 since. That's a 9-month plateau behind the elbows, not a 3-year one.
+- **His feedback, the durable part:** *"I want to learn more and I didn't find it."* He wants the elite coach's
+  reasoning, the load rationale, the 2–3 block aim with projections, and one line about him. The automation
+  stays ("saves tons of my work"). Rule `coach-thinking`. `brain/roadmap.md` now holds the B8 → B11
+  projection and gets graded every block. The 🎯 summary part plus a `## Coach's thinking` section are
+  enforced by `review_notify --check`.
+- **The coach-side lesson:** the reviews became compliance audits. Each incident added a check, and nothing
+  asked the review to teach or look forward. Name the breach, then spend the words on why and where next.
+- **Open:** pull-up/dip goal currency (he "never defined it"). Recommended e1RM ≤@8.5 for all five, re-set at
+  the B8 review (the yearly check). Dec 18: the elbows.

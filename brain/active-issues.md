@@ -477,6 +477,10 @@ Proceeding under the written loads, which is the safer of the two ways to disagr
   there, not systemic energy).
 
 ## Lower back (background — from 2026-07-06)
+- **Onset (athlete, 2026-12-06):** **~1–1.5 years ago (mid/late 2025), under the previous human coach**,
+  about six months into working with him, and it *"just crept up."* He went to the family doctor (June 2026)
+  to *"tackle this sooner than later."* So the back **predates this system** (Block 1, 2026-03-09); the
+  B3 peak (480 squat, 485 sumo, late June) came after the referral, not before the pain.
 - **Status**: symptomatic, under active pain-clinic treatment. Pain focused **mid-left lower back**.
 - **MRI on file (2026-07-22, lumbar spine w/o gadolinium)**: reassuring for a barbell athlete —
   **no disc herniation with nerve compression, no significant central canal stenosis, no cord

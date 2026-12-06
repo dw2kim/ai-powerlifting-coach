@@ -17,6 +17,14 @@ is 3–5 years for the achievable ones; weighted pull-up/dip likely longer.
 | Weighted Pull-up | BW+70 | — | BW+41 | +29 |
 | Weighted Dip | BW+70 | — | BW+41 | +29 |
 
+> ❓ **Pull-up / dip currency is undefined (found 2026-12-06, athlete: "never defined it").** The April
+> "current 1RM BW+41 kg" is the working-triple load (BW+90×3), not a 1RM, while squat/bench/sumo are e1RMs.
+> Under e1RM the April baselines were ~BW+53 kg (pull-up) and ~BW+68 kg (dip), so both 12-month targets read
+> as already met. **Coach's recommendation** (`reviews/retro-2026-B01-B07.md` §7.1): e1RM from a clean set
+> ≤@8.5 for all five lifts. Pull-up lifetime BW+70 kg e1RM, April 2027 BW+100×3 @≤8.5 if the elbows are
+> cleared. Dip lifetime BW+70 kg e1RM, then maintenance, not raised. **Pending his yes; re-set at the
+> yearly check (B8 review, ~Jan 1).** The table below is unchanged until then.
+
 **Pull-up / dip targets**: re-scoped from BW+100 to BW+70 after an honest feasibility
 conversation (shoulder history + age). BW+100 is a "unicorn stretch" if shoulders hold;
 BW+70 is the serious target.
