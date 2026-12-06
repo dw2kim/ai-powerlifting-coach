@@ -1099,9 +1099,9 @@ fourth axial ceiling run hot in four blocks. B8's answer is mechanical, not anot
 His first ask for a whole-system look. Re-computed from the raw log (2023 → now), not the block reviews.
 - **Eras (athlete, dates confirmed 2026-12-06):** 2023 on his own (power/BB split, no RPE) → **human powerlifting
   coach Nov 28, 2023 → early Jun 2025** (last session on his template May 30; routines restructured Jun 9–10) →
-  **on his own Jun 2025 → Mar 8, 2026** → this system from **Block 1 (2026-03-09)**. The "handover" window
+  **mostly on his own Jun 2025 → Mar 8, 2026** (he may have had a Claude chat draft a program, doesn't recall) → this system from **Block 1 (2026-03-09)**. The "handover" window
   (Sep 2025 → Mar 2026) was self-run, not coached.
-  **Grinding is his habit when self-programmed, not the coach's:** Big-5 @9+ ran 8 in 18 months with the coach,
+  **Grinding shows up when nobody reviews his log:** Big-5 @9+ ran 8 in 18 months with the coach,
   19 in 9 months on his own, and 9 in 9 months here. The lid in the app is what holds it.
   **The back predates the switch:** ~6 months into the coach (after the Apr 25–30, 2024 max-out week), crept up,
   first injury-labelled sessions Apr 7–11, 2025 (`active-issues.md`). So
