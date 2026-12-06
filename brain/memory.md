@@ -1093,3 +1093,32 @@ fourth axial ceiling run hot in four blocks. B8's answer is mechanical, not anot
   was written down; I treated "rotation check ✅" as done. Now the check refuses cosmetic swaps, needs 2 core
   rotations and one try-a-new for a neglected muscle (from the log). **When he gives a design rule, ask
   what checks it.**
+
+## 2026-12-06 — nine-month self-reflection: "am I on a good trajectory?" → `reviews/retro-2026-B01-B07.md`
+
+His first ask for a whole-system look. Re-computed from the raw log (2023 → now), not the block reviews.
+- **Eras (athlete, dates confirmed 2026-12-06):** 2023 on his own (power/BB split, no RPE) → **human powerlifting
+  coach Nov 28, 2023 → early Jun 2025** (last session on his template May 30; routines restructured Jun 9–10) →
+  **mostly on his own Jun 2025 → Mar 8, 2026** (he may have had a Claude chat draft a program, doesn't recall) → this system from **Block 1 (2026-03-09)**. The "handover" window
+  (Sep 2025 → Mar 2026) was self-run, not coached.
+  **Grinding shows up when nobody reviews his log:** Big-5 @9+ ran 8 in 18 months with the coach,
+  19 in 9 months on his own, and 9 in 9 months here. The lid in the app is what holds it.
+  **The back predates the switch:** ~6 months into the coach (after the Apr 25–30, 2024 max-out week), crept up,
+  first injury-labelled sessions Apr 7–11, 2025 (`active-issues.md`). So
+  "squat/sumo below the handover" is the cost of an inherited injury, not of this program.
+- **Verdict:** good trajectory, better than raw numbers. Bench 278 (handover) → 302.5 (lifetime best, ~300 in
+  2023). Dip at lifetime best (adj 358). Back ~90% with an informed clearance. Big-5 @9+ sets 14/6 mo → 9/9 mo.
+  RPE logged on ~80% of Big-5 sets. Regressions: **elbows** (new here, B6), axial loads below the handover,
+  ceiling and deload creep.
+- **Correction to 2026-10-08 ("pull-up flat three years"):** weighted pull-ups and dips were **not trained at all
+  in 2024–25** (bodyweight only). The pull-up returned to its 2023 level within B1 and has been stuck at
+  BW+85–95×3 since. That's a 9-month plateau behind the elbows, not a 3-year one.
+- **His feedback, the durable part:** *"I want to learn more and I didn't find it."* He wants the elite coach's
+  reasoning, the load rationale, the 2–3 block aim with projections, and one line about him. The automation
+  stays ("saves tons of my work"). Rule `coach-thinking`. `brain/roadmap.md` now holds the B8 → B11
+  projection and gets graded every block. The 🎯 summary part plus a `## Coach's thinking` section are
+  enforced by `review_notify --check`.
+- **The coach-side lesson:** the reviews became compliance audits. Each incident added a check, and nothing
+  asked the review to teach or look forward. Name the breach, then spend the words on why and where next.
+- **Open:** pull-up/dip goal currency (he "never defined it"). Recommended e1RM ≤@8.5 for all five, re-set at
+  the B8 review (the yearly check). Dec 18: the elbows.

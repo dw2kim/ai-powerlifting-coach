@@ -36,6 +36,11 @@ You are writing the athlete's WEEKLY check-in, delivered to Telegram. It must:
 - Cover: data readiness, each Big-5 lift (top set vs plan + trend), an RPE watch, a one-line
   accessory note, this-block and long-term (cross-block) progress, and one sharp directive
   for next week.
+- He wants to LEARN the program, not just be audited (`coach-thinking`). Close with two lines:
+  🧠 one teaching line, i.e. the coaching principle behind this week's most important number (why
+  it was written that way, or what this week's result says about how he responds to training);
+  🎯 one line tying this week to the block's aim and the ROADMAP projection (on track / ahead /
+  behind, and what next week has to do about it). Earned by his numbers, never generic motivation.
 - Back checks are BY EXCEPTION since 2026-12-04 (`back-check-by-exception`): the athlete no
   longer sends a daily word, and silence reads as fine. Do NOT ask for checks and do NOT
   list "missing" ones. Mention the back only if a session in `compliance.sessions` was
@@ -66,6 +71,7 @@ def gather_context() -> str:
         ("CURRENT BLOCK (plan, standing orders, where-we-are)", _read("brain/current-block.md")),
         ("ACTIVE ISSUES (injuries / restrictions)", _read("brain/active-issues.md")),
         ("PRIOR BLOCK REVIEWS (index + verdicts)", _read("reviews/README.md")),
+        ("ROADMAP (multi-block aim + projection, coach-thinking)", _read("brain/roadmap.md")),
     ]
     return "\n\n".join(f"## {title}\n{body.strip()}" for title, body in parts if body.strip())
 
@@ -82,7 +88,8 @@ def build_user_prompt(stats: dict, context: str) -> str:
         "------\n\n"
         "Write the weekly Telegram review now. Lead with a one-line header "
         "(block / week / data-readiness). Then the Big 5, the RPE watch, accessories, "
-        "progress (this block + long-term), and the next-week directive."
+        "progress (this block + long-term), the next-week directive, and the closing 🧠 teaching "
+        "line and 🎯 roadmap line."
     )
 
 

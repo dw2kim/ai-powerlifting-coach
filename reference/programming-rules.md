@@ -509,8 +509,23 @@
   at lunch, then the draft that night is built from it and carries it in the same PR. Amends
   `review-with-draft`: same pair, two landings. [FB 2026-12-05]
 - **review-summary** — Every block review **opens with a `## Summary`** in short bullets: **🔧 Improve ·
-  ✅ Did well · ➡️ Continue · ❓ Questions for you · 📌 Worth mentioning**. Real numbers, one line each.
-  Questions are aimed at a design decision, not filler. `review_notify --check` enforces it. [FB 2026-12-05]
+  ✅ Did well · ➡️ Continue · ❓ Questions for you · 📌 Worth mentioning · 🎯 Where this is going**. Real
+  numbers, one line each. Questions are aimed at a design decision, not filler. 🎯 holds the next block's
+  targets, the projection against the goals (`brain/roadmap.md`), and a last bullet that starts
+  **"Coach:"**: one line to him about his circumstances, progress or mistake. `review_notify --check`
+  enforces it. [FB 2026-12-05, 🎯 FB 2026-12-06]
+- **coach-thinking** — **He wants to learn the program, not just run it.** Every block **draft** and every
+  block **review** carries a `## Coach's thinking` section. It explains the WHY behind the numbers like an
+  elite coach would to an athlete he respects: the anchor each primary load comes from (which logged set,
+  which %, which RPE), what last block showed that changed it, the principle behind the block's shape, and
+  the **2–3 block projection from `brain/roadmap.md`**. The review **grades** the roadmap's projected-vs-actual
+  table for the block and re-projects the next blocks. The draft **starts from** the roadmap. The weekly
+  Telegram ends with one teaching line and one line tying the week to the block's aim. Teach, don't
+  audit: breaches still get named, but they're never most of the words. Tone stays per CLAUDE.md: direct,
+  dry, no cheerleading. The "Coach:" line is earned by the numbers, not generic motivation.
+  **Why:** "I want to learn more and I didn't find it… the rationale behind why you're choosing the load
+  that way, what we are aiming for in the next 2, 3 blocks, and how we are projecting it." Automation stays
+  as is ("saves tons of my work"). [FB 2026-12-06]
 - **review-status-emoji** — Every review (session, weekly, block) reports the Big-5 progress
   with a **status emoji** per lift so it's glanceable: 🟢 great (e1RM up / cap held / ahead of
   plan) · 🟡 okay (flat / on plan) · 🔴 needs attention (down, or RPE-cap breach). Show **how

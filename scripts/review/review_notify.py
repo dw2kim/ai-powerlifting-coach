@@ -1,15 +1,21 @@
 """The block review's summary: check it's there, and send it to Telegram.
 
 Rule `review-summary` (FB 2026-12-05): every block review opens with a `## Summary` of short bullets
-under five fixed parts. He reads it on the phone before tonight's draft, so the parts are fixed and
+under six fixed parts. He reads it on the phone before tonight's draft, so the parts are fixed and
 the check is mechanical:
 
-    🔧 Improve · ✅ Did well · ➡️ Continue · ❓ Questions for you · 📌 Worth mentioning
+    🔧 Improve · ✅ Did well · ➡️ Continue · ❓ Questions for you · 📌 Worth mentioning ·
+    🎯 Where this is going
+
+Rule `coach-thinking` (FB 2026-12-06): 🎯 carries the projection (`brain/roadmap.md`) and a last bullet
+that starts "Coach:", one line to him. The review body must also have a `## Coach's thinking` section:
+he asked to learn the program, not just be audited on it.
 
 Two uses:
 
   --check   The noon review session runs this before it commits. Exit 1 if the summary or any
-            part of it is missing, or a part has no bullet.
+            of its six parts is missing, a part has no bullet, 🎯's last bullet doesn't start
+            "Coach:", or the review has no `## Coach's thinking` section.
   (default) Send the summary to Telegram. Run by the `review-ready` Action, which the noon session
             dispatches once (`review-before-the-draft`). The session has no Telegram token.
 
@@ -37,11 +43,14 @@ PARTS = (
     ("continue", "➡️", "Continue"),
     ("questions", "❓", "Questions for you"),
     ("mention", "📌", "Worth mentioning"),
+    ("going", "🎯", "Where this is going"),
 )
 
 _SUMMARY_HEADING = re.compile(r"^##\s+(?:\d+\.\s*)?Summary\b", re.IGNORECASE)
+_THINKING_HEADING = re.compile(r"^##\s+(?:\d+\.\s*)?Coach['’]s thinking\b", re.IGNORECASE | re.MULTILINE)
 _PART_HEADING = re.compile(r"^(?:#{3,4}\s+|\*\*)(?P<text>.+?)(?:\*\*)?\s*:?\s*$")
 _BULLET = re.compile(r"^\s*[-*]\s+")
+_COACH_LINE = re.compile(r"^[*_\s]*coach[*_\s]*:", re.IGNORECASE)
 
 
 def summary_block(text: str) -> str | None:
@@ -96,6 +105,11 @@ def problems(text: str) -> list[str]:
             issues.append(f"Summary is missing {emoji} {heading}")
         elif not found[key]:
             issues.append(f"Summary's {emoji} {heading} has no bullet")
+    going = found.get("going")
+    if going and not _COACH_LINE.match(going[-1]):
+        issues.append("Summary's 🎯 Where this is going needs a last bullet starting \"Coach:\" (rule coach-thinking)")
+    if not _THINKING_HEADING.search(text):
+        issues.append("no `## Coach's thinking` section (rule coach-thinking)")
     return issues
 
 
@@ -169,7 +183,8 @@ def main() -> None:
             print(f"✗ {i}")
         if issues:
             sys.exit(1)
-        print(f"✓ {bid} review has its summary: improve, did well, continue, questions, worth mentioning")
+        print(f"✓ {bid} review has its summary (improve, did well, continue, questions, worth mentioning, "
+              f"where this is going + Coach: line) and its Coach's thinking section")
         return
     for i in issues:
         print(f"⚠️ {i} (sending what there is)")

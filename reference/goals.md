@@ -14,8 +14,19 @@ is 3–5 years for the achievable ones; weighted pull-up/dip likely longer.
 | Low-bar Squat | 260 | 6 plates | 227.5 | +32.5 |
 | Bench Press | 160 | 3.5 plates | 132.5 | +27.5 |
 | Sumo Deadlift | 260 | 6 plates | 222.5 | +37.5 |
-| Weighted Pull-up | BW+70 | — | BW+41 | +29 |
-| Weighted Dip | BW+70 | — | BW+41 | +29 |
+| Weighted Pull-up | BW+70 e1RM | — | ~BW+53 e1RM | +17 |
+| Weighted Dip | BW+70 e1RM | — | ~BW+68 e1RM | +2 |
+
+> ✅ **One currency for all five lifts (athlete, 2026-12-06): e1RM (Epley) from a clean working set at ≤@8.5.**
+> Weighted lifts count total load (BW 180 lb + plates); targets are written as BW+kg of e1RM. A set above @8.5
+> doesn't count toward a goal, however heavy. Before this, the pull-up/dip "current 1RM BW+41 kg" was the
+> working-triple load (BW+90×3), which made those goals look further off than they were. The April values
+> above are restated as e1RM. Reasoning: `reviews/retro-2026-B01-B07.md` §7.1.
+> - **Pull-up:** lifetime BW+70 kg e1RM (≈ BW+120×3). 12-month BW+58 kg e1RM (= BW+100×3 @≤8.5), **if the
+>   elbows are cleared**. Clean best now ~BW+53 kg (BW+90×3 @8, B5); the BW+95×3 @9.5 doesn't count.
+> - **Dip:** lifetime BW+70 kg e1RM, and **not raised past it**. On reaching it the dip goes to maintenance
+>   and its pressing volume goes to bench (two partially torn shoulder tendons, `brain/active-issues.md`).
+>   Clean best now ~BW+66.5 kg (BW+100×5 @7, B7).
 
 **Pull-up / dip targets**: re-scoped from BW+100 to BW+70 after an honest feasibility
 conversation (shoulder history + age). BW+100 is a "unicorn stretch" if shoulders hold;
@@ -30,8 +41,8 @@ Assumes steady 4-day training, no major injury setback, one true deload block pe
 | Squat | 240 kg | 227.5 | +12.5 kg, steady. Strongest lift. |
 | Bench | 142.5 kg | 132.5 | +10 kg. Shoulder-limited — aggressive but doable if shoulder holds. |
 | Sumo DL | 235 kg | 222.5 | +12.5 kg. Form fix (hitching) is part of this. |
-| Weighted Pull-up | BW+55 | BW+41 | +14 kg. Tall order, achievable with focused blocks. |
-| Weighted Dip | BW+50 | BW+41 | +9 kg. Shoulder-limited. |
+| Weighted Pull-up | BW+58 e1RM | ~BW+53 e1RM | Re-set 2026-12-06 (was "BW+55" in working-triple terms). = BW+100×3 @≤8.5. Elbow-limited. |
+| Weighted Dip | BW+70 e1RM | ~BW+68 e1RM | Re-set 2026-12-06 (the old BW+50 was met in April as e1RM). Lifetime goal, then maintenance. Shoulder-limited. |
 
 ## Next quarter (Q2 2026 — current)
 

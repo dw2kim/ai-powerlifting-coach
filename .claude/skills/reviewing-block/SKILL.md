@@ -45,7 +45,12 @@ athlete's planning surface (planned loads, RPE targets, athlete notes) — usefu
      - **❓ Questions for you**: what the log can't answer, aimed at a design decision ("was the
        fear the shoulder or missing the rep? shoulder → X, missing → Y"). Never filler.
      - **📌 Worth mentioning**: the rest: coach's own mistakes, health flags, a pattern to watch.
-     `python -m scripts.review.review_notify --check` validates it.
+     - **🎯 Where this is going** (`coach-thinking`, FB 2026-12-06): the next block's key targets, the
+       2–3 block projection against the 12-month goals (from `brain/roadmap.md`, re-projected after
+       this block), and a **last bullet starting "Coach:"**: one line to him about his circumstances,
+       his progress or his mistake. Earned by the numbers, never generic.
+     `python -m scripts.review.review_notify --check` validates it, including the "Coach:" line and
+     the `## Coach's thinking` section below.
    - **1. What's been done** — block summary + a Big-5 plan-vs-actual table with real e1RMs.
      Per `review-status-emoji`: show each Big-5 lift's **e1RM delta vs the prior block** (read
      the prior `reviews/<id>.md`) and a **status emoji** — 🟢 great · 🟡 okay/flat · 🔴 needs
@@ -55,6 +60,16 @@ athlete's planning surface (planned loads, RPE targets, athlete notes) — usefu
    - **4. Action items** — concrete, carried into the next block. Check off ones already addressed.
    - **Coach's notes — power & health** — one short paragraph each. Tie to the Big-5 weak points
      and to `brain/active-issues.md` (shoulder).
+   - **`## Coach's thinking`** (`coach-thinking`, required by `review_notify --check`). This is where he
+     learns, so teach rather than audit:
+     - **Why it happened:** the mechanism behind this block's biggest move and its biggest miss. Example:
+       *"bench moved because frequency changed, not effort. Same set two blocks running under one
+       exposure, then +9 with two."*
+     - **Grade the roadmap:** fill this block's rows in `brain/roadmap.md`'s graded table (projected,
+       actual, hit, why), then re-project the next 2–3 blocks there. Strike through superseded
+       projections; don't delete them. Show the updated projection table here.
+     - **What I'd do as his coach next, and why**, in plain terms. This becomes the draft's brief.
+     Breaches still get named in section 3, but they shouldn't be most of the review's words.
 5. **Write the block's maxes back to `data/maxes.md`.** The review is the only place real
    e1RMs get computed, and `designing-training-block` anchors prescriptions off that file —
    if the review doesn't write them, nothing does. (It sat at "values as of Block 2 start"

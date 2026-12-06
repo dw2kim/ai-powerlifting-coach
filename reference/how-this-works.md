@@ -34,8 +34,8 @@ When a training session is reported:
 | Weekly | Sunday (or end-of-week ping) | Volume/intensity/RPE trend, next-week flags |
 | Weekly make-up | Friday 12:00 ET, automatic | Missed accessories → one home routine in Hevy for the weekend (`weekend-makeup`) |
 | Block | End of W4 (W5 is deload — plan next block during it) | Full debrief, archive block, plan next |
-| Quarterly | End of Q | Goal-pacing check vs 12-month targets |
-| Yearly | End of calendar year | Lifetime goal pacing + structural changes |
+| Quarterly | Every block review (graded in `brain/roadmap.md`, `coach-thinking`) | Goal-pacing check vs 12-month targets. *(The standalone quarterly never ran; first done 2026-12-06 in `reviews/retro-2026-B01-B07.md`, now built into each block review.)* |
+| Yearly | End of calendar year (2026: the B8 review, ~Jan 1) | Lifetime goal pacing + structural changes + re-set goals |
 | Incident | On demand (injury, travel, illness) | Incident note, active-issues update, protocol application |
 
 ## Conventions
