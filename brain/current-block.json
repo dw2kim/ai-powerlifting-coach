@@ -908,9 +908,7 @@
         {
           "name": "Seated Wrist Extension (Barbell)",
           "tier": "accessory",
-          "hold": true,
-          "hold_reason": "ELBOWS 12-10: tendon loading, pain-gated. Never logged (forearms 0 sets in 180 days); light start, the log sets it.",
-          "notes": "• For the LEFT (outer) elbow. Do both arms\n• DB, one arm, palm DOWN, forearm on thigh/bench\n• 3 s up, 3 s down. Slow is the point\n• ≤3/10 pain, no flare next morning\n• 3x15 -> 3x20 clean twice -> +5 lb, back to 15",
+          "notes": "• For the LEFT (outer) elbow. Do both arms\n• DB, one arm, palm DOWN, forearm on thigh/bench\n• 3 s up, 3 s down. Slow is the point\n• ≤3/10 pain, no flare next morning\n• 3x15 → 3x20; 3x20 clean twice → +5 lb, back to 3x15. Log what you did: the Saturday sync follows it",
           "sets": [
             {
               "type": "normal",
@@ -933,9 +931,7 @@
         {
           "name": "Seated Palms Up Wrist Curl",
           "tier": "accessory",
-          "hold": true,
-          "hold_reason": "ELBOWS 12-10: tendon loading, pain-gated. Never logged (forearms 0 sets in 180 days); light start, the log sets it.",
-          "notes": "• For the RIGHT (inner) elbow. Do both arms\n• DB, one arm, palm UP, forearm on thigh/bench\n• 3 s up, 3 s down. Slow is the point\n• ≤3/10 pain, no flare next morning\n• 3x15 -> 3x20 clean twice -> +5 lb, back to 15",
+          "notes": "• For the RIGHT (inner) elbow. Do both arms\n• DB, one arm, palm UP, forearm on thigh/bench\n• 3 s up, 3 s down. Slow is the point\n• ≤3/10 pain, no flare next morning\n• 3x15 → 3x20; 3x20 clean twice → +5 lb, back to 3x15. Log what you did: the Saturday sync follows it",
           "sets": [
             {
               "type": "normal",
@@ -1204,28 +1200,23 @@
           "display_load": "BW",
           "hold": true,
           "hold_reason": "ELBOWS 12-10: strike 1 on 12-08 (7/10 last set, worse next morning) at BW+65/45. Pain-gated test from bodyweight, +15-20 lb/week only when green. Load is the restriction; the sync must not rebase it.",
-          "notes": "• Strike 1 was 12-08 (7/10, worse AM). This is the DECIDER\n• Bodyweight only, 3x5\n• 3 s down, no bounce at the bottom\n• Cobra straps EVERY working set\n• Wide overhand grip, not neutral\n• Rate the worst rep 0-10 here + next AM better/same/worse\n• >3/10 in a set = stop the pull-up for the day\n• >3/10 or a worse AM = strike 2: pull-up out of B8, see a clinician",
+          "notes": "• Strike 1 was 12-08 (7/10, worse AM). This is the DECIDER\n• Bodyweight only, 3x5 (1 lb = BW). No warm-up set needed\n• 3 s down, no bounce at the bottom\n• Cobra straps EVERY working set\n• Wide overhand grip, not neutral\n• Rate the worst rep 0-10 here + next AM better/same/worse\n• >3/10 in a set = stop the pull-up for the day\n• >3/10 or a worse AM = strike 2\n• Strike 2 = pull-up out of B8: do +1 Straight-Arm PD set instead, and see a clinician",
           "sets": [
             {
-              "type": "warmup",
+              "type": "normal",
               "weight_kg": 0.45359290943563974,
-              "reps": 8
-            },
-            {
-              "type": "normal",
-              "weight_kg": 0.0,
               "reps": 5,
               "rpe": 6
             },
             {
               "type": "normal",
-              "weight_kg": 0.0,
+              "weight_kg": 0.45359290943563974,
               "reps": 5,
               "rpe": 6
             },
             {
               "type": "normal",
-              "weight_kg": 0.0,
+              "weight_kg": 0.45359290943563974,
               "reps": 5,
               "rpe": 6
             }
@@ -1391,9 +1382,7 @@
         {
           "name": "Seated Wrist Extension (Barbell)",
           "tier": "accessory",
-          "hold": true,
-          "hold_reason": "ELBOWS 12-10: tendon loading, pain-gated. Never logged (forearms 0 sets in 180 days); light start, the log sets it.",
-          "notes": "• For the LEFT (outer) elbow. Do both arms\n• DB, one arm, palm DOWN, forearm on thigh/bench\n• 3 s up, 3 s down. Slow is the point\n• ≤3/10 pain, no flare next morning\n• 3x15 -> 3x20 clean twice -> +5 lb, back to 15",
+          "notes": "• For the LEFT (outer) elbow. Do both arms\n• DB, one arm, palm DOWN, forearm on thigh/bench\n• 3 s up, 3 s down. Slow is the point\n• ≤3/10 pain, no flare next morning\n• 3x15 → 3x20; 3x20 clean twice → +5 lb, back to 3x15. Log what you did: the Saturday sync follows it",
           "sets": [
             {
               "type": "normal",
@@ -1416,9 +1405,7 @@
         {
           "name": "Seated Palms Up Wrist Curl",
           "tier": "accessory",
-          "hold": true,
-          "hold_reason": "ELBOWS 12-10: tendon loading, pain-gated. Never logged (forearms 0 sets in 180 days); light start, the log sets it.",
-          "notes": "• For the RIGHT (inner) elbow. Do both arms\n• DB, one arm, palm UP, forearm on thigh/bench\n• 3 s up, 3 s down. Slow is the point\n• ≤3/10 pain, no flare next morning\n• 3x15 -> 3x20 clean twice -> +5 lb, back to 15",
+          "notes": "• For the RIGHT (inner) elbow. Do both arms\n• DB, one arm, palm UP, forearm on thigh/bench\n• 3 s up, 3 s down. Slow is the point\n• ≤3/10 pain, no flare next morning\n• 3x15 → 3x20; 3x20 clean twice → +5 lb, back to 3x15. Log what you did: the Saturday sync follows it",
           "sets": [
             {
               "type": "normal",
@@ -1860,9 +1847,7 @@
         {
           "name": "Seated Wrist Extension (Barbell)",
           "tier": "accessory",
-          "hold": true,
-          "hold_reason": "ELBOWS 12-10: tendon loading, pain-gated. Never logged (forearms 0 sets in 180 days); light start, the log sets it.",
-          "notes": "• For the LEFT (outer) elbow. Do both arms\n• DB, one arm, palm DOWN, forearm on thigh/bench\n• 3 s up, 3 s down. Slow is the point\n• ≤3/10 pain, no flare next morning\n• 3x15 -> 3x20 clean twice -> +5 lb, back to 15",
+          "notes": "• For the LEFT (outer) elbow. Do both arms\n• DB, one arm, palm DOWN, forearm on thigh/bench\n• 3 s up, 3 s down. Slow is the point\n• ≤3/10 pain, no flare next morning\n• 3x15 → 3x20; 3x20 clean twice → +5 lb, back to 3x15. Log what you did: the Saturday sync follows it",
           "sets": [
             {
               "type": "normal",
@@ -1885,9 +1870,7 @@
         {
           "name": "Seated Palms Up Wrist Curl",
           "tier": "accessory",
-          "hold": true,
-          "hold_reason": "ELBOWS 12-10: tendon loading, pain-gated. Never logged (forearms 0 sets in 180 days); light start, the log sets it.",
-          "notes": "• For the RIGHT (inner) elbow. Do both arms\n• DB, one arm, palm UP, forearm on thigh/bench\n• 3 s up, 3 s down. Slow is the point\n• ≤3/10 pain, no flare next morning\n• 3x15 -> 3x20 clean twice -> +5 lb, back to 15",
+          "notes": "• For the RIGHT (inner) elbow. Do both arms\n• DB, one arm, palm UP, forearm on thigh/bench\n• 3 s up, 3 s down. Slow is the point\n• ≤3/10 pain, no flare next morning\n• 3x15 → 3x20; 3x20 clean twice → +5 lb, back to 3x15. Log what you did: the Saturday sync follows it",
           "sets": [
             {
               "type": "normal",
@@ -2157,7 +2140,7 @@
           "display_load": "BW+20",
           "hold": true,
           "hold_reason": "ELBOWS 12-10: strike 1 on 12-08 (7/10 last set, worse next morning) at BW+65/45. Pain-gated test from bodyweight, +15-20 lb/week only when green. Load is the restriction; the sync must not rebase it.",
-          "notes": "• ONLY if 12-15 was green (≤3/10, AM same/better)\n• Not green? Strike 2: skip this, do +1 set of Straight-Arm PD, book the clinician\n• BW+20, 3x5\n• 3 s down, no bounce at the bottom\n• Cobra straps EVERY working set\n• Wide overhand grip, not neutral\n• Rate the worst rep 0-10 here + next AM better/same/worse\n• >3/10 in a set = stop the pull-up for the day",
+          "notes": "• ONLY if 12-15 was green (≤3/10, AM same/better)\n• 12-15 not green = strike 2\n• Strike 2 = pull-up out of B8: do +1 Straight-Arm PD set instead, and see a clinician\n• BW+20, 3x5\n• 3 s down, no bounce at the bottom\n• Cobra straps EVERY working set\n• Wide overhand grip, not neutral\n• Rate the worst rep 0-10 here + next AM better/same/worse\n• >3/10 in a set = stop the pull-up for the day",
           "sets": [
             {
               "type": "warmup",
@@ -2324,9 +2307,7 @@
         {
           "name": "Seated Wrist Extension (Barbell)",
           "tier": "accessory",
-          "hold": true,
-          "hold_reason": "ELBOWS 12-10: tendon loading, pain-gated. Never logged (forearms 0 sets in 180 days); light start, the log sets it.",
-          "notes": "• For the LEFT (outer) elbow. Do both arms\n• DB, one arm, palm DOWN, forearm on thigh/bench\n• 3 s up, 3 s down. Slow is the point\n• ≤3/10 pain, no flare next morning\n• 3x15 -> 3x20 clean twice -> +5 lb, back to 15",
+          "notes": "• For the LEFT (outer) elbow. Do both arms\n• DB, one arm, palm DOWN, forearm on thigh/bench\n• 3 s up, 3 s down. Slow is the point\n• ≤3/10 pain, no flare next morning\n• 3x15 → 3x20; 3x20 clean twice → +5 lb, back to 3x15. Log what you did: the Saturday sync follows it",
           "sets": [
             {
               "type": "normal",
@@ -2349,9 +2330,7 @@
         {
           "name": "Seated Palms Up Wrist Curl",
           "tier": "accessory",
-          "hold": true,
-          "hold_reason": "ELBOWS 12-10: tendon loading, pain-gated. Never logged (forearms 0 sets in 180 days); light start, the log sets it.",
-          "notes": "• For the RIGHT (inner) elbow. Do both arms\n• DB, one arm, palm UP, forearm on thigh/bench\n• 3 s up, 3 s down. Slow is the point\n• ≤3/10 pain, no flare next morning\n• 3x15 -> 3x20 clean twice -> +5 lb, back to 15",
+          "notes": "• For the RIGHT (inner) elbow. Do both arms\n• DB, one arm, palm UP, forearm on thigh/bench\n• 3 s up, 3 s down. Slow is the point\n• ≤3/10 pain, no flare next morning\n• 3x15 → 3x20; 3x20 clean twice → +5 lb, back to 3x15. Log what you did: the Saturday sync follows it",
           "sets": [
             {
               "type": "normal",
@@ -2560,9 +2539,7 @@
         {
           "name": "Seated Wrist Extension (Barbell)",
           "tier": "accessory",
-          "hold": true,
-          "hold_reason": "ELBOWS 12-10: tendon loading, pain-gated. Never logged (forearms 0 sets in 180 days); light start, the log sets it.",
-          "notes": "• For the LEFT (outer) elbow. Do both arms\n• DB, one arm, palm DOWN, forearm on thigh/bench\n• 3 s up, 3 s down. Slow is the point\n• ≤3/10 pain, no flare next morning\n• 3x15 -> 3x20 clean twice -> +5 lb, back to 15",
+          "notes": "• For the LEFT (outer) elbow. Do both arms\n• DB, one arm, palm DOWN, forearm on thigh/bench\n• 3 s up, 3 s down. Slow is the point\n• ≤3/10 pain, no flare next morning\n• 3x15 → 3x20; 3x20 clean twice → +5 lb, back to 3x15. Log what you did: the Saturday sync follows it",
           "sets": [
             {
               "type": "normal",
@@ -2585,9 +2562,7 @@
         {
           "name": "Seated Palms Up Wrist Curl",
           "tier": "accessory",
-          "hold": true,
-          "hold_reason": "ELBOWS 12-10: tendon loading, pain-gated. Never logged (forearms 0 sets in 180 days); light start, the log sets it.",
-          "notes": "• For the RIGHT (inner) elbow. Do both arms\n• DB, one arm, palm UP, forearm on thigh/bench\n• 3 s up, 3 s down. Slow is the point\n• ≤3/10 pain, no flare next morning\n• 3x15 -> 3x20 clean twice -> +5 lb, back to 15",
+          "notes": "• For the RIGHT (inner) elbow. Do both arms\n• DB, one arm, palm UP, forearm on thigh/bench\n• 3 s up, 3 s down. Slow is the point\n• ≤3/10 pain, no flare next morning\n• 3x15 → 3x20; 3x20 clean twice → +5 lb, back to 3x15. Log what you did: the Saturday sync follows it",
           "sets": [
             {
               "type": "normal",
@@ -3214,7 +3189,7 @@
           "display_load": "BW+35",
           "hold": true,
           "hold_reason": "ELBOWS 12-10: strike 1 on 12-08 (7/10 last set, worse next morning) at BW+65/45. Pain-gated test from bodyweight, +15-20 lb/week only when green. Load is the restriction; the sync must not rebase it.",
-          "notes": "• ONLY if the last pull-up was green. Else repeat last week\n• Any strike 2 = pull-up out, see a clinician\n• BW+35, 3x5\n• 3 s down, no bounce at the bottom\n• Cobra straps EVERY working set\n• Wide overhand grip, not neutral\n• Rate the worst rep 0-10 here + next AM better/same/worse\n• >3/10 in a set = stop the pull-up for the day",
+          "notes": "• Last pull-up green → BW+35, 3x5\n• Last pull-up a strike → back to your last GREEN load (BW if W3 failed). Never repeat a load that just failed\n• Two strikes in a row\n• Strike 2 = pull-up out of B8: do +1 Straight-Arm PD set instead, and see a clinician\n• 3 s down, no bounce at the bottom\n• Cobra straps EVERY working set\n• Wide overhand grip, not neutral\n• Rate the worst rep 0-10 here + next AM better/same/worse\n• >3/10 in a set = stop the pull-up for the day",
           "sets": [
             {
               "type": "warmup",
@@ -3401,9 +3376,7 @@
         {
           "name": "Seated Wrist Extension (Barbell)",
           "tier": "accessory",
-          "hold": true,
-          "hold_reason": "ELBOWS 12-10: tendon loading, pain-gated. Never logged (forearms 0 sets in 180 days); light start, the log sets it.",
-          "notes": "• For the LEFT (outer) elbow. Do both arms\n• DB, one arm, palm DOWN, forearm on thigh/bench\n• 3 s up, 3 s down. Slow is the point\n• ≤3/10 pain, no flare next morning\n• 3x15 -> 3x20 clean twice -> +5 lb, back to 15",
+          "notes": "• For the LEFT (outer) elbow. Do both arms\n• DB, one arm, palm DOWN, forearm on thigh/bench\n• 3 s up, 3 s down. Slow is the point\n• ≤3/10 pain, no flare next morning\n• 3x15 → 3x20; 3x20 clean twice → +5 lb, back to 3x15. Log what you did: the Saturday sync follows it",
           "sets": [
             {
               "type": "normal",
@@ -3426,9 +3399,7 @@
         {
           "name": "Seated Palms Up Wrist Curl",
           "tier": "accessory",
-          "hold": true,
-          "hold_reason": "ELBOWS 12-10: tendon loading, pain-gated. Never logged (forearms 0 sets in 180 days); light start, the log sets it.",
-          "notes": "• For the RIGHT (inner) elbow. Do both arms\n• DB, one arm, palm UP, forearm on thigh/bench\n• 3 s up, 3 s down. Slow is the point\n• ≤3/10 pain, no flare next morning\n• 3x15 -> 3x20 clean twice -> +5 lb, back to 15",
+          "notes": "• For the RIGHT (inner) elbow. Do both arms\n• DB, one arm, palm UP, forearm on thigh/bench\n• 3 s up, 3 s down. Slow is the point\n• ≤3/10 pain, no flare next morning\n• 3x15 → 3x20; 3x20 clean twice → +5 lb, back to 3x15. Log what you did: the Saturday sync follows it",
           "sets": [
             {
               "type": "normal",
@@ -3858,9 +3829,7 @@
         {
           "name": "Seated Wrist Extension (Barbell)",
           "tier": "accessory",
-          "hold": true,
-          "hold_reason": "ELBOWS 12-10: tendon loading, pain-gated. Never logged (forearms 0 sets in 180 days); light start, the log sets it.",
-          "notes": "• For the LEFT (outer) elbow. Do both arms\n• DB, one arm, palm DOWN, forearm on thigh/bench\n• 3 s up, 3 s down. Slow is the point\n• ≤3/10 pain, no flare next morning\n• 3x15 -> 3x20 clean twice -> +5 lb, back to 15",
+          "notes": "• For the LEFT (outer) elbow. Do both arms\n• DB, one arm, palm DOWN, forearm on thigh/bench\n• 3 s up, 3 s down. Slow is the point\n• ≤3/10 pain, no flare next morning\n• 3x15 → 3x20; 3x20 clean twice → +5 lb, back to 3x15. Log what you did: the Saturday sync follows it",
           "sets": [
             {
               "type": "normal",
@@ -3883,9 +3852,7 @@
         {
           "name": "Seated Palms Up Wrist Curl",
           "tier": "accessory",
-          "hold": true,
-          "hold_reason": "ELBOWS 12-10: tendon loading, pain-gated. Never logged (forearms 0 sets in 180 days); light start, the log sets it.",
-          "notes": "• For the RIGHT (inner) elbow. Do both arms\n• DB, one arm, palm UP, forearm on thigh/bench\n• 3 s up, 3 s down. Slow is the point\n• ≤3/10 pain, no flare next morning\n• 3x15 -> 3x20 clean twice -> +5 lb, back to 15",
+          "notes": "• For the RIGHT (inner) elbow. Do both arms\n• DB, one arm, palm UP, forearm on thigh/bench\n• 3 s up, 3 s down. Slow is the point\n• ≤3/10 pain, no flare next morning\n• 3x15 → 3x20; 3x20 clean twice → +5 lb, back to 3x15. Log what you did: the Saturday sync follows it",
           "sets": [
             {
               "type": "normal",
@@ -4096,7 +4063,7 @@
           ],
           "superset_id": null,
           "hold": true,
-          "hold_reason": "ELBOWS 12-10: 125 is the hold (you ran 135 on 12-07). Pain-gated."
+          "hold_reason": "ELBOWS 12-10: W5 deload 105 (held at 125 in W1-W4). Pain-gated."
         },
         {
           "name": "Side Plank",
@@ -4135,28 +4102,23 @@
           "display_load": "BW",
           "hold": true,
           "hold_reason": "ELBOWS 12-10: strike 1 on 12-08 (7/10 last set, worse next morning) at BW+65/45. Pain-gated test from bodyweight, +15-20 lb/week only when green. Load is the restriction; the sync must not rebase it.",
-          "notes": "• Deload: bodyweight 3x5\n• 3 s down, no bounce at the bottom\n• Cobra straps EVERY working set\n• Wide overhand grip, not neutral\n• Rate the worst rep 0-10 here + next AM better/same/worse\n• >3/10 in a set = stop the pull-up for the day",
+          "notes": "• Deload: bodyweight 3x5 (1 lb = BW). No warm-up set needed\n• 3 s down, no bounce at the bottom\n• Cobra straps EVERY working set\n• Wide overhand grip, not neutral\n• Rate the worst rep 0-10 here + next AM better/same/worse\n• >3/10 in a set = stop the pull-up for the day\n• Strike 2 = pull-up out of B8: do +1 Straight-Arm PD set instead, and see a clinician",
           "sets": [
             {
-              "type": "warmup",
+              "type": "normal",
               "weight_kg": 0.45359290943563974,
-              "reps": 8
-            },
-            {
-              "type": "normal",
-              "weight_kg": 0.0,
               "reps": 5,
               "rpe": 6
             },
             {
               "type": "normal",
-              "weight_kg": 0.0,
+              "weight_kg": 0.45359290943563974,
               "reps": 5,
               "rpe": 6
             },
             {
               "type": "normal",
-              "weight_kg": 0.0,
+              "weight_kg": 0.45359290943563974,
               "reps": 5,
               "rpe": 6
             }
@@ -4316,9 +4278,7 @@
         {
           "name": "Seated Wrist Extension (Barbell)",
           "tier": "accessory",
-          "hold": true,
-          "hold_reason": "ELBOWS 12-10: tendon loading, pain-gated. Never logged (forearms 0 sets in 180 days); light start, the log sets it.",
-          "notes": "• For the LEFT (outer) elbow. Do both arms\n• DB, one arm, palm DOWN, forearm on thigh/bench\n• 3 s up, 3 s down. Slow is the point\n• ≤3/10 pain, no flare next morning\n• 3x15 -> 3x20 clean twice -> +5 lb, back to 15",
+          "notes": "• For the LEFT (outer) elbow. Do both arms\n• DB, one arm, palm DOWN, forearm on thigh/bench\n• 3 s up, 3 s down. Slow is the point\n• ≤3/10 pain, no flare next morning\n• 3x15 → 3x20; 3x20 clean twice → +5 lb, back to 3x15. Log what you did: the Saturday sync follows it",
           "sets": [
             {
               "type": "normal",
@@ -4341,9 +4301,7 @@
         {
           "name": "Seated Palms Up Wrist Curl",
           "tier": "accessory",
-          "hold": true,
-          "hold_reason": "ELBOWS 12-10: tendon loading, pain-gated. Never logged (forearms 0 sets in 180 days); light start, the log sets it.",
-          "notes": "• For the RIGHT (inner) elbow. Do both arms\n• DB, one arm, palm UP, forearm on thigh/bench\n• 3 s up, 3 s down. Slow is the point\n• ≤3/10 pain, no flare next morning\n• 3x15 -> 3x20 clean twice -> +5 lb, back to 15",
+          "notes": "• For the RIGHT (inner) elbow. Do both arms\n• DB, one arm, palm UP, forearm on thigh/bench\n• 3 s up, 3 s down. Slow is the point\n• ≤3/10 pain, no flare next morning\n• 3x15 → 3x20; 3x20 clean twice → +5 lb, back to 3x15. Log what you did: the Saturday sync follows it",
           "sets": [
             {
               "type": "normal",
@@ -4489,7 +4447,7 @@
           ],
           "superset_id": null,
           "hold": true,
-          "hold_reason": "ELBOWS 12-10: held at 145, under the flare-week 175 and the plan's 165-170. Straps fine, wide overhand. Pain-gated."
+          "hold_reason": "ELBOWS 12-10: W5 deload 130 (held at 145 in W1-W4). Pain-gated."
         },
         {
           "name": "Leg Extension (Machine)",
@@ -4743,7 +4701,7 @@
           ],
           "superset_id": null,
           "hold": true,
-          "hold_reason": "ELBOWS 12-10: held at 140, under the flare-week 145. Upright, no swing. Pain-gated."
+          "hold_reason": "ELBOWS 12-10: W5 deload 120 (held at 140 in W1-W4). Pain-gated."
         },
         {
           "name": "Seated Calf Raise",
@@ -4771,9 +4729,7 @@
         {
           "name": "Seated Wrist Extension (Barbell)",
           "tier": "accessory",
-          "hold": true,
-          "hold_reason": "ELBOWS 12-10: tendon loading, pain-gated. Never logged (forearms 0 sets in 180 days); light start, the log sets it.",
-          "notes": "• For the LEFT (outer) elbow. Do both arms\n• DB, one arm, palm DOWN, forearm on thigh/bench\n• 3 s up, 3 s down. Slow is the point\n• ≤3/10 pain, no flare next morning\n• 3x15 -> 3x20 clean twice -> +5 lb, back to 15",
+          "notes": "• For the LEFT (outer) elbow. Do both arms\n• DB, one arm, palm DOWN, forearm on thigh/bench\n• 3 s up, 3 s down. Slow is the point\n• ≤3/10 pain, no flare next morning\n• 3x15 → 3x20; 3x20 clean twice → +5 lb, back to 3x15. Log what you did: the Saturday sync follows it",
           "sets": [
             {
               "type": "normal",
@@ -4796,9 +4752,7 @@
         {
           "name": "Seated Palms Up Wrist Curl",
           "tier": "accessory",
-          "hold": true,
-          "hold_reason": "ELBOWS 12-10: tendon loading, pain-gated. Never logged (forearms 0 sets in 180 days); light start, the log sets it.",
-          "notes": "• For the RIGHT (inner) elbow. Do both arms\n• DB, one arm, palm UP, forearm on thigh/bench\n• 3 s up, 3 s down. Slow is the point\n• ≤3/10 pain, no flare next morning\n• 3x15 -> 3x20 clean twice -> +5 lb, back to 15",
+          "notes": "• For the RIGHT (inner) elbow. Do both arms\n• DB, one arm, palm UP, forearm on thigh/bench\n• 3 s up, 3 s down. Slow is the point\n• ≤3/10 pain, no flare next morning\n• 3x15 → 3x20; 3x20 clean twice → +5 lb, back to 3x15. Log what you did: the Saturday sync follows it",
           "sets": [
             {
               "type": "normal",

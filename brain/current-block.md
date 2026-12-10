@@ -44,8 +44,8 @@ one job — B7's loads at @8, paused, after a heavy squat.**
 | Day | Session | What's in it | What's out, and why |
 |---|---|---|---|
 | **Mon 12-21** D1 | Squat + Comp Bench | **Squat 430×3, floor only** (post-shot) · 4×4 @355 · Bench 270×2 → @8, lid 285 · Triceps Kickback ⚯ Cable Fly · Iso-Lateral Row · Side Plank | Nothing — but **no squat range**: the shot can mask the back's warning signals for ~72 h |
-| **Tue 12-22** D2 | **Pull-up + Dip** + upper back | Pull-up **BW+20×5 ×3, gated** 🩹 · **Dip BW+100×5 @7.5** (hold) · Straight-Arm PD ⚯ Cable Lateral Raise · Lying Leg Curl · Face Pull · Pallof | **Paused Sumo** (sumo is tomorrow), **Hip Abduction**, **Landmine** |
-| **Wed 12-23** D4 | Sumo + Comp Bench (6s) | Sumo 365×3 + 3×3 @335 🔒 · **Bench 225×6 ×3** (3 sets, not 4) · Hip Thrust · Seated Cable Row · Calf · Reverse Plank | — |
+| **Tue 12-22** D2 | **Pull-up + Dip** + upper back | Pull-up **BW+20×5 ×3, gated** 🩹 · **Dip BW+100×5 @7.5** (hold) · Straight-Arm PD ⚯ Cable Lateral Raise · Lying Leg Curl · Face Pull · **Wrist Ext + Wrist Curl 🩹** · Pallof | **Paused Sumo** (sumo is tomorrow), **Hip Abduction**, **Landmine** |
+| **Wed 12-23** D4 | Sumo + Comp Bench (6s) | Sumo 365×3 + 3×3 @335 🔒 · **Bench 225×6 ×3** (3 sets, not 4) · Hip Thrust · Seated Cable Row · Calf · **Wrist Ext + Wrist Curl 🩹** · Reverse Plank | — |
 | ~~D3~~ | **dropped** | — | 3ct Pause Bench, Lat Pulldown, Leg Extension, Y Raise ⚯ Shrug, Plank skip one week |
 | Thu 12-24 **F1** | *optional* — Travel Fun A | Legs & core, light. See below | — |
 | Sat 12-26 **F2** | *optional* — Travel Fun B | Upper pump. See below | — |
@@ -235,7 +235,8 @@ W3 with D3).
 > 🩹 **2026-12-10: elbows (left lateral / right medial, worse since late Nov). LIVE in Hevy from W1-D3.**
 > **Strike 1 was Tue 12-08** (7/10 on the last set, next morning worse), so the pull-up drops to **bodyweight 3×5 on Tue
 > 12-15, which decides it.** If that's green (≤3/10, next morning same or better): BW+20 in W3, then BW+35 in W4, each gated
-> on the week before. If it's a strike: the pull-up is out of B8, it's replaced by one extra Straight-Arm PD set, and you
+> on the week before. **A strike drops you back to your last green load, never a repeat of the one that failed.** BW is
+> written as 1 lb, with no warm-up set. If it's a strike: the pull-up is out of B8, it's replaced by one extra Straight-Arm PD set, and you
 > see a clinician. Pulldown 145 / row 140 / iso row 125 are held. Wrist work goes on D2 + D4. Squat grip goes 1 finger
 > wider and thumbless on both hands. **Dip and every other lift: no change.** Full version in `active-issues.md` → Elbows.
 
@@ -282,8 +283,8 @@ Loads from the Hevy log (`loads-from-logs`, last 120 days). 3 working sets, **st
 | D4 | Hip Thrust (Smith) *(moved)* | 305 · 305 · 315 · 315 (255) ×8 | Glutes / lockout, after a moderate pull. You called 245 *"too easy"* and ran 315 @7–7.5 | Glute Bridge (Barbell) 225 |
 | D4 | **Seated Cable Row (V) 🔄** 🔒 | ~~140 · 140 · 145 · 145~~ **140 flat (120)** ×12 🩹 | Mid-back. **You'd already swapped this in yourself** (*"120 too light"*, ran 145 @7). Torso upright, no swing | CS Incline Row (DB) 55. **Never barbell bent-over** |
 | D4 | Seated Calf Raise | 100 · 100 · 110 · 110 (90) ×12 | Calves. First cut D4 | Leg-press calf extension. **No standing/barbell calf raise** |
-| D2 + D4 | **Seated Wrist Extension (DB) 🩹** 🔒 | 10 flat ×15, 3 s up / 3 s down | **Left elbow (outer)** → wrist-extensor tendon. Slow loading is what tendons adapt to. ≤3/10, no next-morning flare; 3×20 clean twice → +5 lb. Logged under the barbell template | — |
-| D2 + D4 | **Seated Palms-Up Wrist Curl (DB) 🩹** 🔒 | 15 flat ×15, same tempo | **Right elbow (inner)** → wrist-flexor tendon. Same rules | — |
+| D2 + D4 | **Seated Wrist Extension (DB) 🩹** | 10 ×15 → the log, 3 s up / 3 s down | **Left elbow (outer)** → wrist-extensor tendon. Slow loading is what tendons adapt to. ≤3/10, no next-morning flare. **3×15 → 3×20; 3×20 clean twice → +5 lb, back to 3×15.** Not held: the Saturday sync follows your log. Logged under the barbell template | — |
+| D2 + D4 | **Seated Palms-Up Wrist Curl (DB) 🩹** | 15 ×15 → the log, same tempo | **Right elbow (inner)** → wrist-flexor tendon. Same rules | — |
 
 🔒 = pinned `hold` (deliberately under or off the log; the Saturday sync won't rebase it).
 

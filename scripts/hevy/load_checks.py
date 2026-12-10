@@ -72,8 +72,8 @@ def check_exercise(ex: dict, where: str) -> list[str]:
             if s.get("weight_kg") is None:
                 continue
             lb = _lb(s["weight_kg"])
-            if s.get("type") == "warmup" and abs(lb - _BW_LB) < 0.01:
-                continue  # bodyweight, logged as 1 lb
+            if abs(lb - _BW_LB) < 0.01:
+                continue  # bodyweight, logged as 1 lb (warm-up or a bodyweight working set)
             if not _on_step(lb, BELT_STEP_LB):
                 problems.append(f"{where} {ex['name']}: BW+{lb:g} can't be loaded on a belt "
                                 f"(2.5 lb steps)")

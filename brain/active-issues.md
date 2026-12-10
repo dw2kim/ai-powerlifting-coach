@@ -749,30 +749,35 @@ Per `clinical-override`'s corollary — *write the numbers down, "be careful" is
 > backoff) with a worse next morning**, which makes it strike one. Freezing at BW+65 (item 1 as first proposed) would have
 > repeated the load that just produced a 7. So the pull-up drops to a bodyweight test, and that's what's live:
 > - **W2 (Tue 12-15): BW×5 ×3.** This is the decider. Green → continue. A strike = strike two → out + clinician.
-> - **W3 (Tue 12-22): BW+20×5 ×3**, only if W2 was green. **W4: BW+35×5 ×3**, only if the last one was green, else repeat it.
-> - **W5: BW×5 ×3.** No backoffs from W2; three straight sets. Pain built across the four sets on 12-08, so sets went 4 → 3.
+> - **W3 (Tue 12-22): BW+20×5 ×3**, only if W2 was green. **W4: BW+35×5 ×3**, only if W3 was green. **A strike drops him back to the last green load
+>   (BW if W3 failed). Never repeat a load that just failed.** Corrected 12-10 after the code review: the first wording
+>   ("else repeat it") sent him back to the failed load, which is the exact mistake this note is fixing.
+> - **W5: BW×5 ×3.** Bodyweight is written as **1 lb**, his logging convention, with no warm-up set. No backoffs from W2; three straight sets. Pain built across the four sets on 12-08, so sets went 4 → 3.
 > - Lat Pulldown went to **145** (not the 155 first proposed), for the same reason.
 > - Earn-back rule below (≤2/10 twice → +10, ceiling BW+85) is **superseded** by the gated W3/W4 loads.
-> Items 2–7 below stand as written.
+> Items 1, 3 and 5 are corrected below to match. Items 2–7 below are the live text.
 
 **The trade: stricter on load, more realistic on pain.** Rule #3 ("any pain ends it") was not the rule in
 practice. On 12-08 he finished all four sets with *"hurts a bit"*. A tendon does not need zero pain, but it does
 need a cap on load. Volume and target muscles stay the same. Load is frozen on one lift.
 
-1. **Pull-up load frozen at W1 for W2–W4:** **BW+65×4**, backoffs **BW+45×5 ×3**. This replaces 75 / 85 / 90.
-   W5 deload unchanged (BW+45×5, backoffs 35). 3 s down, no bounce out of the bottom, **cobra straps on every
-   working set**, wide pronated. The sets don't change, only the load.
-   **Earn-back:** two pull-up sessions in a row at **≤2/10** with a normal next morning → +10 lb the next
-   session. **B8 ceiling BW+85.** Earliest path: W2 and W3 clean → W4 at BW+75.
+1. **Pull-up: bodyweight test, then gated.** **W2 BW×5 ×3** (the decider), **W3 BW+20×5 ×3** if W2 was green, **W4
+   BW+35×5 ×3** if W3 was green, **W5 BW×5 ×3**. A strike drops him to the last green load. Bodyweight is written
+   as 1 lb, with no warm-up set. No backoffs. 3 s down, no bounce out of the bottom, **cobra straps on every working
+   set**, wide pronated.
+   ~~Pull-up load frozen at W1 for W2–W4: BW+65×4, backoffs BW+45×5 ×3; W5 BW+45×5, backoffs 35. Earn-back: ≤2/10
+   twice → +10 lb, ceiling BW+85.~~ *Superseded 12-10 before the push. That's the load that produced the 7/10.*
 2. **Pain gate (replaces #3 and #6), on every pull and on the bench.** Rate the worst rep 0–10 in the Hevy note,
    and the next morning better / same / worse.
    - **≤3/10, next morning same or better** → green, carry on.
    - **>3/10 during a set** → that exercise ends for the day. The rest of the session runs.
    - **Strike** = a >3 stop, **or** a worse next morning. **Two strikes in a row** → the pull-up comes out of
-     B8 (straight-arm pulldown + chest-supported row take the slot) and **it goes to a clinician.** This is the
+     B8 (**+1 Straight-Arm Pulldown set** takes the slot, zero elbow flexion; no row added, since a row is
+     elbow flexion too) and **it goes to a clinician.** This is the
      11-08 deal, unchanged.
-3. **The other pulls hold below the flare-week loads:** Lat Pulldown **155 flat** (not 165→170, and not the
-   flare week's 175), Seated Cable Row **140 flat**, Iso-Lateral Row **125** (the hold he ran 135 over on 12-07).
+3. **The other pulls hold below the flare-week loads:** Lat Pulldown **145 flat** (not 165→170, and not the
+   flare week's 175; the 155 first proposed went to 145 after the 7/10), Seated Cable Row **140 flat**, Iso-Lateral
+   Row **125** (the hold he ran 135 over on 12-07). **W5 deload: 130 / 120 / 105.**
    Straight-Arm Pulldown progresses as written, because it has zero elbow flexion.
 4. **No curls of any kind.** #4 stands. Biceps get their dose from the pull-up and the rows.
 5. **Add tendon work: D2 + D4, at the end, ~6 min.** This reverses B8's *"forearms wait — ask on 12-18 first"*,
@@ -780,7 +785,8 @@ need a cap on load. Volume and target muscles stay the same. Load is frozen on o
    - **Seated Wrist Extension (DB), palm down, for the left (lateral):** 3×15, 3 s up / 3 s down, forearm
      supported. Light start, **10 lb**.
    - **Seated Palms-Up Wrist Curl (DB), for the right (medial):** 3×15, same tempo. Light start, **15 lb**.
-   - Pain ≤3/10 and no next-morning flare. +2.5–5 lb after two clean sessions.
+   - Pain ≤3/10 and no next-morning flare. **3×15 → 3×20; 3×20 clean twice → +5 lb, back to 3×15** (DB jumps are
+     5 lb, so reps carry the progression in between). **Not held:** the Saturday sync follows his logged median.
    - **Why D2 + D4:** those are the grip days (pull-up; sumo + row). Forearm load stacks there, and Mon / Thu
      stay light for the tendons.
 6. **Unchanged:** squat, sumo, both bench days, **dip including the W2 peak** (BW+115 → lid 125), and all lower
