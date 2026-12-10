@@ -44,7 +44,7 @@ one job — B7's loads at @8, paused, after a heavy squat.**
 | Day | Session | What's in it | What's out, and why |
 |---|---|---|---|
 | **Mon 12-21** D1 | Squat + Comp Bench | **Squat 430×3, floor only** (post-shot) · 4×4 @355 · Bench 270×2 → @8, lid 285 · Triceps Kickback ⚯ Cable Fly · Iso-Lateral Row · Side Plank | Nothing — but **no squat range**: the shot can mask the back's warning signals for ~72 h |
-| **Tue 12-22** D2 | **Pull-up + Dip** + upper back | Pull-up BW+85×3 · **Dip BW+100×5 @7.5** (hold) · Straight-Arm PD ⚯ Cable Lateral Raise · Lying Leg Curl · Face Pull · Pallof | **Paused Sumo** (sumo is tomorrow), **Hip Abduction**, **Landmine** |
+| **Tue 12-22** D2 | **Pull-up + Dip** + upper back | Pull-up **BW+20×5 ×3, gated** 🩹 · **Dip BW+100×5 @7.5** (hold) · Straight-Arm PD ⚯ Cable Lateral Raise · Lying Leg Curl · Face Pull · Pallof | **Paused Sumo** (sumo is tomorrow), **Hip Abduction**, **Landmine** |
 | **Wed 12-23** D4 | Sumo + Comp Bench (6s) | Sumo 365×3 + 3×3 @335 🔒 · **Bench 225×6 ×3** (3 sets, not 4) · Hip Thrust · Seated Cable Row · Calf · Reverse Plank | — |
 | ~~D3~~ | **dropped** | — | 3ct Pause Bench, Lat Pulldown, Leg Extension, Y Raise ⚯ Shrug, Plank skip one week |
 | Thu 12-24 **F1** | *optional* — Travel Fun A | Legs & core, light. See below | — |
@@ -122,9 +122,9 @@ Not a dramatic block — a good one with the same hole in it as B6. The design a
 | Day | Primary / secondary | Accessories | Core |
 |---|---|---|---|
 | **D1 Mon** | **Low-bar Squat (HEAVY)** ← *first* · **Comp Bench (heavy)** | **Triceps Kickback (Cable) 🔄** ⚯ Cable Fly · Iso-Lateral Row | Side Plank *(60 s)* |
-| **D2 Tue** | **Weighted Pull-up** · **Paused Sumo** 🆕*variant* | Straight-Arm PD ⚯ Cable Lateral Raise · Lying Leg Curl 🔄 · **Hip Abduction ➕** · Landmine Press | Pallof *(25 from W3)* |
+| **D2 Tue** | **Weighted Pull-up** · **Paused Sumo** 🆕*variant* | Straight-Arm PD ⚯ Cable Lateral Raise · Lying Leg Curl 🔄 · **Hip Abduction ➕** · Landmine Press · **Wrist Ext + Wrist Curl 🩹** | Pallof *(25 from W3)* |
 | **D3 Thu** | **Weighted Dip** · **3ct Pause Bench** 🔄*secondary* | Lat Pulldown · Leg Extension · Face Pull · **CS Y Raise 🔄 ⚯ CS Shrug 🆕** | **Plank (RKC) 🔄** |
-| **D4 Fri** | **Sumo (moderate)** · **Comp Bench (6s)** | Hip Thrust *(moved from D2)* · Seated Cable Row 🔄 · Seated Calf Raise | **Reverse Plank 🔄** |
+| **D4 Fri** | **Sumo (moderate)** · **Comp Bench (6s)** | Hip Thrust *(moved from D2)* · Seated Cable Row 🔄 · Seated Calf Raise · **Wrist Ext + Wrist Curl 🩹** | **Reverse Plank 🔄** |
 
 ⚯ = superset, **cable + cable on one station only** (`superset-same-equipment`; the push check passes all three
 pairs). 🔄 = rotation. ➕ = expansion.
@@ -155,11 +155,11 @@ pairs). 🔄 = rotation. ➕ = expansion.
 
 | Week | Squat *(HEAVY)* | Comp Bench D1 | Comp Bench D4 *(6s)* | Sumo *(moderate, fixed)* | Pull-up *(absolute)* | Dip |
 |---|---|---|---|---|---|---|
-| **W1** BUILD | 405×3 → **@7**, lid 425 | 255×3 → @7.5, lid 265 | 215×6 ×4 @7 | **345**×3 @7 | BW+65×4 | BW+90×5 @7 |
-| **W2** ESTABLISH | 415×3 → **@7.5**, lid 435 | 265×3 → @8, lid 275 | 220×6 ×4 @7 | **355**×3 @7 🔒 *(6 am, before the shot)* | BW+75×3 | **⛰️ BW+115×3 → @8, lid BW+125** *(Thu)* |
-| **W3** PUSH *(3-day)* | **430×3, floor only** *(post-shot)* | 270×2 → @8, lid 285 | 225×6 **×3** @7 *(Wed)* | **365**×3 @7 🔒 *(Wed)* | BW+85×3 | BW+100×5 @7.5 *(Tue, hold)* |
-| **W4** PEAK | **⛰️ 440×3 → @8, lid 465** | **⛰️ 280×2 → @8, lid 295** | 225×6 ×3 @7 | **375**×3 @7 🔒 | BW+90×3 | BW+100×5 *(hold)* |
-| **W5** DELOAD | 335×3 @6 | 225×4 @6 | 185×6 ×3 @6 | 295×3 @6 | BW+45×5 | BW+65×5 @6 |
+| **W1** BUILD | 405×3 → **@7**, lid 425 | 255×3 → @7.5, lid 265 | 215×6 ×4 @7 | **345**×3 @7 | BW+65×4 *(7/10 — strike 1)* | BW+90×5 @7 |
+| **W2** ESTABLISH | 415×3 → **@7.5**, lid 435 | 265×3 → @8, lid 275 | 220×6 ×4 @7 | **355**×3 @7 🔒 *(6 am, before the shot)* | ~~BW+75×3~~ **BW×5 ×3** 🩹 *decider* | **⛰️ BW+115×3 → @8, lid BW+125** *(Thu)* |
+| **W3** PUSH *(3-day)* | **430×3, floor only** *(post-shot)* | 270×2 → @8, lid 285 | 225×6 **×3** @7 *(Wed)* | **365**×3 @7 🔒 *(Wed)* | ~~BW+85×3~~ **BW+20×5 ×3** 🩹 *gated* | BW+100×5 @7.5 *(Tue, hold)* |
+| **W4** PEAK | **⛰️ 440×3 → @8, lid 465** | **⛰️ 280×2 → @8, lid 295** | 225×6 ×3 @7 | **375**×3 @7 🔒 | ~~BW+90×3~~ **BW+35×5 ×3** 🩹 *gated* | BW+100×5 *(hold)* |
+| **W5** DELOAD | 335×3 @6 | 225×4 @6 | 185×6 ×3 @6 | 295×3 @6 | ~~BW+45×5~~ **BW×5 ×3** 🩹 | BW+65×5 @6 |
 
 🔒 = gated on the log: last week's sumo top set **≤@7** and no `tight`/`sore` reported → next step; otherwise repeat. ⛰️ = peak week.
 
@@ -178,7 +178,7 @@ W1 is a working week (`light: false`), so primaries keep the 1:15 timer.
 - **Squat** 4·4·4·3·3 ×4: 335 · 345 · 355 · 365 · 275.
 - **Comp Bench D1** 4·4·4·3·3 ×4: 215 · 225 · 225 · 230 · 195.
 - **Sumo** 3·3·3·2·3 ×3: 315 · 325 · 335 · 345 · 265.
-- **Pull-up** 3 ×5: BW+45 · 50 · 50 · 55 · 35 *(you ran 45–55 in B7; written to match)*.
+- **Pull-up** 3 ×5: BW+45 in W1. **From W2 there are no backoffs:** 3 straight sets of 5 at the week's load (🩹 elbows, see Pull-up & Dip).
 - **Dip** 3 ×5: BW+75 · 90 · 80 · 80 · 50.
 
 ### The squat — why floor-and-lid, and why these numbers
@@ -232,12 +232,15 @@ W3 with D3).
 
 ## Pull-up & Dip
 
-> ⚠️ **2026-12-10, elbows (left lateral / right medial, worse since late Nov). Proposed, not yet in the app:** freeze
-> the pull-up at W1 for W2–W4 (BW+65×4, 45×5 ×3), with a 0–10 pain gate and an earn-back to BW+85. Other pulls hold
-> below the flare-week loads, and wrist-tendon work goes on D2 + D4. **Dip and every other lift: no change.** Full
-> version in `active-issues.md` → Elbows. **Until it's pushed, the app below is still the plan.**
+> 🩹 **2026-12-10: elbows (left lateral / right medial, worse since late Nov). LIVE in Hevy from W1-D3.**
+> **Strike 1 was Tue 12-08** (7/10 on the last set, next morning worse), so the pull-up drops to **bodyweight 3×5 on Tue
+> 12-15, which decides it.** If that's green (≤3/10, next morning same or better): BW+20 in W3, then BW+35 in W4, each gated
+> on the week before. If it's a strike: the pull-up is out of B8, it's replaced by one extra Straight-Arm PD set, and you
+> see a clinician. Pulldown 145 / row 140 / iso row 125 are held. Wrist work goes on D2 + D4. Squat grip goes 1 finger
+> wider and thumbless on both hands. **Dip and every other lift: no change.** Full version in `active-issues.md` → Elbows.
 
-- **Pull-up — absolute load, BW+65 → 90.** `cap-is-a-target` stays suspended for this lift. Over B7's 85 and
+- **Pull-up — ~~absolute load, BW+65 → 90~~ → 🩹 bodyweight test, then gated (see above).** *Original text kept below as the record.*
+  **Was: absolute load, BW+65 → 90.** `cap-is-a-target` stays suspended for this lift. Over B7's 85 and
   under B6's 95, and the **elbows decide** — still unexamined, still both sides. **Use the cobra-grip straps** —
   your W2 note found it, and that's evidence. Wide pronated, not neutral. Pain *during* a set ends it for the day.
 - **Dip — peak W2 (Thu 12-17) at BW+115 → 125.** You did BW+110×3 **@6**, so the reserve is real. Moved up from
@@ -265,20 +268,22 @@ Loads from the Hevy log (`loads-from-logs`, last 120 days). 3 working sets, **st
 |---|---|---|---|---|
 | D1 | **Triceps Kickback (Cable) 🔄** 🔒 | 15 · 15 · 15 · 20 (10) ×12/arm | Lockout (bench weak point) → triceps, loaded **short** (every pushdown since B5 loaded them the same way). **Never logged**: light start, the log sets it. Elbow extension, not the painful flexion | Triceps Rope Pushdown 55 |
 | D1 | Cable Fly Crossovers | 20 · 20 · 23 · 23 (18) ×12/side | Pec isolation without a fifth press; stop before the elbows pass the torso | Chest Fly (Machine) 100 |
-| D1 | Iso-Lateral Row 🔒 | 125 flat (105) ×12/arm | Monday pull dose, chest-supported. **Held at median** — Tuesday is the pull-up. First cut D1 | CS Incline Row (DB) 45 |
+| D1 | Iso-Lateral Row 🔒 | 125 flat (105) ×12/arm | Monday pull dose, chest-supported. **Held at median** — Tuesday is the pull-up. You ran 135 on 12-07: **125 is the hold** 🩹. First cut D1 | CS Incline Row (DB) 45 |
 | D2 | Straight-Arm Lat Pulldown | 50 · 50 · 55 · 55 (43) ×12 | Lats + serratus with **zero elbow flexion** | Rope Straight Arm Pulldown |
 | D2 | Lateral Raise (Cable) | 15 flat (10) ×12/arm | Lateral delts | Lateral Raise (DB) 30 |
 | D2 | **Lying Leg Curl 🔄** 🔒 | 90 · 90 · 95 · 95 (75) ×12 | Hamstrings, new hip angle. 2023 anchor (110) → opens under it | Seated Leg Curl 115 |
 | D2 | **Hip Abduction ➕** | 110 · 110 · 115 · 115 (95) ×15 | **Glute medius** — nothing else trains it. Lateral hip stability under a heavy squat | — |
 | D2 | Landmine Press 🔒 | 45 flat (35) ×10/arm, **@7** | Front delts on the least-compressive path. **You hit 50 @8 — over the cap.** First cut D2; **out W3** (the dip is on D2 that day) | Neutral-grip DB Press 45, @7. **Never barbell OHP** |
-| D3 | Lat Pulldown | 165 · 165 · 170 · 170 (145) ×12 | Lats. **Unpinned** (sumo moderate). Wide pronated; straps fine | Wide-grip pulldown |
+| D3 | Lat Pulldown 🔒 | ~~165 · 165 · 170 · 170 (145)~~ **145 flat (130)** ×12 🩹 | Lats. **Held for the elbows (12-10)**, under the flare-week 175. Wide pronated; straps fine | Wide-grip pulldown |
 | D3 | Leg Extension | 145 · 145 · 150 · 150 (125) ×12 | Thursday's lower dose, zero cost to Friday. **@8 stop — you hit @9** | Leg Press 270, ROM-capped |
 | D3 | Face Pull 🔒 | 43 flat (35) ×15, **@7** | External rotation + scapular control. **Ran 48 to @9.5 under this cap** | Band pull-apart ×20 |
 | D3 | **Chest Supported Y Raise (DB) 🔄** 🔒 | 15 flat (10) ×12, **@7** | Bench arch / scapular control → **lower traps** + rear delts. Chest down on an incline. Pinch → drop to a T. Logged 15×21 in July | Face Pull only |
 | D3 | **Chest-Supported Shrug (DB) 🆕** 🔒 | 55 · 55 · — · 60 (40) ×12/hand, @7 | **Try a new: traps** (3 working sets in 6 months, the least-trained muscle you can safely train). Upper back for the bench and the lockout. Face down on the same bench, **no standing axial load**. Logged under *Shrug (Dumbbell)*: you did 95×10 standing on 11-24 | Shrug (Cable), seated |
 | D4 | Hip Thrust (Smith) *(moved)* | 305 · 305 · 315 · 315 (255) ×8 | Glutes / lockout, after a moderate pull. You called 245 *"too easy"* and ran 315 @7–7.5 | Glute Bridge (Barbell) 225 |
-| D4 | **Seated Cable Row (V) 🔄** | 140 · 140 · 145 · 145 (120) ×12 | Mid-back. **You'd already swapped this in yourself** (*"120 too light"*, ran 145 @7). Torso upright, no swing | CS Incline Row (DB) 55. **Never barbell bent-over** |
+| D4 | **Seated Cable Row (V) 🔄** 🔒 | ~~140 · 140 · 145 · 145~~ **140 flat (120)** ×12 🩹 | Mid-back. **You'd already swapped this in yourself** (*"120 too light"*, ran 145 @7). Torso upright, no swing | CS Incline Row (DB) 55. **Never barbell bent-over** |
 | D4 | Seated Calf Raise | 100 · 100 · 110 · 110 (90) ×12 | Calves. First cut D4 | Leg-press calf extension. **No standing/barbell calf raise** |
+| D2 + D4 | **Seated Wrist Extension (DB) 🩹** 🔒 | 10 flat ×15, 3 s up / 3 s down | **Left elbow (outer)** → wrist-extensor tendon. Slow loading is what tendons adapt to. ≤3/10, no next-morning flare; 3×20 clean twice → +5 lb. Logged under the barbell template | — |
+| D2 + D4 | **Seated Palms-Up Wrist Curl (DB) 🩹** 🔒 | 15 flat ×15, same tempo | **Right elbow (inner)** → wrist-flexor tendon. Same rules | — |
 
 🔒 = pinned `hold` (deliberately under or off the log; the Saturday sync won't rebase it).
 

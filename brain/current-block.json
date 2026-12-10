@@ -561,7 +561,7 @@
           "display_load": "215",
           "hold": true,
           "hold_reason": "Stale anchor (last Feb 2026): opens under it.",
-          "notes": "• 215x3 x3, @7.5 cap\n• 3-count pause ON the chest, dead still, then press\n• Your W3 note as a lift: you rush the pause\n• Opens under the stale anchor (Feb 2026, 225–245)",
+          "notes": "• 215x3 x3, @7.5 cap\n• 3-count pause ON the chest, dead still, then press\n• Your W3 note as a lift: you rush the pause\n• Opens under the stale anchor (Feb 2026, 225–245)\n• Wrist stacked over the elbow, bar low in the palm (R elbow ≤3/10)",
           "sets": [
             {
               "type": "warmup",
@@ -596,25 +596,27 @@
         {
           "name": "Lat Pulldown",
           "tier": "accessory",
-          "notes": "Lats, seated. UNPINNED: Friday's sumo is moderate this block, so the lats don't need protecting the way they did before a 405. Log median 165; you ran 175 with straps. WIDE PRONATED GRIP - the neutral bar is what hurt the right inner elbow. Straps fine. Alt: Wide-grip pulldown, same load.",
+          "notes": "Lats, seated. HELD at 145 for the elbows (12-10): under the flare-week 175 and the plan's 165-170. WIDE OVERHAND grip, never the neutral bar. Straps fine. Rate the elbows 0-10 in the note; >3/10 in a set = stop this exercise. Alt: Wide-grip pulldown, same load.",
           "sets": [
             {
               "type": "normal",
-              "weight_kg": 74.84283005688056,
+              "weight_kg": 65.77097186816776,
               "reps": 12
             },
             {
               "type": "normal",
-              "weight_kg": 74.84283005688056,
+              "weight_kg": 65.77097186816776,
               "reps": 12
             },
             {
               "type": "normal",
-              "weight_kg": 74.84283005688056,
+              "weight_kg": 65.77097186816776,
               "reps": 12
             }
           ],
-          "superset_id": null
+          "superset_id": null,
+          "hold": true,
+          "hold_reason": "ELBOWS 12-10: held at 145, under the flare-week 175 and the plan's 165-170. Straps fine, wide overhand. Pain-gated."
         },
         {
           "name": "Leg Extension (Machine)",
@@ -794,7 +796,7 @@
           "name": "Comp Bench",
           "tier": "primary",
           "display_load": "215",
-          "notes": "• FIXED 215x6 x4, @7 ceiling\n• Position, not load: rep 6 looks like rep 1\n• Arch collapses → the set is over",
+          "notes": "• FIXED 215x6 x4, @7 ceiling\n• Position, not load: rep 6 looks like rep 1\n• Arch collapses → the set is over\n• Wrist stacked over the elbow, bar low in the palm (R elbow ≤3/10)",
           "sets": [
             {
               "type": "warmup",
@@ -858,7 +860,7 @@
         {
           "name": "Seated Cable Row - V Grip (Cable)",
           "tier": "accessory",
-          "notes": "ROTATED (DB chest-supported row -> cable). You'd already swapped it in yourself in W3/W4 ('120 too light', ran 145 @7). Torso upright, no swing - after a pull, the lower back is not part of this row. Alt: CS Incline Row (DB) 55. NEVER barbell bent-over.",
+          "notes": "Mid-back. HELD at 140 for the elbows (12-10): under the flare-week 145. Torso upright, no swing - after a pull, the lower back is not part of this row. Rate the elbows 0-10 in the note; >3/10 in a set = stop this exercise. Alt: CS Incline Row (DB) 55. NEVER barbell bent-over.",
           "sets": [
             {
               "type": "normal",
@@ -876,7 +878,9 @@
               "reps": 12
             }
           ],
-          "superset_id": null
+          "superset_id": null,
+          "hold": true,
+          "hold_reason": "ELBOWS 12-10: held at 140, under the flare-week 145. Upright, no swing. Pain-gated."
         },
         {
           "name": "Seated Calf Raise",
@@ -897,6 +901,56 @@
               "type": "normal",
               "weight_kg": 45.35929094356398,
               "reps": 12
+            }
+          ],
+          "superset_id": null
+        },
+        {
+          "name": "Seated Wrist Extension (Barbell)",
+          "tier": "accessory",
+          "hold": true,
+          "hold_reason": "ELBOWS 12-10: tendon loading, pain-gated. Never logged (forearms 0 sets in 180 days); light start, the log sets it.",
+          "notes": "• For the LEFT (outer) elbow. Do both arms\n• DB, one arm, palm DOWN, forearm on thigh/bench\n• 3 s up, 3 s down. Slow is the point\n• ≤3/10 pain, no flare next morning\n• 3x15 -> 3x20 clean twice -> +5 lb, back to 15",
+          "sets": [
+            {
+              "type": "normal",
+              "weight_kg": 4.535929094356398,
+              "reps": 15
+            },
+            {
+              "type": "normal",
+              "weight_kg": 4.535929094356398,
+              "reps": 15
+            },
+            {
+              "type": "normal",
+              "weight_kg": 4.535929094356398,
+              "reps": 15
+            }
+          ],
+          "superset_id": null
+        },
+        {
+          "name": "Seated Palms Up Wrist Curl",
+          "tier": "accessory",
+          "hold": true,
+          "hold_reason": "ELBOWS 12-10: tendon loading, pain-gated. Never logged (forearms 0 sets in 180 days); light start, the log sets it.",
+          "notes": "• For the RIGHT (inner) elbow. Do both arms\n• DB, one arm, palm UP, forearm on thigh/bench\n• 3 s up, 3 s down. Slow is the point\n• ≤3/10 pain, no flare next morning\n• 3x15 -> 3x20 clean twice -> +5 lb, back to 15",
+          "sets": [
+            {
+              "type": "normal",
+              "weight_kg": 6.8038936415345965,
+              "reps": 15
+            },
+            {
+              "type": "normal",
+              "weight_kg": 6.8038936415345965,
+              "reps": 15
+            },
+            {
+              "type": "normal",
+              "weight_kg": 6.8038936415345965,
+              "reps": 15
             }
           ],
           "superset_id": null
@@ -933,7 +987,7 @@
           "name": "Low-bar Squat",
           "tier": "primary",
           "display_load": "415 -> 435",
-          "notes": "• App shows the LID: 435x3. Aim for it\n• Stop at @7.5, even under the lid\n• Bad day: floor 415x3. Climb in 10s\n• Over the lid = creep, and it costs next week's range\n• Backoffs 4x4 @ 345 (off the floor)\n• Depth every rep\n• Sore: 1 = skip top set · 2 in a row = back-offs only · 3 in a row = stop\n• Hard stop: leg symptoms, night/rest pain, pain lasting 24 h\n• Back: tell me only if it's tight or sore",
+          "notes": "• App shows the LID: 435x3. Aim for it\n• Stop at @7.5, even under the lid\n• Bad day: floor 415x3. Climb in 10s\n• Over the lid = creep, and it costs next week's range\n• Backoffs 4x4 @ 345 (off the floor)\n• Depth every rep\n• Sore: 1 = skip top set · 2 in a row = back-offs only · 3 in a row = stop\n• Hard stop: leg symptoms, night/rest pain, pain lasting 24 h\n• Back: tell me only if it's tight or sore\n• Grip: 1 finger wider + thumbless, BOTH hands, wrists straight (R elbow)",
           "sets": [
             {
               "type": "warmup",
@@ -991,7 +1045,7 @@
           "name": "Comp Bench",
           "tier": "primary",
           "display_load": "265 -> 275",
-          "notes": "• App shows the LID: 275x3. Aim for it\n• Stop at @8, even under the lid. Never @9\n• Bad day: floor 265x3\n• Pause EVERY rep on the chest\n• No rest-pause: a reset between reps ends the set\n• Backoffs 4x4 @ 225 (off the floor)\n• Shoulder ≤3/10 every rep. Arch + upper back set",
+          "notes": "• App shows the LID: 275x3. Aim for it\n• Stop at @8, even under the lid. Never @9\n• Bad day: floor 265x3\n• Pause EVERY rep on the chest\n• No rest-pause: a reset between reps ends the set\n• Backoffs 4x4 @ 225 (off the floor)\n• Shoulder ≤3/10 every rep. Arch + upper back set\n• Wrist stacked over the elbow, bar low in the palm (R elbow ≤3/10)",
           "sets": [
             {
               "type": "warmup",
@@ -1091,7 +1145,7 @@
         {
           "name": "Iso-Lateral Row (Machine)",
           "tier": "accessory",
-          "notes": "Per arm. Monday's pull dose, chest-supported, zero lumbar load. HELD at the 125 median: you ran 135 @8-9 in B7 and tomorrow is the pull-up. FIRST CUT on D1. Alt: CS Incline Row (DB) 45/hand. Never T-bar or bent-over.",
+          "notes": "Per arm. Monday's pull dose, chest-supported, zero lumbar load. HELD at 125: you ran 135 on 12-07, and the elbows (12-10) want it held. Rate the elbows 0-10 in the note; >3/10 in a set = stop this exercise. FIRST CUT on D1. Alt: CS Incline Row (DB) 45/hand. Never T-bar or bent-over.",
           "sets": [
             {
               "type": "normal",
@@ -1111,7 +1165,7 @@
           ],
           "superset_id": null,
           "hold": true,
-          "hold_reason": "Held at the median, under the 135 he ran in B7: D1 row must not pre-fatigue the D2 pull-up (elbows)."
+          "hold_reason": "ELBOWS 12-10: 125 is the hold (you ran 135 on 12-07). Pain-gated."
         },
         {
           "name": "Side Plank",
@@ -1147,10 +1201,10 @@
         {
           "name": "Weighted Pull-up",
           "tier": "primary",
-          "display_load": "BW+75",
+          "display_load": "BW",
           "hold": true,
-          "hold_reason": "Absolute-load cap: BOTH elbows (pain on loaded flexion, unexamined) + shares D2 with the Paused Sumo (CLAUDE.md deadlift + pull-up overlap). Tops at BW+90.",
-          "notes": "• FIXED BW+75x3, backoffs 3x5 @ BW+50\n• Load, not RPE\n• Wide pronated grip, NOT the neutral bar\n• Cobra straps on (your B7 elbow fix)\n• Pain DURING a set ends it for the day\n• Chin over the bar every rep",
+          "hold_reason": "ELBOWS 12-10: strike 1 on 12-08 (7/10 last set, worse next morning) at BW+65/45. Pain-gated test from bodyweight, +15-20 lb/week only when green. Load is the restriction; the sync must not rebase it.",
+          "notes": "• Strike 1 was 12-08 (7/10, worse AM). This is the DECIDER\n• Bodyweight only, 3x5\n• 3 s down, no bounce at the bottom\n• Cobra straps EVERY working set\n• Wide overhand grip, not neutral\n• Rate the worst rep 0-10 here + next AM better/same/worse\n• >3/10 in a set = stop the pull-up for the day\n• >3/10 or a worse AM = strike 2: pull-up out of B8, see a clinician",
           "sets": [
             {
               "type": "warmup",
@@ -1158,33 +1212,22 @@
               "reps": 8
             },
             {
-              "type": "warmup",
-              "weight_kg": 20.41168092460379,
-              "reps": 3
-            },
-            {
               "type": "normal",
-              "weight_kg": 34.01946820767298,
-              "reps": 3,
-              "rpe": 7
-            },
-            {
-              "type": "normal",
-              "weight_kg": 22.67964547178199,
+              "weight_kg": 0.0,
               "reps": 5,
-              "rpe": 7
+              "rpe": 6
             },
             {
               "type": "normal",
-              "weight_kg": 22.67964547178199,
+              "weight_kg": 0.0,
               "reps": 5,
-              "rpe": 7
+              "rpe": 6
             },
             {
               "type": "normal",
-              "weight_kg": 22.67964547178199,
+              "weight_kg": 0.0,
               "reps": 5,
-              "rpe": 7
+              "rpe": 6
             }
           ]
         },
@@ -1346,6 +1389,56 @@
           "hold_reason": "Shoulder slot under a hard @7 cap; the cap sets the load, not the log."
         },
         {
+          "name": "Seated Wrist Extension (Barbell)",
+          "tier": "accessory",
+          "hold": true,
+          "hold_reason": "ELBOWS 12-10: tendon loading, pain-gated. Never logged (forearms 0 sets in 180 days); light start, the log sets it.",
+          "notes": "• For the LEFT (outer) elbow. Do both arms\n• DB, one arm, palm DOWN, forearm on thigh/bench\n• 3 s up, 3 s down. Slow is the point\n• ≤3/10 pain, no flare next morning\n• 3x15 -> 3x20 clean twice -> +5 lb, back to 15",
+          "sets": [
+            {
+              "type": "normal",
+              "weight_kg": 4.535929094356398,
+              "reps": 15
+            },
+            {
+              "type": "normal",
+              "weight_kg": 4.535929094356398,
+              "reps": 15
+            },
+            {
+              "type": "normal",
+              "weight_kg": 4.535929094356398,
+              "reps": 15
+            }
+          ],
+          "superset_id": null
+        },
+        {
+          "name": "Seated Palms Up Wrist Curl",
+          "tier": "accessory",
+          "hold": true,
+          "hold_reason": "ELBOWS 12-10: tendon loading, pain-gated. Never logged (forearms 0 sets in 180 days); light start, the log sets it.",
+          "notes": "• For the RIGHT (inner) elbow. Do both arms\n• DB, one arm, palm UP, forearm on thigh/bench\n• 3 s up, 3 s down. Slow is the point\n• ≤3/10 pain, no flare next morning\n• 3x15 -> 3x20 clean twice -> +5 lb, back to 15",
+          "sets": [
+            {
+              "type": "normal",
+              "weight_kg": 6.8038936415345965,
+              "reps": 15
+            },
+            {
+              "type": "normal",
+              "weight_kg": 6.8038936415345965,
+              "reps": 15
+            },
+            {
+              "type": "normal",
+              "weight_kg": 6.8038936415345965,
+              "reps": 15
+            }
+          ],
+          "superset_id": null
+        },
+        {
           "name": "Pallof Press",
           "tier": "core",
           "notes": "Anti-rotation. Slow, no hip rotation. HELD, PROGRESSED: 20 lb since B5 at @7-8; 25 from W3.",
@@ -1420,7 +1513,7 @@
           "tier": "secondary",
           "display_load": "215",
           "hold": false,
-          "notes": "• 215x3 x3, @7.5 cap\n• 3-count pause ON the chest, dead still, then press\n• Your W3 note as a lift: you rush the pause\n• Holds at 215: the dip peaked earlier today",
+          "notes": "• 215x3 x3, @7.5 cap\n• 3-count pause ON the chest, dead still, then press\n• Your W3 note as a lift: you rush the pause\n• Holds at 215: the dip peaked earlier today\n• Wrist stacked over the elbow, bar low in the palm (R elbow ≤3/10)",
           "sets": [
             {
               "type": "warmup",
@@ -1455,25 +1548,27 @@
         {
           "name": "Lat Pulldown",
           "tier": "accessory",
-          "notes": "Lats, seated. UNPINNED: Friday's sumo is moderate this block, so the lats don't need protecting the way they did before a 405. Log median 165; you ran 175 with straps. WIDE PRONATED GRIP - the neutral bar is what hurt the right inner elbow. Straps fine. Alt: Wide-grip pulldown, same load.",
+          "notes": "Lats, seated. HELD at 145 for the elbows (12-10): under the flare-week 175 and the plan's 165-170. WIDE OVERHAND grip, never the neutral bar. Straps fine. Rate the elbows 0-10 in the note; >3/10 in a set = stop this exercise. Alt: Wide-grip pulldown, same load.",
           "sets": [
             {
               "type": "normal",
-              "weight_kg": 74.84283005688056,
+              "weight_kg": 65.77097186816776,
               "reps": 12
             },
             {
               "type": "normal",
-              "weight_kg": 74.84283005688056,
+              "weight_kg": 65.77097186816776,
               "reps": 12
             },
             {
               "type": "normal",
-              "weight_kg": 74.84283005688056,
+              "weight_kg": 65.77097186816776,
               "reps": 12
             }
           ],
-          "superset_id": null
+          "superset_id": null,
+          "hold": true,
+          "hold_reason": "ELBOWS 12-10: held at 145, under the flare-week 175 and the plan's 165-170. Straps fine, wide overhand. Pain-gated."
         },
         {
           "name": "Leg Extension (Machine)",
@@ -1653,7 +1748,7 @@
           "name": "Comp Bench",
           "tier": "primary",
           "display_load": "220",
-          "notes": "• FIXED 220x6 x4, @7 ceiling\n• Position, not load: rep 6 looks like rep 1\n• Arch collapses → the set is over",
+          "notes": "• FIXED 220x6 x4, @7 ceiling\n• Position, not load: rep 6 looks like rep 1\n• Arch collapses → the set is over\n• Wrist stacked over the elbow, bar low in the palm (R elbow ≤3/10)",
           "sets": [
             {
               "type": "warmup",
@@ -1717,7 +1812,7 @@
         {
           "name": "Seated Cable Row - V Grip (Cable)",
           "tier": "accessory",
-          "notes": "ROTATED (DB chest-supported row -> cable). You'd already swapped it in yourself in W3/W4 ('120 too light', ran 145 @7). Torso upright, no swing - after a pull, the lower back is not part of this row. Alt: CS Incline Row (DB) 55. NEVER barbell bent-over.",
+          "notes": "Mid-back. HELD at 140 for the elbows (12-10): under the flare-week 145. Torso upright, no swing - after a pull, the lower back is not part of this row. Rate the elbows 0-10 in the note; >3/10 in a set = stop this exercise. Alt: CS Incline Row (DB) 55. NEVER barbell bent-over.",
           "sets": [
             {
               "type": "normal",
@@ -1735,7 +1830,9 @@
               "reps": 12
             }
           ],
-          "superset_id": null
+          "superset_id": null,
+          "hold": true,
+          "hold_reason": "ELBOWS 12-10: held at 140, under the flare-week 145. Upright, no swing. Pain-gated."
         },
         {
           "name": "Seated Calf Raise",
@@ -1756,6 +1853,56 @@
               "type": "normal",
               "weight_kg": 45.35929094356398,
               "reps": 12
+            }
+          ],
+          "superset_id": null
+        },
+        {
+          "name": "Seated Wrist Extension (Barbell)",
+          "tier": "accessory",
+          "hold": true,
+          "hold_reason": "ELBOWS 12-10: tendon loading, pain-gated. Never logged (forearms 0 sets in 180 days); light start, the log sets it.",
+          "notes": "• For the LEFT (outer) elbow. Do both arms\n• DB, one arm, palm DOWN, forearm on thigh/bench\n• 3 s up, 3 s down. Slow is the point\n• ≤3/10 pain, no flare next morning\n• 3x15 -> 3x20 clean twice -> +5 lb, back to 15",
+          "sets": [
+            {
+              "type": "normal",
+              "weight_kg": 4.535929094356398,
+              "reps": 15
+            },
+            {
+              "type": "normal",
+              "weight_kg": 4.535929094356398,
+              "reps": 15
+            },
+            {
+              "type": "normal",
+              "weight_kg": 4.535929094356398,
+              "reps": 15
+            }
+          ],
+          "superset_id": null
+        },
+        {
+          "name": "Seated Palms Up Wrist Curl",
+          "tier": "accessory",
+          "hold": true,
+          "hold_reason": "ELBOWS 12-10: tendon loading, pain-gated. Never logged (forearms 0 sets in 180 days); light start, the log sets it.",
+          "notes": "• For the RIGHT (inner) elbow. Do both arms\n• DB, one arm, palm UP, forearm on thigh/bench\n• 3 s up, 3 s down. Slow is the point\n• ≤3/10 pain, no flare next morning\n• 3x15 -> 3x20 clean twice -> +5 lb, back to 15",
+          "sets": [
+            {
+              "type": "normal",
+              "weight_kg": 6.8038936415345965,
+              "reps": 15
+            },
+            {
+              "type": "normal",
+              "weight_kg": 6.8038936415345965,
+              "reps": 15
+            },
+            {
+              "type": "normal",
+              "weight_kg": 6.8038936415345965,
+              "reps": 15
             }
           ],
           "superset_id": null
@@ -1792,7 +1939,7 @@
           "name": "Low-bar Squat",
           "tier": "primary",
           "display_load": "430 (floor only)",
-          "notes": "• FLOOR ONLY: 430x3 @≤8 and stop. No work-up, no lid\n• ~66 h after the last shot (Fri 12-18): inside the 72 h window\n• Backoffs 4x4 @ 355\n• Depth every rep\n• Sore: 1 = skip top set · 2 in a row = back-offs only · 3 in a row = stop\n• Hard stop: leg symptoms, night/rest pain, pain lasting 24 h\n• Back: tell me only if it's tight or sore\n• Holiday week: Mon/Tue/Wed. D3 dropped, its dip moves to Tue",
+          "notes": "• FLOOR ONLY: 430x3 @≤8 and stop. No work-up, no lid\n• ~66 h after the last shot (Fri 12-18): inside the 72 h window\n• Backoffs 4x4 @ 355\n• Depth every rep\n• Sore: 1 = skip top set · 2 in a row = back-offs only · 3 in a row = stop\n• Hard stop: leg symptoms, night/rest pain, pain lasting 24 h\n• Back: tell me only if it's tight or sore\n• Holiday week: Mon/Tue/Wed. D3 dropped, its dip moves to Tue\n• Grip: 1 finger wider + thumbless, BOTH hands, wrists straight (R elbow)",
           "sets": [
             {
               "type": "warmup",
@@ -1850,7 +1997,7 @@
           "name": "Comp Bench",
           "tier": "primary",
           "display_load": "270 -> 285",
-          "notes": "• App shows the LID: 285x2. Aim for it\n• Stop at @8, even under the lid. Never @9\n• Bad day: floor 270x2\n• Pause EVERY rep on the chest\n• No rest-pause: a reset between reps ends the set\n• Backoffs 4x4 @ 225 (off the floor)\n• Shoulder ≤3/10 every rep. Arch + upper back set",
+          "notes": "• App shows the LID: 285x2. Aim for it\n• Stop at @8, even under the lid. Never @9\n• Bad day: floor 270x2\n• Pause EVERY rep on the chest\n• No rest-pause: a reset between reps ends the set\n• Backoffs 4x4 @ 225 (off the floor)\n• Shoulder ≤3/10 every rep. Arch + upper back set\n• Wrist stacked over the elbow, bar low in the palm (R elbow ≤3/10)",
           "sets": [
             {
               "type": "warmup",
@@ -1950,7 +2097,7 @@
         {
           "name": "Iso-Lateral Row (Machine)",
           "tier": "accessory",
-          "notes": "Per arm. Monday's pull dose, chest-supported, zero lumbar load. HELD at the 125 median: you ran 135 @8-9 in B7 and tomorrow is the pull-up. FIRST CUT on D1. Alt: CS Incline Row (DB) 45/hand. Never T-bar or bent-over.",
+          "notes": "Per arm. Monday's pull dose, chest-supported, zero lumbar load. HELD at 125: you ran 135 on 12-07, and the elbows (12-10) want it held. Rate the elbows 0-10 in the note; >3/10 in a set = stop this exercise. FIRST CUT on D1. Alt: CS Incline Row (DB) 45/hand. Never T-bar or bent-over.",
           "sets": [
             {
               "type": "normal",
@@ -1970,7 +2117,7 @@
           ],
           "superset_id": null,
           "hold": true,
-          "hold_reason": "Held at the median, under the 135 he ran in B7: D1 row must not pre-fatigue the D2 pull-up (elbows)."
+          "hold_reason": "ELBOWS 12-10: 125 is the hold (you ran 135 on 12-07). Pain-gated."
         },
         {
           "name": "Side Plank",
@@ -2007,10 +2154,10 @@
         {
           "name": "Weighted Pull-up",
           "tier": "primary",
-          "display_load": "BW+85",
+          "display_load": "BW+20",
           "hold": true,
-          "hold_reason": "Absolute-load cap: BOTH elbows (pain on loaded flexion, unexamined) + shares D2 with the Paused Sumo (CLAUDE.md deadlift + pull-up overlap). Tops at BW+90.",
-          "notes": "• FIXED BW+85x3, backoffs 3x5 @ BW+50\n• Load, not RPE\n• Wide pronated grip, NOT the neutral bar\n• Cobra straps on (your B7 elbow fix)\n• Pain DURING a set ends it for the day\n• Chin over the bar every rep\n• Holiday: the dip follows today, no Paused Sumo\n• No extra lat sets: sumo is tomorrow",
+          "hold_reason": "ELBOWS 12-10: strike 1 on 12-08 (7/10 last set, worse next morning) at BW+65/45. Pain-gated test from bodyweight, +15-20 lb/week only when green. Load is the restriction; the sync must not rebase it.",
+          "notes": "• ONLY if 12-15 was green (≤3/10, AM same/better)\n• Not green? Strike 2: skip this, do +1 set of Straight-Arm PD, book the clinician\n• BW+20, 3x5\n• 3 s down, no bounce at the bottom\n• Cobra straps EVERY working set\n• Wide overhand grip, not neutral\n• Rate the worst rep 0-10 here + next AM better/same/worse\n• >3/10 in a set = stop the pull-up for the day",
           "sets": [
             {
               "type": "warmup",
@@ -2018,33 +2165,22 @@
               "reps": 8
             },
             {
-              "type": "warmup",
-              "weight_kg": 20.41168092460379,
-              "reps": 3
-            },
-            {
               "type": "normal",
-              "weight_kg": 38.55539730202938,
-              "reps": 3,
-              "rpe": 7
-            },
-            {
-              "type": "normal",
-              "weight_kg": 22.67964547178199,
+              "weight_kg": 9.071858188712795,
               "reps": 5,
-              "rpe": 7
+              "rpe": 6
             },
             {
               "type": "normal",
-              "weight_kg": 22.67964547178199,
+              "weight_kg": 9.071858188712795,
               "reps": 5,
-              "rpe": 7
+              "rpe": 6
             },
             {
               "type": "normal",
-              "weight_kg": 22.67964547178199,
+              "weight_kg": 9.071858188712795,
               "reps": 5,
-              "rpe": 7
+              "rpe": 6
             }
           ]
         },
@@ -2186,6 +2322,56 @@
           "hold_reason": "Shoulder slot under a hard @7 cap - ran to @9.5 at 48 in B7. The cap sets the load."
         },
         {
+          "name": "Seated Wrist Extension (Barbell)",
+          "tier": "accessory",
+          "hold": true,
+          "hold_reason": "ELBOWS 12-10: tendon loading, pain-gated. Never logged (forearms 0 sets in 180 days); light start, the log sets it.",
+          "notes": "• For the LEFT (outer) elbow. Do both arms\n• DB, one arm, palm DOWN, forearm on thigh/bench\n• 3 s up, 3 s down. Slow is the point\n• ≤3/10 pain, no flare next morning\n• 3x15 -> 3x20 clean twice -> +5 lb, back to 15",
+          "sets": [
+            {
+              "type": "normal",
+              "weight_kg": 4.535929094356398,
+              "reps": 15
+            },
+            {
+              "type": "normal",
+              "weight_kg": 4.535929094356398,
+              "reps": 15
+            },
+            {
+              "type": "normal",
+              "weight_kg": 4.535929094356398,
+              "reps": 15
+            }
+          ],
+          "superset_id": null
+        },
+        {
+          "name": "Seated Palms Up Wrist Curl",
+          "tier": "accessory",
+          "hold": true,
+          "hold_reason": "ELBOWS 12-10: tendon loading, pain-gated. Never logged (forearms 0 sets in 180 days); light start, the log sets it.",
+          "notes": "• For the RIGHT (inner) elbow. Do both arms\n• DB, one arm, palm UP, forearm on thigh/bench\n• 3 s up, 3 s down. Slow is the point\n• ≤3/10 pain, no flare next morning\n• 3x15 -> 3x20 clean twice -> +5 lb, back to 15",
+          "sets": [
+            {
+              "type": "normal",
+              "weight_kg": 6.8038936415345965,
+              "reps": 15
+            },
+            {
+              "type": "normal",
+              "weight_kg": 6.8038936415345965,
+              "reps": 15
+            },
+            {
+              "type": "normal",
+              "weight_kg": 6.8038936415345965,
+              "reps": 15
+            }
+          ],
+          "superset_id": null
+        },
+        {
           "name": "Pallof Press",
           "tier": "core",
           "notes": "Anti-rotation. Slow, no hip rotation. HELD, PROGRESSED: 20 lb since B5 at @7-8, so 25 from W3.",
@@ -2268,7 +2454,7 @@
           "name": "Comp Bench",
           "tier": "primary",
           "display_load": "225",
-          "notes": "• FIXED 225x6 x3, @7 ceiling\n• Position, not load: rep 6 looks like rep 1\n• Arch collapses → the set is over\n• Holiday: Wednesday, third pressing day running\n• Set 2 reads @7.5 → no set 3",
+          "notes": "• FIXED 225x6 x3, @7 ceiling\n• Position, not load: rep 6 looks like rep 1\n• Arch collapses → the set is over\n• Holiday: Wednesday, third pressing day running\n• Set 2 reads @7.5 → no set 3\n• Wrist stacked over the elbow, bar low in the palm (R elbow ≤3/10)",
           "sets": [
             {
               "type": "warmup",
@@ -2326,25 +2512,27 @@
         {
           "name": "Seated Cable Row - V Grip (Cable)",
           "tier": "accessory",
-          "notes": "ROTATED (DB chest-supported row -> cable). You'd already swapped it in yourself in W3/W4 ('120 too light', ran 145 @7). Torso upright, no swing - after a pull, the lower back is not part of this row. Alt: CS Incline Row (DB) 55. NEVER barbell bent-over.",
+          "notes": "Mid-back. HELD at 140 for the elbows (12-10): under the flare-week 145. Torso upright, no swing - after a pull, the lower back is not part of this row. Rate the elbows 0-10 in the note; >3/10 in a set = stop this exercise. Alt: CS Incline Row (DB) 55. NEVER barbell bent-over.",
           "sets": [
             {
               "type": "normal",
-              "weight_kg": 65.77097186816776,
+              "weight_kg": 63.50300732098956,
               "reps": 12
             },
             {
               "type": "normal",
-              "weight_kg": 65.77097186816776,
+              "weight_kg": 63.50300732098956,
               "reps": 12
             },
             {
               "type": "normal",
-              "weight_kg": 65.77097186816776,
+              "weight_kg": 63.50300732098956,
               "reps": 12
             }
           ],
-          "superset_id": null
+          "superset_id": null,
+          "hold": true,
+          "hold_reason": "ELBOWS 12-10: held at 140, under the flare-week 145. Upright, no swing. Pain-gated."
         },
         {
           "name": "Seated Calf Raise",
@@ -2365,6 +2553,56 @@
               "type": "normal",
               "weight_kg": 49.895220037920375,
               "reps": 12
+            }
+          ],
+          "superset_id": null
+        },
+        {
+          "name": "Seated Wrist Extension (Barbell)",
+          "tier": "accessory",
+          "hold": true,
+          "hold_reason": "ELBOWS 12-10: tendon loading, pain-gated. Never logged (forearms 0 sets in 180 days); light start, the log sets it.",
+          "notes": "• For the LEFT (outer) elbow. Do both arms\n• DB, one arm, palm DOWN, forearm on thigh/bench\n• 3 s up, 3 s down. Slow is the point\n• ≤3/10 pain, no flare next morning\n• 3x15 -> 3x20 clean twice -> +5 lb, back to 15",
+          "sets": [
+            {
+              "type": "normal",
+              "weight_kg": 4.535929094356398,
+              "reps": 15
+            },
+            {
+              "type": "normal",
+              "weight_kg": 4.535929094356398,
+              "reps": 15
+            },
+            {
+              "type": "normal",
+              "weight_kg": 4.535929094356398,
+              "reps": 15
+            }
+          ],
+          "superset_id": null
+        },
+        {
+          "name": "Seated Palms Up Wrist Curl",
+          "tier": "accessory",
+          "hold": true,
+          "hold_reason": "ELBOWS 12-10: tendon loading, pain-gated. Never logged (forearms 0 sets in 180 days); light start, the log sets it.",
+          "notes": "• For the RIGHT (inner) elbow. Do both arms\n• DB, one arm, palm UP, forearm on thigh/bench\n• 3 s up, 3 s down. Slow is the point\n• ≤3/10 pain, no flare next morning\n• 3x15 -> 3x20 clean twice -> +5 lb, back to 15",
+          "sets": [
+            {
+              "type": "normal",
+              "weight_kg": 6.8038936415345965,
+              "reps": 15
+            },
+            {
+              "type": "normal",
+              "weight_kg": 6.8038936415345965,
+              "reps": 15
+            },
+            {
+              "type": "normal",
+              "weight_kg": 6.8038936415345965,
+              "reps": 15
             }
           ],
           "superset_id": null
@@ -2591,7 +2829,7 @@
         {
           "name": "Dumbbell Row",
           "tier": "accessory",
-          "notes": "Per arm, 12. Knee and hand on the bench, back flat and still - the bench carries the torso, your low back doesn't. If the bench inclines, do it chest-supported instead. Under your 75-85 log on purpose.",
+          "notes": "Per arm, 12. Knee and hand on the bench, back flat and still - the bench carries the torso, your low back doesn't. If the bench inclines, do it chest-supported instead. Under your 75-85 log on purpose. ELBOWS (12-10): pain 0-10 in the note. >3/10 in a set = stop this exercise.",
           "sets": [
             {
               "type": "normal",
@@ -2766,7 +3004,7 @@
           "name": "Low-bar Squat",
           "tier": "primary",
           "display_load": "440 -> 465",
-          "notes": "• App shows the LID: 465x3. Aim for it\n• Stop at @8, even under the lid\n• Bad day: floor 440x3. Climb in 10s\n• Over the lid = creep, and it costs next week's range\n• Backoffs 3x4 @ 365 (off the floor)\n• Depth every rep\n• Sore: 1 = skip top set · 2 in a row = back-offs only · 3 in a row = stop\n• Hard stop: leg symptoms, night/rest pain, pain lasting 24 h\n• Back: tell me only if it's tight or sore\n• PEAK: squat then bench, meet order. 455–465 is the target, not a PR",
+          "notes": "• App shows the LID: 465x3. Aim for it\n• Stop at @8, even under the lid\n• Bad day: floor 440x3. Climb in 10s\n• Over the lid = creep, and it costs next week's range\n• Backoffs 3x4 @ 365 (off the floor)\n• Depth every rep\n• Sore: 1 = skip top set · 2 in a row = back-offs only · 3 in a row = stop\n• Hard stop: leg symptoms, night/rest pain, pain lasting 24 h\n• Back: tell me only if it's tight or sore\n• PEAK: squat then bench, meet order. 455–465 is the target, not a PR\n• Grip: 1 finger wider + thumbless, BOTH hands, wrists straight (R elbow)",
           "sets": [
             {
               "type": "warmup",
@@ -2818,7 +3056,7 @@
           "name": "Comp Bench",
           "tier": "primary",
           "display_load": "280 -> 295",
-          "notes": "• App shows the LID: 295x2. Aim for it\n• Stop at @8, even under the lid. Never @9\n• Bad day: floor 280x2\n• Pause EVERY rep on the chest\n• No rest-pause: a reset between reps ends the set\n• Backoffs 3x4 @ 230 (off the floor)\n• Shoulder ≤3/10 every rep. Arch + upper back set\n• PEAK: B7's loads at @8, paused, after a heavy squat = progress",
+          "notes": "• App shows the LID: 295x2. Aim for it\n• Stop at @8, even under the lid. Never @9\n• Bad day: floor 280x2\n• Pause EVERY rep on the chest\n• No rest-pause: a reset between reps ends the set\n• Backoffs 3x4 @ 230 (off the floor)\n• Shoulder ≤3/10 every rep. Arch + upper back set\n• PEAK: B7's loads at @8, paused, after a heavy squat = progress\n• Wrist stacked over the elbow, bar low in the palm (R elbow ≤3/10)",
           "sets": [
             {
               "type": "warmup",
@@ -2917,7 +3155,7 @@
         {
           "name": "Iso-Lateral Row (Machine)",
           "tier": "accessory",
-          "notes": "Per arm. Monday's pull dose, chest-supported, zero lumbar load. HELD at the 125 median: you ran 135 @8-9 in B7 and tomorrow is the pull-up. FIRST CUT on D1. Alt: CS Incline Row (DB) 45/hand. Never T-bar or bent-over.",
+          "notes": "Per arm. Monday's pull dose, chest-supported, zero lumbar load. HELD at 125: you ran 135 on 12-07, and the elbows (12-10) want it held. Rate the elbows 0-10 in the note; >3/10 in a set = stop this exercise. FIRST CUT on D1. Alt: CS Incline Row (DB) 45/hand. Never T-bar or bent-over.",
           "sets": [
             {
               "type": "normal",
@@ -2937,7 +3175,7 @@
           ],
           "superset_id": null,
           "hold": true,
-          "hold_reason": "Held at the median, under the 135 he ran in B7: D1 row must not pre-fatigue the D2 pull-up (elbows)."
+          "hold_reason": "ELBOWS 12-10: 125 is the hold (you ran 135 on 12-07). Pain-gated."
         },
         {
           "name": "Side Plank",
@@ -2973,10 +3211,10 @@
         {
           "name": "Weighted Pull-up",
           "tier": "primary",
-          "display_load": "BW+90",
+          "display_load": "BW+35",
           "hold": true,
-          "hold_reason": "Absolute-load cap: BOTH elbows (pain on loaded flexion, unexamined) + shares D2 with the Paused Sumo (CLAUDE.md deadlift + pull-up overlap). Tops at BW+90.",
-          "notes": "• FIXED BW+90x3, backoffs 3x5 @ BW+55\n• Load, not RPE\n• Wide pronated grip, NOT the neutral bar\n• Cobra straps on (your B7 elbow fix)\n• Pain DURING a set ends it for the day\n• Chin over the bar every rep\n• BW+90: over B7, under B6. The elbows decide",
+          "hold_reason": "ELBOWS 12-10: strike 1 on 12-08 (7/10 last set, worse next morning) at BW+65/45. Pain-gated test from bodyweight, +15-20 lb/week only when green. Load is the restriction; the sync must not rebase it.",
+          "notes": "• ONLY if the last pull-up was green. Else repeat last week\n• Any strike 2 = pull-up out, see a clinician\n• BW+35, 3x5\n• 3 s down, no bounce at the bottom\n• Cobra straps EVERY working set\n• Wide overhand grip, not neutral\n• Rate the worst rep 0-10 here + next AM better/same/worse\n• >3/10 in a set = stop the pull-up for the day",
           "sets": [
             {
               "type": "warmup",
@@ -2984,36 +3222,20 @@
               "reps": 8
             },
             {
-              "type": "warmup",
-              "weight_kg": 20.41168092460379,
-              "reps": 3
-            },
-            {
-              "type": "warmup",
-              "weight_kg": 31.75150366049478,
-              "reps": 1
-            },
-            {
               "type": "normal",
-              "weight_kg": 40.82336184920758,
-              "reps": 3,
-              "rpe": 7
-            },
-            {
-              "type": "normal",
-              "weight_kg": 24.947610018960187,
+              "weight_kg": 15.87575183024739,
               "reps": 5,
               "rpe": 7
             },
             {
               "type": "normal",
-              "weight_kg": 24.947610018960187,
+              "weight_kg": 15.87575183024739,
               "reps": 5,
               "rpe": 7
             },
             {
               "type": "normal",
-              "weight_kg": 24.947610018960187,
+              "weight_kg": 15.87575183024739,
               "reps": 5,
               "rpe": 7
             }
@@ -3177,6 +3399,56 @@
           "hold_reason": "Shoulder slot under a hard @7 cap; the cap sets the load, not the log."
         },
         {
+          "name": "Seated Wrist Extension (Barbell)",
+          "tier": "accessory",
+          "hold": true,
+          "hold_reason": "ELBOWS 12-10: tendon loading, pain-gated. Never logged (forearms 0 sets in 180 days); light start, the log sets it.",
+          "notes": "• For the LEFT (outer) elbow. Do both arms\n• DB, one arm, palm DOWN, forearm on thigh/bench\n• 3 s up, 3 s down. Slow is the point\n• ≤3/10 pain, no flare next morning\n• 3x15 -> 3x20 clean twice -> +5 lb, back to 15",
+          "sets": [
+            {
+              "type": "normal",
+              "weight_kg": 4.535929094356398,
+              "reps": 15
+            },
+            {
+              "type": "normal",
+              "weight_kg": 4.535929094356398,
+              "reps": 15
+            },
+            {
+              "type": "normal",
+              "weight_kg": 4.535929094356398,
+              "reps": 15
+            }
+          ],
+          "superset_id": null
+        },
+        {
+          "name": "Seated Palms Up Wrist Curl",
+          "tier": "accessory",
+          "hold": true,
+          "hold_reason": "ELBOWS 12-10: tendon loading, pain-gated. Never logged (forearms 0 sets in 180 days); light start, the log sets it.",
+          "notes": "• For the RIGHT (inner) elbow. Do both arms\n• DB, one arm, palm UP, forearm on thigh/bench\n• 3 s up, 3 s down. Slow is the point\n• ≤3/10 pain, no flare next morning\n• 3x15 -> 3x20 clean twice -> +5 lb, back to 15",
+          "sets": [
+            {
+              "type": "normal",
+              "weight_kg": 6.8038936415345965,
+              "reps": 15
+            },
+            {
+              "type": "normal",
+              "weight_kg": 6.8038936415345965,
+              "reps": 15
+            },
+            {
+              "type": "normal",
+              "weight_kg": 6.8038936415345965,
+              "reps": 15
+            }
+          ],
+          "superset_id": null
+        },
+        {
           "name": "Pallof Press",
           "tier": "core",
           "notes": "Anti-rotation. Slow, no hip rotation. HELD, PROGRESSED: 20 lb since B5 at @7-8, so 25 from W3.",
@@ -3251,7 +3523,7 @@
           "tier": "secondary",
           "display_load": "225",
           "hold": false,
-          "notes": "• 225x3 x3, @7.5 cap\n• 3-count pause ON the chest, dead still, then press\n• Your W3 note as a lift: you rush the pause\n• 225 = +10 over two weeks (W3 skipped it)",
+          "notes": "• 225x3 x3, @7.5 cap\n• 3-count pause ON the chest, dead still, then press\n• Your W3 note as a lift: you rush the pause\n• 225 = +10 over two weeks (W3 skipped it)\n• Wrist stacked over the elbow, bar low in the palm (R elbow ≤3/10)",
           "sets": [
             {
               "type": "warmup",
@@ -3286,25 +3558,27 @@
         {
           "name": "Lat Pulldown",
           "tier": "accessory",
-          "notes": "Lats, seated. UNPINNED: Friday's sumo is moderate this block, so the lats don't need protecting the way they did before a 405. Log median 165; you ran 175 with straps. WIDE PRONATED GRIP - the neutral bar is what hurt the right inner elbow. Straps fine. Alt: Wide-grip pulldown, same load.",
+          "notes": "Lats, seated. HELD at 145 for the elbows (12-10): under the flare-week 175 and the plan's 165-170. WIDE OVERHAND grip, never the neutral bar. Straps fine. Rate the elbows 0-10 in the note; >3/10 in a set = stop this exercise. Alt: Wide-grip pulldown, same load.",
           "sets": [
             {
               "type": "normal",
-              "weight_kg": 77.11079460405875,
+              "weight_kg": 65.77097186816776,
               "reps": 12
             },
             {
               "type": "normal",
-              "weight_kg": 77.11079460405875,
+              "weight_kg": 65.77097186816776,
               "reps": 12
             },
             {
               "type": "normal",
-              "weight_kg": 77.11079460405875,
+              "weight_kg": 65.77097186816776,
               "reps": 12
             }
           ],
-          "superset_id": null
+          "superset_id": null,
+          "hold": true,
+          "hold_reason": "ELBOWS 12-10: held at 145, under the flare-week 175 and the plan's 165-170. Straps fine, wide overhand. Pain-gated."
         },
         {
           "name": "Leg Extension (Machine)",
@@ -3478,7 +3752,7 @@
           "name": "Comp Bench",
           "tier": "primary",
           "display_load": "225",
-          "notes": "• FIXED 225x6 x3, @7 ceiling\n• Position, not load: rep 6 looks like rep 1\n• Arch collapses → the set is over",
+          "notes": "• FIXED 225x6 x3, @7 ceiling\n• Position, not load: rep 6 looks like rep 1\n• Arch collapses → the set is over\n• Wrist stacked over the elbow, bar low in the palm (R elbow ≤3/10)",
           "sets": [
             {
               "type": "warmup",
@@ -3536,25 +3810,27 @@
         {
           "name": "Seated Cable Row - V Grip (Cable)",
           "tier": "accessory",
-          "notes": "ROTATED (DB chest-supported row -> cable). You'd already swapped it in yourself in W3/W4 ('120 too light', ran 145 @7). Torso upright, no swing - after a pull, the lower back is not part of this row. Alt: CS Incline Row (DB) 55. NEVER barbell bent-over.",
+          "notes": "Mid-back. HELD at 140 for the elbows (12-10): under the flare-week 145. Torso upright, no swing - after a pull, the lower back is not part of this row. Rate the elbows 0-10 in the note; >3/10 in a set = stop this exercise. Alt: CS Incline Row (DB) 55. NEVER barbell bent-over.",
           "sets": [
             {
               "type": "normal",
-              "weight_kg": 65.77097186816776,
+              "weight_kg": 63.50300732098956,
               "reps": 12
             },
             {
               "type": "normal",
-              "weight_kg": 65.77097186816776,
+              "weight_kg": 63.50300732098956,
               "reps": 12
             },
             {
               "type": "normal",
-              "weight_kg": 65.77097186816776,
+              "weight_kg": 63.50300732098956,
               "reps": 12
             }
           ],
-          "superset_id": null
+          "superset_id": null,
+          "hold": true,
+          "hold_reason": "ELBOWS 12-10: held at 140, under the flare-week 145. Upright, no swing. Pain-gated."
         },
         {
           "name": "Seated Calf Raise",
@@ -3575,6 +3851,56 @@
               "type": "normal",
               "weight_kg": 49.895220037920375,
               "reps": 12
+            }
+          ],
+          "superset_id": null
+        },
+        {
+          "name": "Seated Wrist Extension (Barbell)",
+          "tier": "accessory",
+          "hold": true,
+          "hold_reason": "ELBOWS 12-10: tendon loading, pain-gated. Never logged (forearms 0 sets in 180 days); light start, the log sets it.",
+          "notes": "• For the LEFT (outer) elbow. Do both arms\n• DB, one arm, palm DOWN, forearm on thigh/bench\n• 3 s up, 3 s down. Slow is the point\n• ≤3/10 pain, no flare next morning\n• 3x15 -> 3x20 clean twice -> +5 lb, back to 15",
+          "sets": [
+            {
+              "type": "normal",
+              "weight_kg": 4.535929094356398,
+              "reps": 15
+            },
+            {
+              "type": "normal",
+              "weight_kg": 4.535929094356398,
+              "reps": 15
+            },
+            {
+              "type": "normal",
+              "weight_kg": 4.535929094356398,
+              "reps": 15
+            }
+          ],
+          "superset_id": null
+        },
+        {
+          "name": "Seated Palms Up Wrist Curl",
+          "tier": "accessory",
+          "hold": true,
+          "hold_reason": "ELBOWS 12-10: tendon loading, pain-gated. Never logged (forearms 0 sets in 180 days); light start, the log sets it.",
+          "notes": "• For the RIGHT (inner) elbow. Do both arms\n• DB, one arm, palm UP, forearm on thigh/bench\n• 3 s up, 3 s down. Slow is the point\n• ≤3/10 pain, no flare next morning\n• 3x15 -> 3x20 clean twice -> +5 lb, back to 15",
+          "sets": [
+            {
+              "type": "normal",
+              "weight_kg": 6.8038936415345965,
+              "reps": 15
+            },
+            {
+              "type": "normal",
+              "weight_kg": 6.8038936415345965,
+              "reps": 15
+            },
+            {
+              "type": "normal",
+              "weight_kg": 6.8038936415345965,
+              "reps": 15
             }
           ],
           "superset_id": null
@@ -3611,7 +3937,7 @@
           "name": "Low-bar Squat",
           "tier": "primary",
           "display_load": "335",
-          "notes": "• DELOAD: 335x3 @6, backoffs 3x4 @ 275\n• Load drop, not effort. Move it fast and leave\n• Deloads are where you creep. Not this one",
+          "notes": "• DELOAD: 335x3 @6, backoffs 3x4 @ 275\n• Load drop, not effort. Move it fast and leave\n• Deloads are where you creep. Not this one\n• Grip: 1 finger wider + thumbless, BOTH hands, wrists straight (R elbow)",
           "sets": [
             {
               "type": "warmup",
@@ -3658,7 +3984,7 @@
           "name": "Comp Bench",
           "tier": "primary",
           "display_load": "225",
-          "notes": "• DELOAD: 225x4 @6, backoffs 3x4 @ 195\n• B7's deload ran 235 @7. 225 is the number",
+          "notes": "• DELOAD: 225x4 @6, backoffs 3x4 @ 195\n• B7's deload ran 235 @7. 225 is the number\n• Wrist stacked over the elbow, bar low in the palm (R elbow ≤3/10)",
           "sets": [
             {
               "type": "warmup",
@@ -3750,7 +4076,7 @@
         {
           "name": "Iso-Lateral Row (Machine)",
           "tier": "accessory",
-          "notes": "Per arm. Monday's pull dose, chest-supported, zero lumbar load. HELD at the 125 median: you ran 135 @8-9 in B7 and tomorrow is the pull-up. FIRST CUT on D1. Alt: CS Incline Row (DB) 45/hand. Never T-bar or bent-over.",
+          "notes": "Per arm. Monday's pull dose, chest-supported, zero lumbar load. DELOAD 105 (held at 125 in W1-W4): you ran 135 on 12-07, and the elbows (12-10) want it held. Rate the elbows 0-10 in the note; >3/10 in a set = stop this exercise. FIRST CUT on D1. Alt: CS Incline Row (DB) 45/hand. Never T-bar or bent-over.",
           "sets": [
             {
               "type": "normal",
@@ -3770,7 +4096,7 @@
           ],
           "superset_id": null,
           "hold": true,
-          "hold_reason": "Held at the median, under the 135 he ran in B7: D1 row must not pre-fatigue the D2 pull-up (elbows)."
+          "hold_reason": "ELBOWS 12-10: 125 is the hold (you ran 135 on 12-07). Pain-gated."
         },
         {
           "name": "Side Plank",
@@ -3806,10 +4132,10 @@
         {
           "name": "Weighted Pull-up",
           "tier": "primary",
-          "display_load": "BW+45",
+          "display_load": "BW",
           "hold": true,
-          "hold_reason": "Absolute-load cap: BOTH elbows (pain on loaded flexion, unexamined) + shares D2 with the Paused Sumo (CLAUDE.md deadlift + pull-up overlap). Tops at BW+90.",
-          "notes": "• DELOAD: BW+45x5, backoffs 3x5 @ BW+35, @6\n• Light means light: B6's @8.5 deload started the elbow",
+          "hold_reason": "ELBOWS 12-10: strike 1 on 12-08 (7/10 last set, worse next morning) at BW+65/45. Pain-gated test from bodyweight, +15-20 lb/week only when green. Load is the restriction; the sync must not rebase it.",
+          "notes": "• Deload: bodyweight 3x5\n• 3 s down, no bounce at the bottom\n• Cobra straps EVERY working set\n• Wide overhand grip, not neutral\n• Rate the worst rep 0-10 here + next AM better/same/worse\n• >3/10 in a set = stop the pull-up for the day",
           "sets": [
             {
               "type": "warmup",
@@ -3817,31 +4143,20 @@
               "reps": 8
             },
             {
-              "type": "warmup",
-              "weight_kg": 15.87575183024739,
-              "reps": 3
-            },
-            {
               "type": "normal",
-              "weight_kg": 20.41168092460379,
+              "weight_kg": 0.0,
               "reps": 5,
               "rpe": 6
             },
             {
               "type": "normal",
-              "weight_kg": 15.87575183024739,
+              "weight_kg": 0.0,
               "reps": 5,
               "rpe": 6
             },
             {
               "type": "normal",
-              "weight_kg": 15.87575183024739,
-              "reps": 5,
-              "rpe": 6
-            },
-            {
-              "type": "normal",
-              "weight_kg": 15.87575183024739,
+              "weight_kg": 0.0,
               "reps": 5,
               "rpe": 6
             }
@@ -3999,6 +4314,56 @@
           "hold_reason": "Shoulder slot under a hard @7 cap; the cap sets the load, not the log."
         },
         {
+          "name": "Seated Wrist Extension (Barbell)",
+          "tier": "accessory",
+          "hold": true,
+          "hold_reason": "ELBOWS 12-10: tendon loading, pain-gated. Never logged (forearms 0 sets in 180 days); light start, the log sets it.",
+          "notes": "• For the LEFT (outer) elbow. Do both arms\n• DB, one arm, palm DOWN, forearm on thigh/bench\n• 3 s up, 3 s down. Slow is the point\n• ≤3/10 pain, no flare next morning\n• 3x15 -> 3x20 clean twice -> +5 lb, back to 15",
+          "sets": [
+            {
+              "type": "normal",
+              "weight_kg": 4.535929094356398,
+              "reps": 15
+            },
+            {
+              "type": "normal",
+              "weight_kg": 4.535929094356398,
+              "reps": 15
+            },
+            {
+              "type": "normal",
+              "weight_kg": 4.535929094356398,
+              "reps": 15
+            }
+          ],
+          "superset_id": null
+        },
+        {
+          "name": "Seated Palms Up Wrist Curl",
+          "tier": "accessory",
+          "hold": true,
+          "hold_reason": "ELBOWS 12-10: tendon loading, pain-gated. Never logged (forearms 0 sets in 180 days); light start, the log sets it.",
+          "notes": "• For the RIGHT (inner) elbow. Do both arms\n• DB, one arm, palm UP, forearm on thigh/bench\n• 3 s up, 3 s down. Slow is the point\n• ≤3/10 pain, no flare next morning\n• 3x15 -> 3x20 clean twice -> +5 lb, back to 15",
+          "sets": [
+            {
+              "type": "normal",
+              "weight_kg": 6.8038936415345965,
+              "reps": 15
+            },
+            {
+              "type": "normal",
+              "weight_kg": 6.8038936415345965,
+              "reps": 15
+            },
+            {
+              "type": "normal",
+              "weight_kg": 6.8038936415345965,
+              "reps": 15
+            }
+          ],
+          "superset_id": null
+        },
+        {
           "name": "Pallof Press",
           "tier": "core",
           "notes": "Anti-rotation. Slow, no hip rotation. HELD, PROGRESSED: 20 lb since B5 at @7-8; 25 from W3.",
@@ -4074,7 +4439,7 @@
           "display_load": "185",
           "hold": true,
           "hold_reason": "W5 deload - deliberately under the log.",
-          "notes": "• DELOAD: 185x3 x3 @6",
+          "notes": "• DELOAD: 185x3 x3 @6\n• Wrist stacked over the elbow, bar low in the palm (R elbow ≤3/10)",
           "sets": [
             {
               "type": "warmup",
@@ -4104,25 +4469,27 @@
         {
           "name": "Lat Pulldown",
           "tier": "accessory",
-          "notes": "Lats, seated. UNPINNED: Friday's sumo is moderate this block, so the lats don't need protecting the way they did before a 405. Log median 165; you ran 175 with straps. WIDE PRONATED GRIP - the neutral bar is what hurt the right inner elbow. Straps fine. Alt: Wide-grip pulldown, same load.",
+          "notes": "Lats, seated. DELOAD 130 (held at 145 in W1-W4) for the elbows (12-10): under the flare-week 175 and the plan's 165-170. WIDE OVERHAND grip, never the neutral bar. Straps fine. Rate the elbows 0-10 in the note; >3/10 in a set = stop this exercise. Alt: Wide-grip pulldown, same load.",
           "sets": [
             {
               "type": "normal",
-              "weight_kg": 65.77097186816776,
+              "weight_kg": 58.96707822663317,
               "reps": 12
             },
             {
               "type": "normal",
-              "weight_kg": 65.77097186816776,
+              "weight_kg": 58.96707822663317,
               "reps": 12
             },
             {
               "type": "normal",
-              "weight_kg": 65.77097186816776,
+              "weight_kg": 58.96707822663317,
               "reps": 12
             }
           ],
-          "superset_id": null
+          "superset_id": null,
+          "hold": true,
+          "hold_reason": "ELBOWS 12-10: held at 145, under the flare-week 175 and the plan's 165-170. Straps fine, wide overhand. Pain-gated."
         },
         {
           "name": "Leg Extension (Machine)",
@@ -4303,7 +4670,7 @@
           "name": "Comp Bench",
           "tier": "primary",
           "display_load": "185",
-          "notes": "• DELOAD: 185x6 x3 @6. Fast, clean, done",
+          "notes": "• DELOAD: 185x6 x3 @6. Fast, clean, done\n• Wrist stacked over the elbow, bar low in the palm (R elbow ≤3/10)",
           "sets": [
             {
               "type": "warmup",
@@ -4356,7 +4723,7 @@
         {
           "name": "Seated Cable Row - V Grip (Cable)",
           "tier": "accessory",
-          "notes": "ROTATED (DB chest-supported row -> cable). You'd already swapped it in yourself in W3/W4 ('120 too light', ran 145 @7). Torso upright, no swing - after a pull, the lower back is not part of this row. Alt: CS Incline Row (DB) 55. NEVER barbell bent-over.",
+          "notes": "Mid-back. DELOAD 120 (held at 140 in W1-W4) for the elbows (12-10): under the flare-week 145. Torso upright, no swing - after a pull, the lower back is not part of this row. Rate the elbows 0-10 in the note; >3/10 in a set = stop this exercise. Alt: CS Incline Row (DB) 55. NEVER barbell bent-over.",
           "sets": [
             {
               "type": "normal",
@@ -4374,7 +4741,9 @@
               "reps": 12
             }
           ],
-          "superset_id": null
+          "superset_id": null,
+          "hold": true,
+          "hold_reason": "ELBOWS 12-10: held at 140, under the flare-week 145. Upright, no swing. Pain-gated."
         },
         {
           "name": "Seated Calf Raise",
@@ -4395,6 +4764,56 @@
               "type": "normal",
               "weight_kg": 40.82336184920758,
               "reps": 12
+            }
+          ],
+          "superset_id": null
+        },
+        {
+          "name": "Seated Wrist Extension (Barbell)",
+          "tier": "accessory",
+          "hold": true,
+          "hold_reason": "ELBOWS 12-10: tendon loading, pain-gated. Never logged (forearms 0 sets in 180 days); light start, the log sets it.",
+          "notes": "• For the LEFT (outer) elbow. Do both arms\n• DB, one arm, palm DOWN, forearm on thigh/bench\n• 3 s up, 3 s down. Slow is the point\n• ≤3/10 pain, no flare next morning\n• 3x15 -> 3x20 clean twice -> +5 lb, back to 15",
+          "sets": [
+            {
+              "type": "normal",
+              "weight_kg": 4.535929094356398,
+              "reps": 15
+            },
+            {
+              "type": "normal",
+              "weight_kg": 4.535929094356398,
+              "reps": 15
+            },
+            {
+              "type": "normal",
+              "weight_kg": 4.535929094356398,
+              "reps": 15
+            }
+          ],
+          "superset_id": null
+        },
+        {
+          "name": "Seated Palms Up Wrist Curl",
+          "tier": "accessory",
+          "hold": true,
+          "hold_reason": "ELBOWS 12-10: tendon loading, pain-gated. Never logged (forearms 0 sets in 180 days); light start, the log sets it.",
+          "notes": "• For the RIGHT (inner) elbow. Do both arms\n• DB, one arm, palm UP, forearm on thigh/bench\n• 3 s up, 3 s down. Slow is the point\n• ≤3/10 pain, no flare next morning\n• 3x15 -> 3x20 clean twice -> +5 lb, back to 15",
+          "sets": [
+            {
+              "type": "normal",
+              "weight_kg": 6.8038936415345965,
+              "reps": 15
+            },
+            {
+              "type": "normal",
+              "weight_kg": 6.8038936415345965,
+              "reps": 15
+            },
+            {
+              "type": "normal",
+              "weight_kg": 6.8038936415345965,
+              "reps": 15
             }
           ],
           "superset_id": null

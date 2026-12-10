@@ -1134,3 +1134,7 @@ freed capacity on the next weakest tissue (the elbow), and nothing in the plan c
 row loads weren't held.** When a fix for a symptom works, hold the load for a block, or the fix turns into extra
 load. Also: the "any pain ends it" stop was not followed (12-08, all sets done with "hurts a bit"). A binary pain
 rule does not hold up against this athlete. A 0–10 number with a strike count might. Proposed, pending his go.
+- **Same day, after his answer:** Tuesday was **7/10 on the last set with a worse next morning**, and the plan I'd
+  proposed would have frozen him at the load that produced it. The fix was to drop to a bodyweight test, not to hold.
+  **Lesson: get the pain number before writing the hold.** "Hurts a bit" in a Hevy note was a 7. His notes undersell
+  pain, so ask for the number before deciding anything.

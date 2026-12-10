@@ -618,9 +618,8 @@ was also the **heaviest elbow-flexion week of B7**:
 and the extra load goes through the same tendon origins. Not a diagnosis. It's the training-side fact, and it's the
 part we control.
 
-**Training consequence: proposed 12-10, pending his go.** Once it's pushed to Hevy (W2–W5) it replaces items 1, 3
-and 6 below. Until then the B8 restriction below stands as written. See "Proposed restriction — from B8 W2" at the
-end of this section.
+**Training consequence: approved by him 12-10, LIVE in Hevy from W1-D3 (pushed 12-10, Sheet re-rendered).** It
+replaces items 1, 3 and 6 below. See "Restriction — in force from B8 W1-D3" at the end of this section.
 
 ### Athlete's own words, verbatim and dated (Hevy notes — the source of truth)
 
@@ -713,9 +712,11 @@ sentence to a visit that is happening anyway costs nothing.
   2026-12-10:** dips, *nothing*. Bench, right medial, mild (*"~10%"*). Curls: not asked; one off-plan set of
   preacher curls on 12-03, with no note.
 - [ ] Did anything change around late September — new grip, new bar, sleep position, desk?
-- [ ] **NEW 2026-12-10 — Tue 12-08 pull-up, 0–10 at the worst rep, and Wednesday morning better / same / worse?**
-  Decides whether 12-08 counts as strike one under the proposed gate.
-- [ ] **NEW 2026-12-10 — does the RIGHT inner elbow complain holding the low-bar squat?** Low-bar loads the medial
+- [x] ~~**NEW 2026-12-10 — Tue 12-08 pull-up, 0–10 at the worst rep, and Wednesday morning better / same / worse?**~~
+  **Answered 2026-12-10:** *"a little worse. 7 pain level at the last set"* → **strike one.**
+- [x] ~~**NEW 2026-12-10 — does the RIGHT inner elbow complain holding the low-bar squat?**~~ **Answered 2026-12-10: yes.**
+  He asked whether to change both hands. Yes: **both hands 1 finger wider and both thumbless**, because an asymmetric grip
+  twists the bar under 440. In the squat notes from W2. Original question: Low-bar loads the medial
   elbow (narrow hands, wrists bent back), and B8 is the heavy-squat block. If yes: hands out a finger-width,
   thumbless, wrists straight, so the back holds the bar and the hands only pin it.
 
@@ -742,7 +743,17 @@ Per `clinical-override`'s corollary — *write the numbers down, "be careful" is
    out of the block, replaced with a wide-grip-safe lat/mid-back movement, and he books it in. Hard
    stop, not "reduce".
 
-### Proposed restriction — from B8 W2 (Tue 12-15) · pending his go · expiry: symptom-free, or a clinician's call
+### Restriction — in force from B8 W1-D3 (Thu 12-10) · approved by him 12-10 · expiry: symptom-free, or a clinician's call
+
+> **Revised the same day, before the push, because of his answer.** Tue 12-08 was **7/10 on the last set (the BW+45
+> backoff) with a worse next morning**, which makes it strike one. Freezing at BW+65 (item 1 as first proposed) would have
+> repeated the load that just produced a 7. So the pull-up drops to a bodyweight test, and that's what's live:
+> - **W2 (Tue 12-15): BW×5 ×3.** This is the decider. Green → continue. A strike = strike two → out + clinician.
+> - **W3 (Tue 12-22): BW+20×5 ×3**, only if W2 was green. **W4: BW+35×5 ×3**, only if the last one was green, else repeat it.
+> - **W5: BW×5 ×3.** No backoffs from W2; three straight sets. Pain built across the four sets on 12-08, so sets went 4 → 3.
+> - Lat Pulldown went to **145** (not the 155 first proposed), for the same reason.
+> - Earn-back rule below (≤2/10 twice → +10, ceiling BW+85) is **superseded** by the gated W3/W4 loads.
+> Items 2–7 below stand as written.
 
 **The trade: stricter on load, more realistic on pain.** Rule #3 ("any pain ends it") was not the rule in
 practice. On 12-08 he finished all four sets with *"hurts a bit"*. A tendon does not need zero pain, but it does
