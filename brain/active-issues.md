@@ -301,6 +301,8 @@ and say the numbers — B7 sumo 415×3 on the 11-27 morning, B8 squat aiming at 
   2026-11-01** — the numbers to say out loud are **squat 435×3** and **sumo 315×3**, and B7 takes sumo to
   345–405. He prescribed a muscle relaxant to someone doing this.
 - [ ] **NEW 2026-11-01 — mention BOTH elbows** (anterior, left since ~late Sept, right from late Oct, limiting the pull-up — see the Elbows section).
+  **2026-12-10:** now left lateral / right medial (his labels: tennis / golfer's elbow), worse since late Nov. He declined
+  twice, so this is not re-asked. The two-strike trigger in the Elbows section decides it.
 - [ ] **Why pregabalin?** Nerve component being treated, or a low-dose adjunct?
 - [ ] Is there a clearance to progress axial load past 365 squat / 295 sumo, and on what evidence?
 - [ ] Confirm the steroid reasoning — what exactly was the concern, so the record is right.
@@ -569,7 +571,11 @@ the plan as written rather than reduce further or stop. **This is his call and i
   - **Avoid heavy squat / deadlift in the ~24–72 h *after* an injection** (local soreness/flare,
     then relief builds over days). **Confirm the exact heavy-lifting window with the doctor.**
 
-## Elbows (BOTH, anterior) — ⚠️ symptom only, no clinician has seen it
+## Elbows (BOTH) — LEFT lateral, RIGHT medial (his labels: tennis / golfer's elbow) — ⚠️ no clinician has seen it
+
+> **Heading corrected 2026-12-10.** It said *"BOTH, anterior"*: true in October, not since the 11-08 move
+> (left front → outer, right → inner). He now names them **tennis elbow (left)** and **golfer's elbow (right)**.
+> Those are his labels. They match the sites, and nobody has examined either elbow.
 
 > **Corrected 2026-11-01**, same day it was first written. The first version of this section said
 > *right elbow, onset 2026-10-30* and prescribed a **neutral grip** as the fix. All three were wrong.
@@ -579,6 +585,42 @@ the plan as written rather than reduce further or stop. **This is his call and i
 > Telegram and it never became state (see `memory.md`, same pattern as B5's off-plan movements).
 
 ### Clinical fact: **none.** No exam, no imaging, no clinician. Nothing below is a diagnosis.
+
+### 🔴 2026-12-10 — worse since late November · pull-up is the trigger · dips clean
+
+**Athlete, in chat, 2026-12-10 (verbatim):**
+> *"I have a tennis elbow on the left elbow, and I got the golf elbow on my right side. The inner elbow is painful
+> for the right elbow, and the outer side is painful for the left elbow. I feel the pain especially when I'm doing
+> the pull-ups. I don't think I'm getting anything from doing the dips, and when I'm doing the bench, I only feel
+> just a little bit on the golf elbow on the right. Don't think it's impacting that much. It's maybe impacting 10%
+> for the bench press […] Of course, I don't want to lose any of the intensity, the volumes, and the target muscles."*
+
+**Hevy, 2026-12-08 · B8 W1-D2 · Weighted Pull-up** (BW+65×4 @7, 45×5 ×3 @7, as written):
+> *"hmm.. right inner elbow hurts a bit. the pain got worsen around 1-2 week ago after heavy whisky drinking"*
+
+| | |
+|---|---|
+| **Left** | **Lateral** (outer). He calls it tennis elbow. Same site as 11-08. |
+| **Right** | **Medial** (inner). He calls it golfer's elbow. Same site as 11-08. |
+| **Trend** | **Worse** since ~Nov 24 – Dec 1, by his account. Onset late September, so **~11 weeks**. Six weeks of the BW+85 cap did not settle it. |
+| **Pull-up** | Worst. The trigger. |
+| **Dip** | **Nothing.** Closes the ask-list item. Loaded elbow extension does not provoke it. |
+| **Bench** | Right medial, mild, *"~10%"*. |
+
+**His attribution: whisky.** Recorded as his. **Coach's read, from the log, labelled as mine.** The week he names
+was also the **heaviest elbow-flexion week of B7**:
+- **11-24:** pull-up BW+85×3 @8, the B7 peak. Backoffs at **55**×5 ×3 @8.
+- **11-19 and 11-26:** Lat Pulldown at **175**×12, up from 145–155. Straps. His 11-19 note: *"this increased the pull a lot."*
+- **11-27:** Seated Cable Row (V, neutral) at **145**×12, up from 120–130.
+- **12-03 (off-plan):** **Preacher Curl (Machine) 70×12 ×3.** This was direct elbow flexion, which restriction #4 rules
+  out, and it came after the flare. It wasn't filling a hole: biceps were left out on purpose (B7, B8).
+**Straps fix the grip, not the elbow.** The cobra straps took the grip out of the pull, so he loaded the pull heavier,
+and the extra load goes through the same tendon origins. Not a diagnosis. It's the training-side fact, and it's the
+part we control.
+
+**Training consequence: proposed 12-10, pending his go.** Once it's pushed to Hevy (W2–W5) it replaces items 1, 3
+and 6 below. Until then the B8 restriction below stands as written. See "Proposed restriction — from B8 W2" at the
+end of this section.
 
 ### Athlete's own words, verbatim and dated (Hevy notes — the source of truth)
 
@@ -660,13 +702,22 @@ sentence to a visit that is happening anyway costs nothing.
 - [x] ~~**Is it still both sides, or has one settled?**~~ **Both, 2026-11-08.**
 - [x] ~~Point to it: front/crease, inside, or outside — on each side.~~ **2026-11-08: left front-or-outer,
   right back-or-inner.** Sites have moved since October — see the 11-08 table above.
-- [ ] **NEW 2026-11-08 — is the LEFT outer side worse on the overhand (pronated) pull-up / pulldown?**
-  Decides the grip.
-- [ ] **NEW 2026-11-08 — does the RIGHT inner side hurt when gripping a heavy bar** (sumo, rows)? Decides straps.
+- [x] ~~**NEW 2026-11-08 — is the LEFT outer side worse on the overhand (pronated) pull-up / pulldown?**~~
+  **Answered 2026-11-08** (the answer block above, closed here 12-10): wide overhand is *"better but the
+  inflammation is not gone."* Grip stays.
+- [x] ~~**NEW 2026-11-08 — does the RIGHT inner side hurt when gripping a heavy bar** (sumo, rows)?~~ **Answered
+  2026-11-08:** *"Grip does not make the pain. it's the pull movement."* (Closed here 12-10.)
 - [ ] **Does it hurt outside the gym** — carrying, a door, a full bend unloaded?
 - [ ] Any swelling, clicking, or loss of full straightening?
-- [ ] **Does it hurt on dips** (elbow extension under load) and on **curls**, or only pulling?
+- [x] ~~**Does it hurt on dips** (elbow extension under load) and on **curls**, or only pulling?~~ **Answered
+  2026-12-10:** dips, *nothing*. Bench, right medial, mild (*"~10%"*). Curls: not asked; one off-plan set of
+  preacher curls on 12-03, with no note.
 - [ ] Did anything change around late September — new grip, new bar, sleep position, desk?
+- [ ] **NEW 2026-12-10 — Tue 12-08 pull-up, 0–10 at the worst rep, and Wednesday morning better / same / worse?**
+  Decides whether 12-08 counts as strike one under the proposed gate.
+- [ ] **NEW 2026-12-10 — does the RIGHT inner elbow complain holding the low-bar squat?** Low-bar loads the medial
+  elbow (narrow hands, wrists bent back), and B8 is the heavy-squat block. If yes: hands out a finger-width,
+  thumbless, wrists straight, so the back holds the bar and the hands only pin it.
 
 ### Training restriction — in force 2026-11-02 (B7 W1) · expiry: symptom-free, or a clinician's call
 
@@ -691,11 +742,47 @@ Per `clinical-override`'s corollary — *write the numbers down, "be careful" is
    out of the block, replaced with a wide-grip-safe lat/mid-back movement, and he books it in. Hard
    stop, not "reduce".
 
+### Proposed restriction — from B8 W2 (Tue 12-15) · pending his go · expiry: symptom-free, or a clinician's call
+
+**The trade: stricter on load, more realistic on pain.** Rule #3 ("any pain ends it") was not the rule in
+practice. On 12-08 he finished all four sets with *"hurts a bit"*. A tendon does not need zero pain, but it does
+need a cap on load. Volume and target muscles stay the same. Load is frozen on one lift.
+
+1. **Pull-up load frozen at W1 for W2–W4:** **BW+65×4**, backoffs **BW+45×5 ×3**. This replaces 75 / 85 / 90.
+   W5 deload unchanged (BW+45×5, backoffs 35). 3 s down, no bounce out of the bottom, **cobra straps on every
+   working set**, wide pronated. The sets don't change, only the load.
+   **Earn-back:** two pull-up sessions in a row at **≤2/10** with a normal next morning → +10 lb the next
+   session. **B8 ceiling BW+85.** Earliest path: W2 and W3 clean → W4 at BW+75.
+2. **Pain gate (replaces #3 and #6), on every pull and on the bench.** Rate the worst rep 0–10 in the Hevy note,
+   and the next morning better / same / worse.
+   - **≤3/10, next morning same or better** → green, carry on.
+   - **>3/10 during a set** → that exercise ends for the day. The rest of the session runs.
+   - **Strike** = a >3 stop, **or** a worse next morning. **Two strikes in a row** → the pull-up comes out of
+     B8 (straight-arm pulldown + chest-supported row take the slot) and **it goes to a clinician.** This is the
+     11-08 deal, unchanged.
+3. **The other pulls hold below the flare-week loads:** Lat Pulldown **155 flat** (not 165→170, and not the
+   flare week's 175), Seated Cable Row **140 flat**, Iso-Lateral Row **125** (the hold he ran 135 over on 12-07).
+   Straight-Arm Pulldown progresses as written, because it has zero elbow flexion.
+4. **No curls of any kind.** #4 stands. Biceps get their dose from the pull-up and the rows.
+5. **Add tendon work: D2 + D4, at the end, ~6 min.** This reverses B8's *"forearms wait — ask on 12-18 first"*,
+   because that wait was for a clinic conversation he has declined to have.
+   - **Seated Wrist Extension (DB), palm down, for the left (lateral):** 3×15, 3 s up / 3 s down, forearm
+     supported. Light start, **10 lb**.
+   - **Seated Palms-Up Wrist Curl (DB), for the right (medial):** 3×15, same tempo. Light start, **15 lb**.
+   - Pain ≤3/10 and no next-morning flare. +2.5–5 lb after two clean sessions.
+   - **Why D2 + D4:** those are the grip days (pull-up; sumo + row). Forearm load stacks there, and Mon / Thu
+     stay light for the tendons.
+6. **Unchanged:** squat, sumo, both bench days, **dip including the W2 peak** (BW+115 → lid 125), and all lower
+   body and shoulder work. **Bench:** keep the wrist stacked over the elbow, with the bar low in the palm.
+7. **Option for B9, not now:** weighted **ring** pull-ups (rings over the bar) let each forearm choose its own
+   rotation through the rep. That's usually the friendliest pull-up for both sides at once.
+
 ### For the next clinic visit
 
-**Mention the elbows** — both of them, five weeks running, limiting a main lift. He is already going in
-owed a conversation about squatting 435 and pulling 315 (six blocks). This is the cheapest thing on the
-list to get looked at and the one most likely to get expensive if it waits.
+**Mention the elbows.** Both of them, **~11 weeks** now (was five when this was written), worse since late
+November, and limiting a main lift. He declined twice (11-01, 11-08), so this is not re-asked. **The standing
+trigger decides it instead:** two strikes → clinician. 12-18 is the last visit in the back series, so after it,
+getting the elbows looked at needs a separate appointment.
 
 ## Left ankle — RESOLVED (2026-07-11)
 - Mild left-ankle swelling appeared ~week of 2026-07-06 (no mechanism) and destabilized the squat

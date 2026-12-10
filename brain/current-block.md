@@ -232,6 +232,11 @@ W3 with D3).
 
 ## Pull-up & Dip
 
+> ⚠️ **2026-12-10, elbows (left lateral / right medial, worse since late Nov). Proposed, not yet in the app:** freeze
+> the pull-up at W1 for W2–W4 (BW+65×4, 45×5 ×3), with a 0–10 pain gate and an earn-back to BW+85. Other pulls hold
+> below the flare-week loads, and wrist-tendon work goes on D2 + D4. **Dip and every other lift: no change.** Full
+> version in `active-issues.md` → Elbows. **Until it's pushed, the app below is still the plan.**
+
 - **Pull-up — absolute load, BW+65 → 90.** `cap-is-a-target` stays suspended for this lift. Over B7's 85 and
   under B6's 95, and the **elbows decide** — still unexamined, still both sides. **Use the cobra-grip straps** —
   your W2 note found it, and that's evidence. Wide pronated, not neutral. Pain *during* a set ends it for the day.

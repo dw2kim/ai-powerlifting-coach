@@ -1122,3 +1122,15 @@ His first ask for a whole-system look. Re-computed from the raw log (2023 → no
   asked the review to teach or look forward. Name the breach, then spend the words on why and where next.
 - **Open:** pull-up/dip goal currency (he "never defined it"). Recommended e1RM ≤@8.5 for all five, re-set at
   the B8 review (the yearly check). Dec 18: the elbows.
+
+## 2026-12-10 — Straps fixed the grip, so the load moved to the elbow
+
+Elbows worse since late November: left lateral, right medial (his labels are tennis / golfer's elbow; still
+unexamined). He blames a heavy whisky night. The log shows the week he named was also B7's heaviest
+elbow-flexion week. Pull-up peaked at BW+85 with backoffs 10 over the written load. The pulldown went from 145–155
+to **175 with the cobra straps** (*"this increased the pull a lot"*). The neutral-grip row went from 120–130 to 145.
+Then an off-plan preacher curl came on 12-03. **The pattern: when a fix removes one limiter (grip), he spends the
+freed capacity on the next weakest tissue (the elbow), and nothing in the plan caught it, because the pulldown and
+row loads weren't held.** When a fix for a symptom works, hold the load for a block, or the fix turns into extra
+load. Also: the "any pain ends it" stop was not followed (12-08, all sets done with "hurts a bit"). A binary pain
+rule does not hold up against this athlete. A 0–10 number with a strike count might. Proposed, pending his go.
