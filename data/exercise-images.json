@@ -11,7 +11,7 @@
       "frame": 6,
       "match": "close",
       "note": "Standing staggered fold over a straight front leg; the half split is the kneeling version. Hamstrings in red.",
-      "attached": false
+      "attached": true
     },
     {
       "hevy_title": "Seated Pike Stretch",
@@ -22,7 +22,7 @@
       "frame": 6,
       "match": "exact",
       "note": "Seated, legs together and straight, folding over them — the pike shape exactly. Library highlights the erectors rather than the hamstrings.",
-      "attached": false
+      "attached": true
     },
     {
       "hevy_title": "Jefferson Curl",
@@ -33,7 +33,7 @@
       "frame": 12,
       "match": "close",
       "note": "Standing roll-down, spine fully flexed, arms hanging where the weight would be; erectors in red. No loaded Jefferson curl in the library (the 'barbell jefferson squat' is a different lift).",
-      "attached": false
+      "attached": true
     },
     {
       "hevy_title": "Standing Forward Fold",
@@ -44,7 +44,7 @@
       "frame": 0,
       "match": "exact",
       "note": "Standing fold, hands to feet, hamstrings and calves in red.",
-      "attached": false
+      "attached": true
     },
     {
       "hevy_title": "Behind-the-Back Towel Stretch",
@@ -55,7 +55,7 @@
       "frame": 6,
       "match": "proxy",
       "note": "Shows the top arm of the towel stretch (elbow overhead, hand down the back). No towel version in the library.",
-      "attached": false
+      "attached": true
     },
     {
       "hevy_title": "Behind-the-Back Shoulder Extension Stretch",
@@ -66,7 +66,7 @@
       "frame": 6,
       "match": "proxy",
       "note": "Arms drawn back, chest and front delts in red — the same tissue the clasped-hands extension stretch opens. No hands-behind-the-back stretch in the library.",
-      "attached": false
+      "attached": true
     },
     {
       "hevy_title": "Reverse Prayer Pose",
@@ -88,7 +88,7 @@
       "frame": 6,
       "match": "close",
       "note": "Both arms overhead on a support, chest sinking through — the wall version with the hands on a bench instead.",
-      "attached": false
+      "attached": true
     },
     {
       "hevy_title": "Wheel Pose Progression",
@@ -99,7 +99,7 @@
       "frame": 6,
       "match": "close",
       "note": "Hips driven high on hands and feet — the bridge on the way to a full wheel. Same illustration family as Hevy's stock Glute Bridge thumbnail, different frame.",
-      "attached": false
+      "attached": true
     },
     {
       "hevy_title": "Middle Split Hold",
@@ -110,7 +110,7 @@
       "frame": 0,
       "match": "close",
       "note": "Seated straddle, legs wide — the floor version of the middle split.",
-      "attached": false
+      "attached": true
     },
     {
       "hevy_title": "Couch Stretch",
@@ -121,7 +121,7 @@
       "frame": 6,
       "match": "close",
       "note": "Back knee down, rear foot pulled up behind, quads in red — the couch stretch without the couch.",
-      "attached": false
+      "attached": true
     },
     {
       "hevy_title": "Supported Front Split",
@@ -132,7 +132,7 @@
       "frame": 6,
       "match": "close",
       "note": "Long lunge sinking toward the floor with the hands on a support (a plate instead of blocks).",
-      "attached": false
+      "attached": true
     }
   ]
 }
