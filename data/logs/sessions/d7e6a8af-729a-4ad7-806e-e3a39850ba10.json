@@ -7,6 +7,13 @@
       "exercise_template_id": "729237D1",
       "index": 0,
       "notes": "hmm.. right inner elbow hurts a bit. the pain got worsen around 1-2 week ago after heavy whisky drinking",
+      "pinned_notes": [
+        {
+          "content": "hmm.. right inner elbow hurts a bit. the pain got worsen around 1-2 week ago after heavy whisky drinking",
+          "created_at": "2026-12-08T11:41:18.890Z",
+          "id": "d0e62324-4796-4456-9e1a-0b7aa980a578"
+        }
+      ],
       "sets": [
         {
           "custom_metric": null,
@@ -76,6 +83,7 @@
       "exercise_template_id": "1837BA23",
       "index": 1,
       "notes": null,
+      "pinned_notes": [],
       "sets": [
         {
           "custom_metric": null,
@@ -115,6 +123,7 @@
       "exercise_template_id": "6cee736f-103a-4757-bb8d-e10c614ba473",
       "index": 2,
       "notes": null,
+      "pinned_notes": [],
       "sets": [
         {
           "custom_metric": null,
@@ -174,6 +183,7 @@
       "exercise_template_id": "D2387AB1",
       "index": 3,
       "notes": null,
+      "pinned_notes": [],
       "sets": [
         {
           "custom_metric": null,
@@ -213,6 +223,7 @@
       "exercise_template_id": "BE289E45",
       "index": 4,
       "notes": null,
+      "pinned_notes": [],
       "sets": [
         {
           "custom_metric": null,
@@ -252,6 +263,7 @@
       "exercise_template_id": "CC55119B",
       "index": 5,
       "notes": null,
+      "pinned_notes": [],
       "sets": [
         {
           "custom_metric": null,
@@ -291,6 +303,7 @@
       "exercise_template_id": "B8127AD1",
       "index": 6,
       "notes": null,
+      "pinned_notes": [],
       "sets": [
         {
           "custom_metric": null,
