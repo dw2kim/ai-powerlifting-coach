@@ -794,6 +794,16 @@ need a cap on load. Volume and target muscles stay the same. Load is frozen on o
 7. **Option for B9, not now:** weighted **ring** pull-ups (rings over the bar) let each forearm choose its own
    rotation through the rep. That's usually the friendliest pull-up for both sides at once.
 
+### Gate log — elbow pain 0–10 (worst rep) · next morning
+
+Strikes count only on two in a row. Source: his Hevy note, or his reply in chat when the note is blank.
+
+| Date | Session | Exercise · load | Pain | Next AM | Call |
+|---|---|---|---|---|---|
+| 12-08 | W1-D2 | Pull-up BW+65×4, 45×5 ×3 | **7/10** (last set) | worse | 🔴 **strike 1** |
+| 12-10 | W1-D3 | Lat Pulldown 145×12 ×3 (@6/7/8.5) | 1–2/10 | not reported | 🟢 green |
+| 12-10 | W1-D3 | Dip backoffs **50**×5 ×3 (75 written) | — | — | Not the elbows: *"just tired on that day"* (athlete, 12-11). **Dip stays unrestricted.** |
+
 ### For the next clinic visit
 
 **Mention the elbows.** Both of them, **~11 weeks** now (was five when this was written), worse since late
