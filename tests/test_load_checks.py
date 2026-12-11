@@ -23,6 +23,9 @@ class PlateLoadableTests(unittest.TestCase):
         self.assertEqual(check_spec(_spec("Weighted Dip", "primary", [92.5], warmups=[1])), [])
         self.assertEqual(len(check_spec(_spec("Weighted Dip", "primary", [67]))), 1)
 
+    def test_bodyweight_working_sets_at_1_lb_pass(self):
+        self.assertEqual(check_spec(_spec("Weighted Pull-up", "primary", [1, 1, 1])), [])
+
     def test_accessories_are_not_checked(self):
         self.assertEqual(check_spec(_spec("Lat Pulldown (Cable)", "accessory", [137.5])), [])
 
