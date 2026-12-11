@@ -1,0 +1,138 @@
+{
+  "_doc": "Which ExerciseDB illustration goes on which custom Hevy exercise. Read by scripts/hevy/exercise_images.py (export). frame = the GIF frame that shows the held position. match: exact = same movement; close = same shape, different prop or entry; proxy = no illustration of this movement exists in the library, so this is the nearest one that stretches the same tissue. attached = the athlete has set it in the Hevy app (the public API cannot). Images themselves are never committed (out/ is gitignored).",
+  "source": "ExerciseDB v1 free API — oss.exercisedb.dev, GIFs on static.exercisedb.dev",
+  "images": [
+    {
+      "hevy_title": "Half Split Hamstring Stretch",
+      "hevy_template_id": "6a0f0e57-dca5-4d41-b8ed-80ebaa9f83a7",
+      "routine": "C — Hamstrings + Posterior Chain",
+      "exercisedb_id": "0mB6wHO",
+      "exercisedb_name": "runners stretch",
+      "frame": 6,
+      "match": "close",
+      "note": "Standing staggered fold over a straight front leg; the half split is the kneeling version. Hamstrings in red.",
+      "attached": true
+    },
+    {
+      "hevy_title": "Seated Pike Stretch",
+      "hevy_template_id": "6d3235e6-01ce-4874-bda3-947ec6f081a8",
+      "routine": "C — Hamstrings + Posterior Chain",
+      "exercisedb_id": "JbC2iaV",
+      "exercisedb_name": "spine stretch",
+      "frame": 6,
+      "match": "exact",
+      "note": "Seated, legs together and straight, folding over them — the pike shape exactly. Library highlights the erectors rather than the hamstrings.",
+      "attached": true
+    },
+    {
+      "hevy_title": "Jefferson Curl",
+      "hevy_template_id": "c9917c72-5e6d-4502-b1cc-5a5fb9eeedfe",
+      "routine": "C — Hamstrings + Posterior Chain",
+      "exercisedb_id": "p195zsJ",
+      "exercisedb_name": "Two Toe Touch",
+      "frame": 12,
+      "match": "close",
+      "note": "Standing roll-down, spine fully flexed, arms hanging where the weight would be; erectors in red. No loaded Jefferson curl in the library (the 'barbell jefferson squat' is a different lift).",
+      "attached": true
+    },
+    {
+      "hevy_title": "Standing Forward Fold",
+      "hevy_template_id": "2e3e87b4-6ee9-458e-b596-b5b1b30aaedb",
+      "routine": "C — Hamstrings + Posterior Chain",
+      "exercisedb_id": "BbfB8Gb",
+      "exercisedb_name": "Standing Toe Touch",
+      "frame": 0,
+      "match": "exact",
+      "note": "Standing fold, hands to feet, hamstrings and calves in red.",
+      "attached": true
+    },
+    {
+      "hevy_title": "Behind-the-Back Towel Stretch",
+      "hevy_template_id": "1dbd3a97-79f2-4ce8-bf86-452d24894fc0",
+      "routine": "B — Shoulders + Wheel Pose",
+      "exercisedb_id": "Z5YStHW",
+      "exercisedb_name": "overhead triceps stretch",
+      "frame": 6,
+      "match": "proxy",
+      "note": "Shows the top arm of the towel stretch (elbow overhead, hand down the back). No towel version in the library.",
+      "attached": true
+    },
+    {
+      "hevy_title": "Behind-the-Back Shoulder Extension Stretch",
+      "hevy_template_id": "b70399c4-88ea-4a48-ad06-ac9904c4f855",
+      "routine": "B — Shoulders + Wheel Pose",
+      "exercisedb_id": "3uj0Ozg",
+      "exercisedb_name": "Dynamic Chest Stretch",
+      "frame": 6,
+      "match": "proxy",
+      "note": "Arms drawn back, chest and front delts in red — the same tissue the clasped-hands extension stretch opens. No hands-behind-the-back stretch in the library.",
+      "attached": true
+    },
+    {
+      "hevy_title": "Reverse Prayer Pose",
+      "hevy_template_id": "98063eaf-d5ab-49a2-b979-ab4f2c037964",
+      "routine": "B — Shoulders + Wheel Pose",
+      "exercisedb_id": "Uto7l43",
+      "exercisedb_name": "chest and front of shoulder stretch",
+      "frame": 6,
+      "match": "proxy",
+      "note": "Stick taken overhead and behind, chest and front delts in red. No reverse-prayer illustration exists in the library.",
+      "attached": true
+    },
+    {
+      "hevy_title": "Wall Shoulder Flexion Stretch",
+      "hevy_template_id": "e59ca047-e34a-49cd-9d69-17eae4580f2c",
+      "routine": "B — Shoulders + Wheel Pose",
+      "exercisedb_id": "chfnQnM",
+      "exercisedb_name": "back pec stretch",
+      "frame": 6,
+      "match": "close",
+      "note": "Both arms overhead on a support, chest sinking through — the wall version with the hands on a bench instead.",
+      "attached": true
+    },
+    {
+      "hevy_title": "Wheel Pose Progression",
+      "hevy_template_id": "45ef5649-7ad7-4f3c-b0e6-9514e582ae8e",
+      "routine": "B — Shoulders + Wheel Pose",
+      "exercisedb_id": "UpAlold",
+      "exercisedb_name": "rear decline bridge",
+      "frame": 6,
+      "match": "close",
+      "note": "Hips driven high on hands and feet — the bridge on the way to a full wheel. Same illustration family as Hevy's stock Glute Bridge thumbnail, different frame.",
+      "attached": true
+    },
+    {
+      "hevy_title": "Middle Split Hold",
+      "hevy_template_id": "d1946c76-e1c5-4888-84d8-663f56e135d1",
+      "routine": "A — Splits + Hip Mobility",
+      "exercisedb_id": "HIgYKAB",
+      "exercisedb_name": "seated wide angle pose sequence",
+      "frame": 0,
+      "match": "close",
+      "note": "Seated straddle, legs wide — the floor version of the middle split.",
+      "attached": true
+    },
+    {
+      "hevy_title": "Couch Stretch",
+      "hevy_template_id": "5497ab2b-ccdb-4e42-baf2-3b9a857abc1e",
+      "routine": "A — Splits + Hip Mobility",
+      "exercisedb_id": "qBcKorM",
+      "exercisedb_name": "all fours squad stretch",
+      "frame": 6,
+      "match": "close",
+      "note": "Back knee down, rear foot pulled up behind, quads in red — the couch stretch without the couch.",
+      "attached": true
+    },
+    {
+      "hevy_title": "Supported Front Split",
+      "hevy_template_id": "171586dc-63c6-4834-9d5b-0960156bce55",
+      "routine": "A — Splits + Hip Mobility",
+      "exercisedb_id": "13VW2VO",
+      "exercisedb_name": "weighted stretch lunge",
+      "frame": 6,
+      "match": "close",
+      "note": "Long lunge sinking toward the floor with the hands on a support (a plate instead of blocks).",
+      "attached": true
+    }
+  ]
+}
