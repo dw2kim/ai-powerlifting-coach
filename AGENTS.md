@@ -181,16 +181,16 @@ an eager agent.
 
 ### Repository Rules
 
-- **Invariant:** A run makes exactly one assistant message;
-  tokens arrive in order, with no gaps or repeats,
-  across reconnects and restarts.
-- **PostgreSQL:** Source of truth. Redis holds only
-  cache or short-lived state.
-- **Transactions:** Stay short and never wait on
-  a user or a stream.
-- **Flyway:** Create new `V<n>__*.sql` files;
-  never modify existing migrations.
-- **Security:** No secrets in code, config, or docs.
+- **Source of truth:** The Hevy log is the record of what was lifted. Code that
+  computes actuals reads it (`scripts/hevy/block_report.py`), never the Sheets.
+- **Holds:** A load pinned with `"hold": true` + `"hold_reason"` is deliberate.
+  `reconcile_loads` and the Saturday sync must never overwrite it.
+- **Live blocks:** `push_block --update` edits routines in place; it must not
+  create duplicates or drop exercises the repo still prescribes.
+- **Weekend make-up:** One routine per ISO week. `weekend_makeup.py` stays safe
+  to re-run; the time guard is the idempotency key.
+- **Security:** No secrets in code, config, or docs. API keys come from
+  environment variables / workflow secrets only.
 
 ### Avoid
 
