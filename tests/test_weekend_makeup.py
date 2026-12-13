@@ -306,10 +306,16 @@ class Guard(unittest.TestCase):
         self.assertTrue(self.at("2026-10-16T12:00"))
         self.assertTrue(self.at("2026-10-16T15:40"))   # a late firing still ships
 
-    def test_once_per_week_and_fridays_only(self):
+    def test_once_per_week_and_never_sunday_to_thursday(self):
         self.assertFalse(self.at("2026-10-16T13:00", done=True))
-        self.assertFalse(self.at("2026-10-17T12:00"))
-        self.assertTrue(self.at("2026-10-17T12:00", force=True))
+        self.assertFalse(self.at("2026-10-18T12:00"))                # Sunday
+        self.assertFalse(self.at("2026-10-15T13:00"))                # Thursday
+        self.assertTrue(self.at("2026-10-18T12:00", force=True))
+
+    def test_saturday_firing_catches_up_a_missed_friday(self):
+        """2026-12-12 (W50): firings landed 02:57 / 03:31 ET Saturday and skipped green."""
+        self.assertTrue(self.at("2026-12-12T02:57"))
+        self.assertFalse(self.at("2026-12-12T03:31", done=True))     # second firing: no-op
 
 
 class SharedMatching(unittest.TestCase):

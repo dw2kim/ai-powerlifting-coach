@@ -188,22 +188,37 @@ def time_guard(force: bool) -> tuple[bool, str]:
     to skip. The workflow therefore checks out the branch tip by name, not the event
     SHA. If a push ever fails anyway this degrades to a duplicate review rather than a
     missing one — the right way round.
+
+    **Sunday catches up (2026-12-13).** Same-day lateness was not the ceiling: W50's
+    firings arrived at 00:48 and 01:18 ET *Sunday*, about 14 h late, and both skipped green
+    as "not Saturday". A Sunday firing now ships the Saturday review if it never shipped,
+    filed under that Saturday (`review_day`), so the week's key and the second firing's
+    no-op both still work. Monday onward stays a skip; `missed_weeks()` raises it next week.
     """
     if force:
         print("Time guard bypassed (--force).")
         return True, "forced"
     now = _eastern_now()
     is_saturday = now.weekday() == 5
-    past_11 = now.hour >= 11
-    done = week_already_reviewed(now.date())
-    ok = is_saturday and past_11 and not done
-    reason = ("this firing does the work" if ok else
-              "not Saturday" if not is_saturday else
+    late_sunday = now.weekday() == 6
+    past_11 = now.hour >= 11 or late_sunday
+    done = week_already_reviewed(review_day(now))
+    ok = (is_saturday or late_sunday) and past_11 and not done
+    reason = ("this firing does the work" if ok and is_saturday else
+              "late firing (Sunday): ships Saturday's review" if ok else
+              "not Saturday or Sunday" if not (is_saturday or late_sunday) else
               "before 11:00 ET" if not past_11 else
               "this week's Saturday review already shipped")
-    print(f"Eastern now = {now:%Y-%m-%d %H:%M %Z} (Sat? {is_saturday}, hour {now.hour}, "
-          f"already shipped? {done}) → {'proceed' if ok else 'skip'} — {reason}")
+    print(f"Eastern now = {now:%Y-%m-%d %H:%M %Z} (Sat? {is_saturday}, Sun? {late_sunday}, "
+          f"hour {now.hour}, already shipped? {done}) → {'proceed' if ok else 'skip'} — {reason}")
     return ok, reason
+
+
+def review_day(now: datetime) -> date_cls:
+    """The Saturday a scheduled firing speaks for: today, or yesterday for a Sunday firing
+    GitHub delayed past midnight."""
+    day = now.date()
+    return day - timedelta(days=1) if now.weekday() == 6 else day
 
 
 def _require_date_in_block(day: date_cls) -> None:
@@ -421,6 +436,10 @@ def main() -> None:
 
     synced = sync_log(args.skip_sync or args.dry_run)
     today = date_cls.fromisoformat(args.date) if args.date else None
+    if today is None and not args.force and _eastern_now().weekday() == 6:
+        # A scheduled firing that slipped into Sunday reviews Saturday, not Sunday: same
+        # week, same snapshot key, and week_already_reviewed() then sees it as shipped.
+        today = review_day(_eastern_now())
     # Metrics first: the week just finished is judged against the plan it actually ran
     # under, before the sync rewrites anything ahead of it.
     stats = build_stats(today, args.bw)

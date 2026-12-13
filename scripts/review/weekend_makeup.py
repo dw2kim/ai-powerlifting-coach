@@ -100,11 +100,21 @@ def record_path_for(day: date_cls) -> Path:
 def time_guard(force: bool, now: datetime, already_done: bool) -> tuple[bool, str]:
     """(should we run, why). Two Friday firings so one lands at/after 12:00 ET in EDT and
     EST; the first one past noon does the work and the record makes the rest no-ops. A
-    late firing still ships, the same lesson as the Saturday review's guard."""
+    late firing still ships, the same lesson as the Saturday review's guard.
+
+    **Saturday catches up (2026-12-13).** W50's firings arrived at 02:57 and 03:31 ET
+    *Saturday*, about 15 h late, and skipped green as "not Friday": no routine, no Telegram.
+    A Saturday firing now ships the make-up if this week's never did. Same ISO week, so the
+    record still makes the second firing a no-op. Sunday stays a skip: by then the weekend
+    is half gone and the SAT ONLY slots would land the day before Monday's squat."""
     if force:
         return True, "forced"
+    if now.weekday() == 5:
+        if already_done:
+            return False, "this week's make-up already shipped"
+        return True, "late firing (Saturday): ships the make-up"
     if now.weekday() != 4:
-        return False, "not Friday"
+        return False, "not Friday or Saturday"
     if now.hour < 12:
         return False, "before 12:00 ET"
     if already_done:

@@ -10,11 +10,17 @@ name: Weekend make-up (Friday)
 # or after 12:00 Eastern and no-ops the rest against the week's record file. A Hevy failure
 # writes no record, so the second firing retries it.
 #
+# Off the hour, plus a Saturday-morning backup (2026-12-13): GitHub delays scheduled runs
+# most at the top of the hour, and W50's two :00 firings arrived ~15 h late, on Saturday,
+# where the old Friday-only guard skipped them green. The guard now takes a Saturday firing
+# if the week's make-up never shipped; the backup lands Sat 09:23 EST / 10:23 EDT.
+#
 # Manual runs use workflow_dispatch and bypass the guard.
 on:
   schedule:
-    - cron: "0 16 * * 5"
-    - cron: "0 17 * * 5"
+    - cron: "23 16 * * 5"
+    - cron: "23 17 * * 5"
+    - cron: "23 14 * * 6"
   workflow_dispatch:
     inputs:
       date:

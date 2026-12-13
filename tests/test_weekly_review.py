@@ -63,9 +63,19 @@ class TimeGuard(unittest.TestCase):
     def test_est_second_firing_ships(self):
         self.assertTrue(guard_at("2026-12-05T16:00:00Z", False))     # 11:00 EST
 
-    def test_never_runs_off_saturday(self):
+    def test_never_runs_monday_to_friday(self):
         self.assertFalse(guard_at("2026-08-31T15:00:00Z", False))    # Monday
-        self.assertFalse(guard_at("2026-08-30T16:00:00Z", False))    # Sunday
+        self.assertFalse(guard_at("2026-09-04T16:00:00Z", False))    # Friday
+
+    def test_sunday_firing_catches_up_an_unshipped_saturday(self):
+        """2026-12-13 (W50): both firings landed 00:48 / 01:18 ET Sunday and skipped green."""
+        self.assertTrue(guard_at("2026-12-13T05:48:42Z", False))     # 00:48 EST Sunday
+        self.assertFalse(guard_at("2026-12-13T06:18:40Z", True))     # second firing: no-op
+
+    def test_sunday_checks_the_saturday_before_it(self):
+        sunday = _et("2026-12-13T05:48:42Z")
+        self.assertEqual(wr.review_day(sunday).isoformat(), "2026-12-12")
+        self.assertEqual(wr.review_day(_et("2026-12-12T16:00:00Z")).isoformat(), "2026-12-12")
 
     def test_force_bypasses(self):
         self.assertTrue(wr.time_guard(force=True)[0])

@@ -9,11 +9,18 @@ name: Weekly training review
 # or after 11:00 local, so the 3h+ delays seen on 2026-08-29 (14:10 and 15:20 ET) are no
 # longer fatal. A week that gets no review at all is caught afterwards by missed_weeks().
 #
+# Off the hour, plus a Sunday-morning backup (2026-12-13): W50's two :00 firings arrived
+# ~14 h late, after midnight, and the Saturday-only guard skipped them green. The guard now
+# takes a Sunday firing for the Saturday that never shipped, filed under that Saturday. The
+# backup lands Sun 09:37 EST / 10:37 EDT. 15:37 UTC is still 10:37 EST, so the guard holds it
+# back in winter, as it did at :00.
+#
 # Manual runs use workflow_dispatch and default to bypassing the guard.
 on:
   schedule:
-    - cron: "0 15 * * 6"
-    - cron: "0 16 * * 6"
+    - cron: "37 15 * * 6"
+    - cron: "37 16 * * 6"
+    - cron: "37 14 * * 0"
   workflow_dispatch:
     inputs:
       force:
