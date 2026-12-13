@@ -544,6 +544,11 @@
     **as written**: the block's own sets and loads. He improvises at home, and **what he logs for an
     as-written line becomes its home swap** (coach adds it to `data/home-gym.json` at the Saturday
     review). No exercise cap. [FB 2026-11-08]
+  - **Every accessory and core slot in a block has a home entry** before the block goes live: a swap
+    onto his home equipment, or `as_written: true` with a note saying what to do instead. "As written"
+    is for the Big-5 and secondaries and for a deliberate call, never a silent gap: B8 went live with 13
+    slots uncovered and his first make-up listed a cable fly and a hip-abduction machine. Enforced by
+    `tests/test_weekend_makeup.py`. [FB 2026-12-13]
   - **Home equipment** (athlete, 2026-10-17): dumbbells 5–50 lb, a bench, bands. Swaps keep the
     slot's constraints and their notes say so: shoulder RPE caps, wide pronated grip for the elbows,
     no loaded hinge or overhead pressing. The calf raise is a single-leg DB standing raise (one

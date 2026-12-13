@@ -355,6 +355,41 @@ class HomeGymData(unittest.TestCase):
             for t in swap.get("also_counts", []):
                 resolver.resolve(t)
 
+    # Home swaps logged under a gym-named template because Hevy has no home one. The note
+    # on the swap tells him what to actually do.
+    GYM_NAMED_HOME = {
+        "Seated Wrist Extension (Barbell)": "no DB wrist extension in Hevy; done with one DB",
+        "Cable Core Pallof Press": "no band Pallof press in Hevy; done with a band",
+    }
+    HOME_EQUIPMENT = {"dumbbell", "resistance_band", "none"}
+
+    def test_every_accessory_in_the_running_block_has_a_home_entry(self):
+        """B8 brought in cable and machine accessories with no swap on file, and the first
+        make-up shipped them as written: gym exercises in a home routine (2026-12-13).
+        Big-5 and secondaries go in as written by rule. Accessories and core each need an
+        entry: a swap, or `as_written: true` with a note saying what to do instead."""
+        resolver = Resolver()
+        resolve = lambda n: resolver.resolve(n)  # noqa: E731
+        swaps = wm.swaps_by_template(wm.load_home(), resolve)
+        block = json.loads((wm.REPO_ROOT / "brain" / "current-block.json").read_text())
+        owed = [p for w in {p.get("week") for p in block["prescriptions"]}
+                for p in wm._week_prescriptions(block, w)]  # D1-D4; travel days owe nothing
+        missing = sorted({ex["name"] for p in owed for ex in p.get("exercises", [])
+                          if wm.tier_for(ex) in ("accessory", "core")
+                          and resolve(ex["name"]) not in swaps})
+        self.assertEqual(missing, [], "no home entry in data/home-gym.json for these")
+
+    def test_home_swaps_use_home_equipment(self):
+        """Dumbbells 5-50, a bench and bands. A swap onto a cable or machine template is the
+        same mistake as having no swap."""
+        resolver = Resolver()
+        equipment = {t["title"]: t.get("equipment") for t in resolver.templates}
+        for key, swap in wm.load_home()["swaps"].items():
+            if swap.get("as_written") or swap["home"] in self.GYM_NAMED_HOME:
+                continue
+            self.assertIn(equipment.get(swap["home"]), self.HOME_EQUIPMENT,
+                          f"{key} -> {swap['home']}")
+
     def test_an_unresolvable_key_fails_loud(self):
         with self.assertRaises(SystemExit):
             wm.swaps_by_template({"swaps": {"Typo Raise": {"class": "standard"}}},
