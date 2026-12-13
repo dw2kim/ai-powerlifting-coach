@@ -199,7 +199,8 @@ def day_statuses(block: dict, geo: dict, today: date_cls,
 
     Logged by weekday (the review's own mapping, Friday→Saturday slip included) or by a
     workout titled from that day's routine, which also catches a day trained on the wrong
-    weekday. Unlogged and already past = skipped; unlogged today or later = pending."""
+    weekday. Unlogged and already past = skipped; unlogged today or later = pending. A
+    Friday day stays pending through Saturday."""
     week_no = geo["week_no"]
     week = _week_prescriptions(block, week_no)
     days = [p["day"] for p in week]
@@ -212,9 +213,15 @@ def day_statuses(block: dict, geo: dict, today: date_cls,
     week_mon = date_cls.fromisoformat(geo["week_start"])
     out = {}
     for d in days:
+        last_chance = week_mon + timedelta(days=weekday[d])
+        if weekday[d] == 4:
+            # A Friday day can still be trained Saturday (the review folds a Saturday
+            # session into D4). A late Saturday firing that called it skipped put the
+            # whole D4, Big-5 included, into the routine on the morning he trains it.
+            last_chance += timedelta(days=1)
         if d in logged:
             out[d] = "logged"
-        elif week_mon + timedelta(days=weekday[d]) < today:
+        elif last_chance < today:
             out[d] = "skipped"
         else:
             out[d] = "pending"
@@ -246,13 +253,20 @@ def diff_week(block: dict, week_no: int, statuses: dict[str, str],
     # An equivalent that is planned in its own right this week is that exercise's sets, not
     # this one's: D4's CS row must not cover a missed D1 Iso-Lateral Row.
     planned_tids = {r["tid"] for r in rows.values() if r["tid"]}
+    direct = {name: {id(e): e for e in _match_all(name, index, resolve)} for name in rows}
+    # An equivalent clears one owed line, not every line that lists it: one band pulldown
+    # is either the lat pulldown or the straight-arm pulldown, never both. Plan order
+    # decides which, and an exercise logged under its own name is never up for grabs.
+    claimed = {k for hits in direct.values() for k in hits}
     for row in rows.values():
         swap = swaps.get(row["tid"]) or {}
         also = {_normalize(t) for t in swap.get("also_counts", [])}
-        hits = {id(e): e for e in _match_all(row["name"], index, resolve)}
-        hits.update({id(e["ex"]): e["ex"] for e in index
-                     if e["title_norm"] in also
-                     and (e["tid"] == row["tid"] or e["tid"] not in planned_tids)})
+        hits = direct[row["name"]]
+        for e in index:
+            if e["title_norm"] in also and id(e["ex"]) not in claimed \
+                    and (e["tid"] == row["tid"] or e["tid"] not in planned_tids):
+                hits[id(e["ex"])] = e["ex"]
+                claimed.add(id(e["ex"]))
         row["logged"] = sum(len(_working(e.get("sets", []))) for e in hits.values())
         short = row["planned"] - row["logged"]
         if row["planned"] == 0:
@@ -314,6 +328,11 @@ def plan_makeup(rows: list[dict], statuses: dict[str, str], swaps: dict[str, dic
             lb = first["weight_kg"] * KG_TO_LBS
         elif mode == "log":
             lb = log_load(resolve(swap["home"])) or swap.get("default_lb")
+            plan_lb = (first.get("weight_kg") or 0) * KG_TO_LBS
+            if lb is not None and plan_lb > 1.5:  # 1 lb is the bodyweight placeholder
+                # Never heavier than the gym's set this week: a 25 lb DB fly against a
+                # 20 lb cable fly, on the torn subscapularis, is not catch-up.
+                lb = min(lb, plan_lb)
         if lb is not None:
             # A home swap is on dumbbells. As written keeps the gym's load, whole pounds.
             lb = float(round(lb)) if swap.get("as_written") else snap_dumbbell(lb, equipment)

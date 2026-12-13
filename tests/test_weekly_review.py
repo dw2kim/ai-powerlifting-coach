@@ -9,6 +9,8 @@ invented ones.
 """
 from __future__ import annotations
 
+import shutil
+import subprocess
 import tempfile
 import unittest
 from datetime import date, datetime
@@ -71,6 +73,15 @@ class TimeGuard(unittest.TestCase):
         """2026-12-13 (W50): both firings landed 00:48 / 01:18 ET Sunday and skipped green."""
         self.assertTrue(guard_at("2026-12-13T05:48:42Z", False))     # 00:48 EST Sunday
         self.assertFalse(guard_at("2026-12-13T06:18:40Z", True))     # second firing: no-op
+
+    def test_a_late_saturday_firing_reviews_saturday_not_the_utc_date(self):
+        """20:30 EST Saturday is already Sunday on the UTC runner."""
+        sat_night = datetime(2026, 12, 12, 20, 30, tzinfo=ET)
+        self.assertEqual(wr.run_date(sat_night, force=False), date(2026, 12, 12))
+        self.assertEqual(wr.run_date(sat_night, force=True), date(2026, 12, 12))
+        sunday = datetime(2026, 12, 13, 0, 48, tzinfo=ET)
+        self.assertEqual(wr.run_date(sunday, force=False), date(2026, 12, 12))
+        self.assertEqual(wr.run_date(sunday, force=True), date(2026, 12, 13))
 
     def test_sunday_checks_the_saturday_before_it(self):
         sunday = _et("2026-12-13T05:48:42Z")
@@ -193,32 +204,102 @@ class DateInBlock(unittest.TestCase):
             self._check(date(2026, 9, 14))
 
 
-if __name__ == "__main__":
-    unittest.main()
+
+def _block(squat, bench):
+    """A block JSON with lines between the two loads, so edits to each merge cleanly."""
+    return f'{{\n  "squat": {squat},\n  "a": 1,\n  "b": 2,\n  "c": 3,\n  "bench": {bench}\n}}\n'
 
 
 class CommitRetriesALostPushRace(unittest.TestCase):
-    """2026-12-13: the review's push was rejected because the make-up pushed first."""
+    """2026-12-13: the review's push was rejected because the make-up pushed first. Real
+    git, shallow clones like actions/checkout: the jobs race on their own Hevy syncs."""
 
-    def _run(self, push_codes):
-        calls = []
-        codes = iter(push_codes)
+    def setUp(self):
+        tmp = Path(tempfile.mkdtemp())
+        self.addCleanup(shutil.rmtree, tmp, ignore_errors=True)
+        seed, self.remote = tmp / "seed", tmp / "remote.git"
+        self._git(tmp, "init", "-q", "-b", "master", str(seed))
+        self._write(seed, "data/logs/.sync_cursor", "2026-12-12T00:00:00Z\n")
+        self._write(seed, "data/logs/workouts.csv", "id\nw1\n")
+        self._write(seed, "brain/current-block.json", _block(430, 255))
+        self._git(seed, "add", "-A")
+        self._git(seed, "commit", "-qm", "seed")
+        self._git(tmp, "clone", "-q", "--bare", str(seed), str(self.remote))
+        self.job = self._clone(tmp / "job")      # the job whose push loses the race
+        self.other = self._clone(tmp / "other")  # the job that pushed first
 
-        def fake_run(cmd, *a, **kw):
-            calls.append(cmd[3:])
-            rc = next(codes) if cmd[3] == "push" else 0
-            out = mock.Mock(returncode=rc, stdout="M reviews/weekly/x.md" if cmd[3] == "status" else "")
-            return out
+    def _git(self, cwd, *args):
+        return subprocess.run(["git", "-C", str(cwd), *args], check=True,
+                              capture_output=True, text=True).stdout
 
-        with mock.patch.object(wr.subprocess, "run", side_effect=fake_run):
-            wr.commit([wr.REPO_ROOT / "reviews"])
-        return calls
+    def _clone(self, path):
+        self._git(path.parent, "clone", "-q", "--depth", "1", self.remote.as_uri(), str(path))
+        self._git(path, "config", "user.name", "job")
+        self._git(path, "config", "user.email", "job@example.com")
+        return path
 
-    def test_rejected_push_rebases_and_retries(self):
-        calls = self._run([1, 0])
-        self.assertEqual([c[0] for c in calls], ["add", "status", "commit", "push", "pull", "push"])
-        self.assertIn(["pull", "--rebase"], calls)
+    @staticmethod
+    def _write(repo, rel, text):
+        (repo / rel).parent.mkdir(parents=True, exist_ok=True)
+        (repo / rel).write_text(text)
+
+    def _push_other(self, **files):
+        for rel, text in files.items():
+            self._write(self.other, rel, text)
+        self._git(self.other, "commit", "-qam", "other job")
+        self._git(self.other, "push", "-q")
+
+    def _commit_job(self, paths, **files):
+        for rel, text in files.items():
+            self._write(self.job, rel, text)
+        with mock.patch.object(wr, "REPO_ROOT", self.job):
+            wr.commit([self.job / p for p in paths], message="chore(review): snapshot")
+
+    def _remote(self, rel):
+        return self._git(self.remote, "show", f"master:{rel}")
+
+    def test_both_synced_the_log_the_remote_sync_wins_and_the_snapshot_lands(self):
+        self._push_other(**{"data/logs/.sync_cursor": "2026-12-12T14:23:00Z\n",
+                            "data/logs/workouts.csv": "id\nw1\nw2\n"})
+        self._commit_job(["data/logs", "reviews/weekly/2026-W50.md"],
+                         **{"data/logs/.sync_cursor": "2026-12-12T16:37:00Z\n",
+                            "data/logs/workouts.csv": "id\nw1\nw2\nw3\n",
+                            "reviews/weekly/2026-W50.md": "# W50\n"})
+        self.assertEqual(self._remote("reviews/weekly/2026-W50.md"), "# W50\n")
+        self.assertEqual(self._remote("data/logs/.sync_cursor"), "2026-12-12T14:23:00Z\n")
+        self.assertEqual(self._git(self.job, "status", "--porcelain"), "")
+
+    def test_a_remote_that_never_synced_keeps_this_jobs_sync(self):
+        self._push_other(**{"brain/current-block.json":
+                            _block(430, 260)})
+        self._commit_job(["data/logs", "brain/current-block.json"],
+                         **{"data/logs/.sync_cursor": "2026-12-12T16:37:00Z\n",
+                            "brain/current-block.json": _block(435, 255)})
+        self.assertEqual(self._remote("data/logs/.sync_cursor"), "2026-12-12T16:37:00Z\n")
+        self.assertEqual(self._remote("brain/current-block.json"),
+                         _block(435, 260))  # both edits kept
+
+    def test_a_real_conflict_in_its_own_files_fails_loud(self):
+        self._push_other(**{"brain/current-block.json":
+                            _block(440, 255)})
+        with self.assertRaises(SystemExit):
+            self._commit_job(["brain/current-block.json"],
+                             **{"brain/current-block.json":
+                                _block(435, 255)})
+        self.assertEqual(self._remote("brain/current-block.json"),
+                         _block(440, 255))
 
     def test_gives_up_loud_after_three_rejections(self):
-        with self.assertRaises(SystemExit):
-            self._run([1, 1, 1])
+        def fake_run(cmd, *a, **kw):
+            rc = 1 if cmd[3] == "push" else 0
+            return mock.Mock(returncode=rc, stdout="M x" if cmd[3] == "status" else "")
+
+        with mock.patch.object(wr.subprocess, "run", side_effect=fake_run), \
+                mock.patch.object(wr, "_replay_on_remote", return_value=True) as replay, \
+                self.assertRaises(SystemExit):
+            wr.commit([wr.REPO_ROOT / "reviews"])
+        self.assertEqual(replay.call_count, wr.PUSH_ATTEMPTS - 1)
+
+
+if __name__ == "__main__":
+    unittest.main()

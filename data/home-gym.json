@@ -204,7 +204,7 @@
       "home": "Chest Fly (Dumbbell)",
       "class": "saturday-only",
       "load": "log",
-      "default_lb": 25,
+      "default_lb": 20,
       "reps": 12,
       "also_counts": [
         "Chest Fly (Dumbbell)",
@@ -220,7 +220,8 @@
       "reps": 15,
       "also_counts": [
         "Straight Arm Lat Pulldown (Cable)",
-        "Rope Straight Arm Pulldown"
+        "Rope Straight Arm Pulldown",
+        "Lat Pulldown (Band)"
       ],
       "note": "STRAIGHT ARMS, not the pulldown: band anchored high, arms straight, sweep the band down to your thighs, squeeze the lats. Zero elbow flexion, which is why it's in the block (elbows). Hevy has no band straight-arm pulldown, so it's logged under the band pulldown."
     },

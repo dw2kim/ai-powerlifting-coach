@@ -131,6 +131,20 @@ class Owed(unittest.TestCase):
         self.assertEqual(rows["Reverse Pec Deck"]["status"], "done")
         self.assertEqual(items, [])
 
+    def test_one_logged_equivalent_clears_one_line_not_two(self):
+        """Two slots list the same home exercise (B8: the lat pulldown and the straight-arm
+        pulldown both go to the band). One band set clears one of them, in plan order."""
+        swaps = {**SWAPS, "FACE": {**SWAPS["FACE"],
+                                    "also_counts": ["Rear Delt Reverse Fly (Dumbbell)"]}}
+        d3 = session("2026-10-15", ("Rear Delt Reverse Fly (Dumbbell)", 2),
+                     ("Leg Extension", 2), ("Dead Bug", 3), title="W1-D3 x")
+        geo = wmx.geometry(BLOCK, FRIDAY)
+        sessions = [FULL_D1, d3, FULL_D4]
+        statuses = wm.day_statuses(BLOCK, geo, FRIDAY, sessions)
+        rows = {r["name"]: r for r in wm.diff_week(BLOCK, 1, statuses, sessions, resolve, swaps)}
+        self.assertEqual(rows["Reverse Pec Deck"]["status"], "done")
+        self.assertEqual(rows["Face Pull"]["status"], "missed")
+
     def test_an_equivalent_planned_on_its_own_does_not_cover_another_slot(self):
         """D4's CS row is the CS row's sets. It must not hide a missed D1 Iso Row."""
         d1 = session("2026-10-12", ("Comp Bench", 4), ("Chest Fly (Machine)", 2))
@@ -153,6 +167,19 @@ class Days(unittest.TestCase):
         self.assertEqual([i["home"] for i in items],
                          ["Rear Delt Reverse Fly (Dumbbell)", "Band Pullaparts",
                           "Leg Extension", "Dead Bug"])
+
+    def test_a_saturday_firing_leaves_fridays_day_pending(self):
+        """W50: the Friday job fired Saturday 02:57. D4 can still happen that morning (the
+        Fri→Sat slip), so it owes nothing, as it would have at Friday noon."""
+        statuses, rows, items = run([FULL_D1, FULL_D3], date(2026, 10, 17))
+        self.assertEqual(statuses["D4"], "pending")
+        self.assertEqual(rows["Concentration Curl"]["status"], "pending")
+        self.assertEqual(items, [])
+
+    def test_by_sunday_an_unlogged_friday_is_skipped(self):
+        statuses, _, items = run([FULL_D1, FULL_D3], date(2026, 10, 18))
+        self.assertEqual(statuses["D4"], "skipped")
+        self.assertEqual([i["for"] for i in items], ["Concentration Curl", "CS Row"])
 
     def test_the_d4_routine_title_counts_a_day_trained_off_its_weekday(self):
         d4_on_thursday = session("2026-10-15", ("Concentration Curl", 3), ("CS Row", 2),
@@ -238,13 +265,27 @@ class Eligibility(unittest.TestCase):
         self.assertEqual(wm._scheme(item), "2×4 @ 210 lb")
 
     def test_fill_order_and_no_cap(self):
-        """Everything missed, everything in: priority, standard, SAT ONLY, core."""
-        _, _, items = run([], date(2026, 10, 17))
+        """Everything missed, everything in: priority, standard, SAT ONLY, core. Sunday,
+        so Friday's D4 is past its Saturday slip too."""
+        _, _, items = run([], date(2026, 10, 18))
         self.assertEqual([i["for"] for i in items], [
             "Reverse Pec Deck", "Face Pull",
             "Iso Row", "Concentration Curl", "CS Row",
             "Comp Bench", "Chest Fly (Machine)", "Leg Extension",
             "Dead Bug"])
+
+    def test_a_home_load_is_never_heavier_than_the_gym_set(self):
+        """2026-12-13: the DB fly default (25) beat the cable fly's plan (20) on the torn
+        subscapularis. Log and default loads stop at this week's planned load."""
+        block = {**BLOCK, "prescriptions": [
+            {"week": 1, "day": "D1", "exercises": [_ex("Chest Fly (Machine)", 3, lb=20, reps=12)]},
+            {"week": 5, "day": "D1", "exercises": [_ex("Chest Fly (Machine)", 2, lb=18, reps=12)]}]}
+        for today, want in ((date(2026, 10, 18), 20), (date(2026, 11, 15), 15)):
+            geo = wmx.geometry(block, today)
+            statuses = wm.day_statuses(block, geo, today, [])
+            rows = wm.diff_week(block, geo["week_no"], statuses, [], resolve, SWAPS)
+            items = wm.plan_makeup(rows, statuses, SWAPS, EQUIPMENT, resolve, lambda t: 30)
+            self.assertEqual(items[0]["load_lb"], want, today)
 
     def test_loads_snap_down_onto_the_home_rack(self):
         self.assertEqual(wm.snap_dumbbell(26.5, EQUIPMENT), 25)
@@ -253,7 +294,7 @@ class Eligibility(unittest.TestCase):
         self.assertEqual(wm.snap_dumbbell(2, EQUIPMENT), 5)
 
     def test_plan_loads_use_this_weeks_prescription(self):
-        _, _, items = run([FULL_D1, FULL_D3], date(2026, 10, 17))
+        _, _, items = run([FULL_D1, FULL_D3], date(2026, 10, 18))
         loads = {i["home"]: i["load_lb"] for i in items}
         self.assertEqual(loads["Concentration Curl"], 40)
         self.assertEqual(loads["CS Row"], 50)

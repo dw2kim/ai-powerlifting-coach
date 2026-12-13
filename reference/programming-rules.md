@@ -556,10 +556,12 @@
   - **Dose:** the owed sets only, **everything @7**. Order: shoulder cuff work first, then the
     standard slots, then the Monday-adjacent work: chest/triceps, legs, Big-5 and secondaries
     (**Saturday only**, since on Sunday they pre-tire Monday's bench and squat). Core last. Nothing
-    in a deload week.
+    in a deload week. **A home load is never heavier than that week's gym load**: log and default
+    loads stop at the plan, then snap down to the rack (the W50 DB fly came out 25 against a 20 lb
+    cable fly, on the torn subscapularis). [2026-12-13]
   - **Not yet logged ≠ missed.** A day with no session that is today (D4, on the Friday run) is
-    reported as not logged and adds nothing. A day already past was skipped, and its accessories
-    are owed.
+    reported as not logged and adds nothing. So is Friday's day on a late Saturday run: it can
+    still slip to Saturday morning. A day already past was skipped, and its accessories are owed.
   - **The record matters more than the routine.** If the same slot shows up there week after
     week, the session is too long for the morning. That's a block-design input, revisited at the
     next block review (`reviews/makeup/`). [FB 2026-10-17]
