@@ -387,8 +387,21 @@ def commit(paths: list[Path],
         ["git", "-C", str(REPO_ROOT), "commit", "-m", message],
         check=True,
     )
-    subprocess.run(["git", "-C", str(REPO_ROOT), "push"], check=True)
-    print(f"Committed + pushed: {message}")
+    # Another job may have pushed to master since this checkout: the make-up, the log sync,
+    # or the other half of a catch-up. 2026-12-13: the review's push lost that race to the
+    # make-up after its Telegram had gone out, and the week's snapshot was dropped. Replay
+    # this commit on top and retry. A real conflict still fails loud, because rebase raises.
+    for attempt in range(1, PUSH_ATTEMPTS + 1):
+        if subprocess.run(["git", "-C", str(REPO_ROOT), "push"]).returncode == 0:
+            print(f"Committed + pushed: {message}")
+            return
+        if attempt < PUSH_ATTEMPTS:
+            print(f"Push rejected (attempt {attempt}); rebasing onto the remote and retrying.")
+            subprocess.run(["git", "-C", str(REPO_ROOT), "pull", "--rebase"], check=True)
+    raise SystemExit(f"Push failed after {PUSH_ATTEMPTS} attempts: {message}")
+
+
+PUSH_ATTEMPTS = 3
 
 
 def main() -> None:

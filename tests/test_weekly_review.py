@@ -195,3 +195,30 @@ class DateInBlock(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class CommitRetriesALostPushRace(unittest.TestCase):
+    """2026-12-13: the review's push was rejected because the make-up pushed first."""
+
+    def _run(self, push_codes):
+        calls = []
+        codes = iter(push_codes)
+
+        def fake_run(cmd, *a, **kw):
+            calls.append(cmd[3:])
+            rc = next(codes) if cmd[3] == "push" else 0
+            out = mock.Mock(returncode=rc, stdout="M reviews/weekly/x.md" if cmd[3] == "status" else "")
+            return out
+
+        with mock.patch.object(wr.subprocess, "run", side_effect=fake_run):
+            wr.commit([wr.REPO_ROOT / "reviews"])
+        return calls
+
+    def test_rejected_push_rebases_and_retries(self):
+        calls = self._run([1, 0])
+        self.assertEqual([c[0] for c in calls], ["add", "status", "commit", "push", "pull", "push"])
+        self.assertIn(["pull", "--rebase"], calls)
+
+    def test_gives_up_loud_after_three_rejections(self):
+        with self.assertRaises(SystemExit):
+            self._run([1, 1, 1])
