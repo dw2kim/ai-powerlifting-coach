@@ -53,6 +53,10 @@ which looks responsible and so never feels wrong at review time). The Hip Thrust
 movement that looks new: check `OVERRIDES` in `scripts/hevy/exercise_map.py`, look for the
 same movement under another template title, and fix the mapping first.
 
+An added or swapped accessory/core also needs a home entry in `data/home-gym.json` (a swap
+onto his home equipment, or `as_written` with a note), or the Friday make-up ships the gym
+version to his living room. `python -m pytest -q tests/test_weekend_makeup.py` checks it.
+
 When adding an exercise mid-block, also check `accessory-day-interference` (D1 must not
 pre-fatigue D2; D3 must not pre-fatigue D4) and say what the addition costs — B5's CGB was
 granted with its cost stated, held flat in the week the dip peaks, and named as first to be
@@ -131,6 +135,7 @@ Commit atomically, coach voice, naming the change and the numbers, e.g.
 - [ ] Start point = next **untrained** session
 - [ ] Every new/changed load anchored on the log; any "no history" treated as a mapping bug
 - [ ] Full-precision kg; `tier` on every entry
+- [ ] Every new accessory/core has a home entry in `data/home-gym.json` (make-up test passes)
 - [ ] Big-5 warm-up ramps regenerated (`scripts.hevy.warmups --apply`)
 - [ ] `reconcile_loads` swept; every deliberately-light load pinned with `hold` + reason
 - [ ] Dry run checked against the Sheet — whole pounds, timer on every line

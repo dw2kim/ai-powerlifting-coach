@@ -188,22 +188,45 @@ def time_guard(force: bool) -> tuple[bool, str]:
     to skip. The workflow therefore checks out the branch tip by name, not the event
     SHA. If a push ever fails anyway this degrades to a duplicate review rather than a
     missing one — the right way round.
+
+    **Sunday catches up (2026-12-13).** Same-day lateness was not the ceiling: W50's
+    firings arrived at 00:48 and 01:18 ET *Sunday*, about 14 h late, and both skipped green
+    as "not Saturday". A Sunday firing now ships the Saturday review if it never shipped,
+    filed under that Saturday (`review_day`), so the week's key and the second firing's
+    no-op both still work. Monday onward stays a skip; `missed_weeks()` raises it next week.
     """
     if force:
         print("Time guard bypassed (--force).")
         return True, "forced"
     now = _eastern_now()
     is_saturday = now.weekday() == 5
-    past_11 = now.hour >= 11
-    done = week_already_reviewed(now.date())
-    ok = is_saturday and past_11 and not done
-    reason = ("this firing does the work" if ok else
-              "not Saturday" if not is_saturday else
+    late_sunday = now.weekday() == 6
+    past_11 = now.hour >= 11 or late_sunday
+    done = week_already_reviewed(review_day(now))
+    ok = (is_saturday or late_sunday) and past_11 and not done
+    reason = ("this firing does the work" if ok and is_saturday else
+              "late firing (Sunday): ships Saturday's review" if ok else
+              "not Saturday or Sunday" if not (is_saturday or late_sunday) else
               "before 11:00 ET" if not past_11 else
               "this week's Saturday review already shipped")
-    print(f"Eastern now = {now:%Y-%m-%d %H:%M %Z} (Sat? {is_saturday}, hour {now.hour}, "
-          f"already shipped? {done}) → {'proceed' if ok else 'skip'} — {reason}")
+    print(f"Eastern now = {now:%Y-%m-%d %H:%M %Z} (Sat? {is_saturday}, Sun? {late_sunday}, "
+          f"hour {now.hour}, already shipped? {done}) → {'proceed' if ok else 'skip'} — {reason}")
     return ok, reason
+
+
+def run_date(now: datetime, force: bool) -> date_cls:
+    """The date a run without --date reviews. Always Eastern, never the runner's clock:
+    date.today() on GitHub is UTC, already Sunday for a Saturday firing after 19:00 ET. A
+    scheduled firing that slipped into Sunday reviews Saturday (review_day); a forced
+    run reviews the day it's run."""
+    return now.date() if force else review_day(now)
+
+
+def review_day(now: datetime) -> date_cls:
+    """The Saturday a scheduled firing speaks for: today, or yesterday for a Sunday firing
+    GitHub delayed past midnight."""
+    day = now.date()
+    return day - timedelta(days=1) if now.weekday() == 6 else day
 
 
 def _require_date_in_block(day: date_cls) -> None:
@@ -372,8 +395,59 @@ def commit(paths: list[Path],
         ["git", "-C", str(REPO_ROOT), "commit", "-m", message],
         check=True,
     )
-    subprocess.run(["git", "-C", str(REPO_ROOT), "push"], check=True)
-    print(f"Committed + pushed: {message}")
+    # Another job may have pushed to master since this checkout: the make-up, the log sync,
+    # or the other half of a catch-up. 2026-12-13: the review's push lost that race to the
+    # make-up after its Telegram had gone out, and the week's snapshot was dropped.
+    for attempt in range(1, PUSH_ATTEMPTS + 1):
+        if subprocess.run(["git", "-C", str(REPO_ROOT), "push"]).returncode == 0:
+            print(f"Committed + pushed: {message}")
+            return
+        if attempt < PUSH_ATTEMPTS:
+            print(f"Push rejected (attempt {attempt}); replaying this commit on the remote.")
+            if not _replay_on_remote(message):
+                print("Nothing of this job's left to push once the remote's sync was kept.")
+                return
+    raise SystemExit(f"Push failed after {PUSH_ATTEMPTS} attempts: {message}")
+
+
+def _replay_on_remote(message: str) -> bool:
+    """Put this job's commit back on top of the remote, keeping the REMOTE's Hevy sync.
+
+    Every job commits its own sync of `data/logs`: a one-line cursor and CSVs rebuilt in
+    full. Two syncs a few hours apart differ there whenever a workout landed between them,
+    so a rebase conflicts on files nobody wrote by hand. The remote's sync wins: it is a
+    whole, consistent snapshot, and the next sync carries it forward from its own cursor.
+    Everything else of ours (the snapshot, the make-up record, a load sync in the block
+    JSON) is merged three-way, and a real conflict there still fails loud.
+    Returns False when nothing of ours is left to commit."""
+    git = ["git", "-C", str(REPO_ROOT)]
+
+    def out(*args: str) -> str:
+        return subprocess.run([*git, *args], check=True, capture_output=True,
+                              text=True).stdout.strip()
+
+    ours = out("rev-parse", "HEAD")
+    subprocess.run([*git, "fetch"], check=True)
+    base = out("merge-base", ours, "@{u}")
+    remote_synced = subprocess.run(
+        [*git, "diff", "--quiet", base, "@{u}", "--", SHARED_SYNC]).returncode != 0
+    keep = [f":(exclude){SHARED_SYNC}"] if remote_synced else []
+    patch = subprocess.run([*git, "diff", "--binary", base, ours, "--", ".", *keep],
+                           check=True, capture_output=True).stdout
+    subprocess.run([*git, "reset", "--hard", "@{u}"], check=True)
+    if patch.strip():
+        applied = subprocess.run([*git, "apply", "--3way", "--index"], input=patch)
+        if applied.returncode != 0:
+            raise SystemExit(f"Push lost a race and this job's own files conflict with the "
+                             f"remote's; resolve by hand. Commit {ours} has them: {message}")
+    if subprocess.run([*git, "diff", "--cached", "--quiet"]).returncode == 0:
+        return False
+    subprocess.run([*git, "commit", "-m", message], check=True)
+    return True
+
+
+SHARED_SYNC = "data/logs"
+PUSH_ATTEMPTS = 3
 
 
 def main() -> None:
@@ -393,7 +467,7 @@ def main() -> None:
     backfill = False
     if args.date:
         _require_date_in_block(date_cls.fromisoformat(args.date))
-        backfill = date_cls.fromisoformat(args.date) < date_cls.today()
+        backfill = date_cls.fromisoformat(args.date) < _eastern_now().date()
 
     # An explicit --date IS the instruction to run; making it also depend on --force
     # means a dispatch that sets one and forgets the other skips green and does
@@ -421,6 +495,8 @@ def main() -> None:
 
     synced = sync_log(args.skip_sync or args.dry_run)
     today = date_cls.fromisoformat(args.date) if args.date else None
+    if today is None:
+        today = run_date(_eastern_now(), args.force)
     # Metrics first: the week just finished is judged against the plan it actually ran
     # under, before the sync rewrites anything ahead of it.
     stats = build_stats(today, args.bw)

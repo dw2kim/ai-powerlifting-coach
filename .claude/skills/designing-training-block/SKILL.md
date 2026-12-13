@@ -102,6 +102,12 @@ description: Design a new training block — pull context from prior block + mem
      the numbers** — they're the athlete's, not a coaching preference. Where a set genuinely
      wants longer (a peak / @8 test), say so **in the block prose** rather than overriding the
      field.
+   - **Every accessory and core slot gets a home entry** in `data/home-gym.json` (rule
+     `weekend-makeup`): a swap onto dumbbells 5-50 / bench / bands / bodyweight, or
+     `as_written: true` with a note saying what to do instead. With no entry, the Friday
+     make-up puts the gym exercise in a home routine: B8's cable and machine accessories had
+     none, and the first make-up shipped a cable fly and a hip-abduction machine to his
+     living room (2026-12-13). `tests/test_weekend_makeup.py` fails on a missing one.
    - **Warm-ups on the Big-5 come from the generator, not by hand** (rule
      `primary-warmup-ramp`). Write the working sets, then run
      `python -m scripts.hevy.warmups --apply`: every `primary` and `secondary` gets a ramp scaled

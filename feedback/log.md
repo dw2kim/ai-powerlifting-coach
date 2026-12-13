@@ -1216,3 +1216,26 @@ asked it to teach or to look forward. Same family as 2026-12-05: a wish with no 
   task), and the weekly narrator (`narrate.py`) are all updated to match.
 - Automation stays exactly as it is (his call: it saves him time).
 → rules: `coach-thinking` (new), `review-summary` (sixth part)
+
+### 2026-12-13 · exercise + general · The home make-up put cable and machine exercises in my living room · 2026-Q4-B08 →
+**Feedback:** "Why is the weekly routine has the trainings with the machine and cables... I thought you know that I only
+have the limitted equipment.. NO???"
+**Verified against the record:** `Make-up · W1 · Dec 12–13` (pushed 2026-12-13 08:08 EST) listed Triceps
+Kickback (Cable), Cable Fly Crossovers and Hip Abduction (Machine). His home equipment was on file
+(`data/home-gym.json`: dumbbells 5–50, bench, bands), but its swap table was B7's. B8 brought in 13
+accessory/core slots with no entry, and the job's fallback for "no swap" is the gym exercise as written.
+The coach saw the gym names in the dry run before dispatching it, mentioned them and shipped anyway.
+**Root cause:** nothing tied the swap table to the block. Designing B8 never asked "can he do this at
+home?", and the as-written fallback made the gap silent. Same family as 2026-12-05: a wish with no check
+doesn't hold.
+**Actions taken:**
+- `data/home-gym.json`: home swaps for all 13 B8 slots (cable kickback → DB kickback, cable fly → DB fly on
+  the floor, straight-arm pulldown → band, cable lateral → DB lateral, lying leg curl → Nordic 3×5 Saturday
+  only, hip abduction → band clamshell, V-row → chest-supported DB row, the DB/bodyweight ones as
+  themselves). The Pallof note now says the cable name is Hevy's, the band is his.
+- The W50 routine overwritten in place with the home versions; `reviews/makeup/2026-W50.md` corrected.
+- `tests/test_weekend_makeup.py`: every D1–D4 accessory/core in the running block must have a home entry,
+  and every home swap must sit on dumbbell, band or bodyweight equipment (two named exceptions where Hevy
+  only has a gym title).
+- `designing-training-block` and `amending-live-block` skills: a home entry for every accessory/core slot.
+→ rules: `weekend-makeup` (home entry per slot)

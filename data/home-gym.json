@@ -130,7 +130,7 @@
       "home": "Cable Core Pallof Press",
       "class": "core",
       "load": "none",
-      "note": "Band anchored at chest height. Slow out, hold a beat, slow in."
+      "note": "Band anchored at chest height. Slow out, hold a beat, slow in. Hevy only has the cable name for it: do it with the band."
     },
     "Single Arm Landmine Press (Barbell)": {
       "as_written": true,
@@ -187,6 +187,142 @@
       "class": "saturday-only",
       "load": "plan",
       "note": "Same exercise as the gym, rear foot on the bench, dumbbells at your sides."
+    },
+    "Triceps Kickback (Cable)": {
+      "home": "Triceps Kickback (Dumbbell)",
+      "class": "saturday-only",
+      "load": "log",
+      "default_lb": 15,
+      "reps": 12,
+      "also_counts": [
+        "Triceps Kickback (Dumbbell)",
+        "Triceps Kickback (Cable)"
+      ],
+      "note": "One hand and knee on the bench, upper arm pinned to your side, straighten to lockout and squeeze. Elbow extension, not the painful flexion. Never overhead (bursitis)."
+    },
+    "Cable Fly Crossovers": {
+      "home": "Chest Fly (Dumbbell)",
+      "class": "saturday-only",
+      "load": "log",
+      "default_lb": 20,
+      "reps": 12,
+      "also_counts": [
+        "Chest Fly (Dumbbell)",
+        "Cable Fly Crossovers",
+        "Chest Fly (Band)"
+      ],
+      "note": "Lie on the FLOOR, not the bench. The floor stops your elbows level with your torso, which is the shoulder rule (subscapularis tear) built in."
+    },
+    "Straight Arm Lat Pulldown (Cable)": {
+      "home": "Lat Pulldown (Band)",
+      "class": "standard",
+      "load": "none",
+      "reps": 15,
+      "also_counts": [
+        "Straight Arm Lat Pulldown (Cable)",
+        "Rope Straight Arm Pulldown",
+        "Lat Pulldown (Band)"
+      ],
+      "note": "STRAIGHT ARMS, not the pulldown: band anchored high, arms straight, sweep the band down to your thighs, squeeze the lats. Zero elbow flexion, which is why it's in the block (elbows). Hevy has no band straight-arm pulldown, so it's logged under the band pulldown."
+    },
+    "Lateral Raise (Cable)": {
+      "home": "Lateral Raise (Dumbbell)",
+      "class": "standard",
+      "load": "log",
+      "default_lb": 15,
+      "reps": 12,
+      "also_counts": [
+        "Lateral Raise (Dumbbell)",
+        "Lateral Raise (Cable)",
+        "Seated Lateral Raise (Dumbbell)",
+        "Lateral Raise (Band)"
+      ],
+      "note": "To shoulder height, not above. @7."
+    },
+    "Lying Leg Curl (Machine)": {
+      "home": "Nordic Hamstrings Curls",
+      "class": "saturday-only",
+      "load": "none",
+      "reps": 5,
+      "also_counts": [
+        "Nordic Hamstrings Curls",
+        "Lying Leg Curl (Machine)",
+        "Seated Leg Curl (Machine)"
+      ],
+      "note": "Feet anchored under the couch, kneel, lower for 3 s only as far as you control, catch yourself with your hands, push back up. 3×5 and easy the first time: Nordics make you very sore and Monday is squat. Saturday only. Never a loaded hinge (back)."
+    },
+    "Hip Abduction (Machine)": {
+      "home": "Clamshell",
+      "class": "standard",
+      "load": "none",
+      "reps": 15,
+      "also_counts": [
+        "Clamshell",
+        "Hip Abduction (Machine)",
+        "Lateral Band Walks",
+        "Fire Hydrants"
+      ],
+      "note": "Band above the knees, lying on your side, feet together, open the top knee. 15 per side, slow. Glute medius, same job as the machine."
+    },
+    "Chest Supported Y Raise (Dumbbell)": {
+      "home": "Chest Supported Y Raise (Dumbbell)",
+      "class": "priority",
+      "load": "plan",
+      "also_counts": [
+        "Chest Supported Y Raise (Dumbbell)"
+      ],
+      "note": "Same as the gym: chest down on the inclined bench. @7. Pinch → drop to a T."
+    },
+    "Shrug (Dumbbell)": {
+      "home": "Shrug (Dumbbell)",
+      "class": "standard",
+      "load": "plan",
+      "also_counts": [
+        "Shrug (Dumbbell)"
+      ],
+      "note": "Chest-supported, face down on the inclined bench. No standing axial load. Your rack tops out at 50."
+    },
+    "Plank": {
+      "home": "Plank",
+      "class": "core",
+      "load": "none",
+      "note": "RKC plank: squeeze everything, max tension, not duration. Same as the gym."
+    },
+    "Reverse Plank": {
+      "home": "Reverse Plank",
+      "class": "core",
+      "load": "none",
+      "note": "Same as the gym. Spine neutral, hips up."
+    },
+    "Seated Cable Row - V Grip (Cable)": {
+      "home": "Chest Supported Incline Row (Dumbbell)",
+      "class": "standard",
+      "load": "log",
+      "default_lb": 45,
+      "reps": 12,
+      "also_counts": [
+        "Seated Cable Row - V Grip (Cable)",
+        "Chest Supported Incline Row (Dumbbell)"
+      ],
+      "note": "Chest on the inclined bench. Never a bent-over row (back). Elbows: rate 0–10, stop above 3."
+    },
+    "Seated Wrist Extension (Barbell)": {
+      "home": "Seated Wrist Extension (Barbell)",
+      "class": "standard",
+      "load": "plan",
+      "also_counts": [
+        "Seated Wrist Extension (Barbell)"
+      ],
+      "note": "Same as the gym: one DB, palm down, forearm on your thigh, 3 s up / 3 s down. Hevy only has the barbell name for it. Left elbow."
+    },
+    "Seated Palms Up Wrist Curl": {
+      "home": "Seated Palms Up Wrist Curl",
+      "class": "standard",
+      "load": "plan",
+      "also_counts": [
+        "Seated Palms Up Wrist Curl"
+      ],
+      "note": "Same as the gym: DB, palm up, slow. Right elbow."
     }
   }
 }
