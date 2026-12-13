@@ -43,6 +43,9 @@ class BodyweightRampTests(unittest.TestCase):
         self.assertEqual(bodyweight_ramp("pullup", 60), [(1, 8), (45, 3)])
         self.assertEqual(bodyweight_ramp("pullup", 90), [(1, 8), (45, 3), (70, 1)])
 
+    def test_bodyweight_work_gets_no_ramp(self):
+        self.assertEqual(bodyweight_ramp("pullup", 1), [])
+
     def test_bridge_never_sits_on_a_light_top_set(self):
         self.assertEqual(bodyweight_ramp("pullup", 45)[1][0], 35)
 

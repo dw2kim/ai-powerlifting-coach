@@ -79,7 +79,12 @@ def barbell_ramp(kind: str, top_lb: float) -> list[tuple[float, int]]:
 
 
 def bodyweight_ramp(kind: str, top_added_lb: float) -> list[tuple[float, int]]:
-    """(added lb, reps) warm-ups ahead of a weighted pull-up / dip top set."""
+    """(added lb, reps) warm-ups ahead of a weighted pull-up / dip top set.
+
+    Bodyweight work (top set logged at 1 lb) gets no ramp: a BW×8 warm-up ahead of BW×5 sets is
+    more reps at the working load, not a warm-up (B8 elbow test, 2026-12-10)."""
+    if top_added_lb <= _BW_LB:
+        return []
     ramp: list[tuple[float, int]] = [(_BW_LB, _BW_REPS)]
     if kind == "pullup":
         first, reps = 45, 3
