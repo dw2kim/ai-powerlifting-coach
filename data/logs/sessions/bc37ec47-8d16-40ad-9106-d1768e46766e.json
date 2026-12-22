@@ -1,0 +1,173 @@
+{
+  "created_at": "2026-12-20T03:02:57.393Z",
+  "description": "",
+  "end_time": "2026-12-19T13:33:08+00:00",
+  "exercises": [
+    {
+      "exercise_template_id": "6a0f0e57-dca5-4d41-b8ed-80ebaa9f83a7",
+      "index": 0,
+      "notes": null,
+      "pinned_notes": [],
+      "sets": [
+        {
+          "custom_metric": null,
+          "distance_meters": null,
+          "duration_seconds": 63,
+          "index": 0,
+          "reps": null,
+          "rpe": null,
+          "type": "normal",
+          "weight_kg": null
+        },
+        {
+          "custom_metric": null,
+          "distance_meters": null,
+          "duration_seconds": 45,
+          "index": 1,
+          "reps": null,
+          "rpe": null,
+          "type": "normal",
+          "weight_kg": null
+        },
+        {
+          "custom_metric": null,
+          "distance_meters": null,
+          "duration_seconds": 45,
+          "index": 2,
+          "reps": null,
+          "rpe": null,
+          "type": "normal",
+          "weight_kg": null
+        }
+      ],
+      "superset_id": null,
+      "title": "Half Split Hamstring Stretch"
+    },
+    {
+      "exercise_template_id": "6d3235e6-01ce-4874-bda3-947ec6f081a8",
+      "index": 1,
+      "notes": null,
+      "pinned_notes": [],
+      "sets": [
+        {
+          "custom_metric": null,
+          "distance_meters": null,
+          "duration_seconds": 32,
+          "index": 0,
+          "reps": null,
+          "rpe": null,
+          "type": "normal",
+          "weight_kg": null
+        },
+        {
+          "custom_metric": null,
+          "distance_meters": null,
+          "duration_seconds": 45,
+          "index": 1,
+          "reps": null,
+          "rpe": null,
+          "type": "normal",
+          "weight_kg": null
+        },
+        {
+          "custom_metric": null,
+          "distance_meters": null,
+          "duration_seconds": 40,
+          "index": 2,
+          "reps": null,
+          "rpe": null,
+          "type": "normal",
+          "weight_kg": null
+        }
+      ],
+      "superset_id": null,
+      "title": "Seated Pike Stretch"
+    },
+    {
+      "exercise_template_id": "2e3e87b4-6ee9-458e-b596-b5b1b30aaedb",
+      "index": 2,
+      "notes": null,
+      "pinned_notes": [],
+      "sets": [
+        {
+          "custom_metric": null,
+          "distance_meters": null,
+          "duration_seconds": 49,
+          "index": 0,
+          "reps": null,
+          "rpe": null,
+          "type": "normal",
+          "weight_kg": null
+        },
+        {
+          "custom_metric": null,
+          "distance_meters": null,
+          "duration_seconds": 48,
+          "index": 1,
+          "reps": null,
+          "rpe": null,
+          "type": "normal",
+          "weight_kg": null
+        },
+        {
+          "custom_metric": null,
+          "distance_meters": null,
+          "duration_seconds": 52,
+          "index": 2,
+          "reps": null,
+          "rpe": null,
+          "type": "normal",
+          "weight_kg": null
+        }
+      ],
+      "superset_id": null,
+      "title": "Standing Forward Fold"
+    },
+    {
+      "exercise_template_id": "CDA23948",
+      "index": 3,
+      "notes": null,
+      "pinned_notes": [],
+      "sets": [
+        {
+          "custom_metric": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "index": 0,
+          "reps": 10,
+          "rpe": null,
+          "type": "normal",
+          "weight_kg": null
+        },
+        {
+          "custom_metric": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "index": 1,
+          "reps": 10,
+          "rpe": null,
+          "type": "normal",
+          "weight_kg": null
+        },
+        {
+          "custom_metric": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "index": 2,
+          "reps": 10,
+          "rpe": null,
+          "type": "normal",
+          "weight_kg": null
+        }
+      ],
+      "superset_id": null,
+      "title": "Glute Bridge"
+    }
+  ],
+  "id": "bc37ec47-8d16-40ad-9106-d1768e46766e",
+  "media": [],
+  "routine_id": "0f19474d-7be3-48c7-8dda-5e616fd10dd2",
+  "start_time": "2026-12-19T12:58:06+00:00",
+  "title": "C \u2014 Hamstrings + Posterior Chain",
+  "updated_at": "2026-12-20T03:02:57.393Z"
+}
